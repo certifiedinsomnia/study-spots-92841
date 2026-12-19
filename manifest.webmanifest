@@ -1,0 +1,38 @@
+{
+  "background_color": "#f8f7f5",
+  "description": "Coffee and boba shops within 20 miles of Garden Grove 92841 for long study sessions.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icons/icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "en",
+  "name": "Study Spots 92841",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Study Spots",
+  "start_url": "./index.html",
+  "theme_color": "#212483"
+}
