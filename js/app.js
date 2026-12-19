@@ -120,6 +120,12 @@ function card(p){
   </article>`;
 }
 
+// A 5.0 from a handful of reviews shouldn't outrank a 4.6 from hundreds,
+// so thin review counts carry a small penalty everywhere ratings are ranked.
+const ratingScore = p => p.rating?.value==null ? -1 : p.rating.value - (p.rating.count && p.rating.count<100 ? 0.35 : 0);
+const ratedOpen = () => D.places.filter(p=>!isClosed(p) && dayH(p) && p.rating?.value!=null)
+  .sort((a,b)=>ratingScore(b)-ratingScore(a) || miles(a)-miles(b));
+
 function applyFilters(list){
   let out = list.filter(p=>{
     const h = dayH(p);
@@ -135,10 +141,7 @@ function applyFilters(list){
   const closeOf = p => { const h=dayH(p); return h && !h.closed ? h.close : 0; };
   if(F.sort==="earliest") out.sort((a,b)=>openOf(a)-openOf(b) || miles(a)-miles(b));
   else if(F.sort==="latest") out.sort((a,b)=>closeOf(b)-closeOf(a) || miles(a)-miles(b));
-  else if(F.sort==="rating") out.sort((a,b)=>{
-    const s=p=> p.rating?.value==null ? -1 : p.rating.value - (p.rating.count && p.rating.count<100 ? 0.35 : 0);
-    return s(b)-s(a) || miles(a)-miles(b);
-  });
+  else if(F.sort==="rating") out.sort((a,b)=>ratingScore(b)-ratingScore(a) || miles(a)-miles(b));
   else out.sort((a,b)=>miles(a)-miles(b));
   return out;
 }
@@ -230,6 +233,20 @@ function overview(){
     ${pickRow("Clean restroom, open by 8:00am", byScore(cleanRR.filter(p=>dayH(p).open<=480 && p!==bestMorning)))}
     ${pickRow("Earliest boba worth studying at", byScore(open.filter(p=>(p.type==="boba"||p.type==="both") && dayH(p).open<=480)), "most boba opens 9:00am or later")}
   </div>
+  <div class="section-head"><h2>Top rated</h2></div>
+  <div class="card">
+    ${ratedOpen().slice(0,3).map((p,i)=>{
+      const h=dayH(p);
+      return `<button type="button" class="pick-row" data-jump="${slug(p)}" data-area="${p.area}"><div style="min-width:0">
+        <h3>${i+1}. ${esc(p.name)} · ${esc(p.rating.value)} ⭐</h3>
+        <p class="note">${fmtN(p.rating.count)} reviews, ${esc(p.rating.source)} · ${esc(p.city)} · ${miles(p).toFixed(1)} miles · opens ${esc(h.openLabel)}, until ${esc(h.closeLabel)}</p></div>
+        <span class="chev" aria-hidden="true">›</span></button>`;
+    }).join("")}
+    <button type="button" class="pick-row" data-view="topRated"><div style="min-width:0">
+      <h3>All rated shops, best first</h3>
+      <p class="note">${ratedOpen().length} shops open ${day} with a rating we could verify · 10 shops have no trustworthy rating, so they sit this one out</p></div>
+      <span class="chev" aria-hidden="true">›</span></button>
+  </div>
   <div class="section-head"><h2>Areas</h2></div>
   <div class="shortcut-grid">${AREAS.map(a=>{
     const n=all.filter(p=>p.area===a.id);
@@ -268,7 +285,9 @@ const VIEWS = {
   outlets:{title:()=>"Outlets confirmed", sub:()=>DAYS[F.day]+" · open that day · reviews confirm outlets",
        pick:p=>!isClosed(p) && dayH(p) && p.outlets?.status==="confirmed"},
   cleanRR:{title:()=>"Clean restroom confirmed", sub:()=>DAYS[F.day]+" · open that day · reviews praise the restroom",
-       pick:p=>!isClosed(p) && dayH(p) && p.restroom?.status==="clean-confirmed"}
+       pick:p=>!isClosed(p) && dayH(p) && p.restroom?.status==="clean-confirmed"},
+  topRated:{title:()=>"Top rated", sub:()=>DAYS[F.day]+" · open that day · rating first, thin review counts pushed down",
+       pick:p=>!isClosed(p) && dayH(p) && p.rating?.value!=null}
 };
 function resultsPage(){
   const v = VIEWS[view] || VIEWS.by6;
@@ -312,7 +331,7 @@ function render(){
   main.querySelectorAll(".ev").forEach(el=>{ el.innerHTML = el.textContent.split("\n").map(esc).join("<br>"); });
   nav.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{tab=b.dataset.go; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
-  main.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view; tab="results"; history.replaceState(null,"","#results"); render(); window.scrollTo(0,0);});
+  main.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view; F.sort=view==="topRated"?"rating":"nearest"; tab="results"; history.replaceState(null,"","#results"); render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{
     // Clear filters so the target card is guaranteed to be on the page.
     // The chosen day stays, since the pick was made for that day.
@@ -329,7 +348,7 @@ function render(){
     if(id.startsWith("type:")) F.type=id.slice(5);
     else if(id.startsWith("day:")) F.day=id.slice(4);
     else if(id.startsWith("openBy:")) F.openBy=Number(id.slice(7));
-    else if(id.startsWith("view:")) view=id.slice(5);
+    else if(id.startsWith("view:")){ view=id.slice(5); F.sort=view==="topRated"?"rating":"nearest"; }
     else F[id]=!F[id];
     render();
   });
