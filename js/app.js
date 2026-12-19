@@ -4,12 +4,20 @@ const AREAS = D.areas;
 let tab = (location.hash||"").slice(1) || "overview";
 if(tab!=="overview" && !D.areas.some(a=>a.id===tab)) tab="overview";
 // One shared filter state, so switching areas keeps what Duy already chose.
-const F = { q:"", type:"all", late:false, outlets:false, cleanRR:false, sort:"nearest" };
+// This app plans a study day that starts from 6:00am on. It never filters by
+// the current time, because Duy is not looking for a shop open right now.
+const F = { q:"", type:"all", day:"weekday", openBy:0, late:false, outlets:false, cleanRR:false, sort:"nearest" };
+const DAYS = { weekday:"Weekday", saturday:"Saturday", sunday:"Sunday" };
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const miles = p => p.distanceMiles;
 const slug = p => (p.name+"-"+p.city).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-");
 const fmtN = n => n == null ? "" : Number(n).toLocaleString("en-US");
+// Parsed hours for the selected day. null means the source text didn't split
+// cleanly, so the card shows the original wording instead of invented times.
+const dayH = p => (p.hours && p.hours.parsed && p.hours.parsed[F.day]) || null;
+const isClosed = p => { const h=dayH(p); return !!(h && h.closed); };
+const openByCount = (list,t) => list.filter(p=>{ const h=dayH(p); return h && !h.closed && h.open<=t; }).length;
 
 function badgeFor(kind, status){
   const M = {
@@ -19,6 +27,14 @@ function badgeFor(kind, status){
   };
   const [cls,label] = (M[kind] && M[kind][status]) || ["neutral", status || "Unknown"];
   return `<span class="badge ${cls}">${esc(label)}</span>`;
+}
+
+function opensBadge(p){
+  const h = dayH(p);
+  if(h && h.closed) return `<span class="badge down">Closed ${DAYS[F.day]==="Weekday"?"on weekdays":DAYS[F.day]+"s"}</span>`;
+  if(!h) return `<span class="badge neutral">Hours: see card</span>`;
+  const cls = h.open<=360 ? "up" : h.open<=480 ? "brand" : "neutral";
+  return `<span class="badge ${cls}">Opens ${esc(h.openLabel)}</span> <span class="opens-till">until ${esc(h.closeLabel)} · ${h.hoursOpen} hours open</span>`;
 }
 
 function ratingLine(p){
@@ -33,26 +49,49 @@ function fact(k, main, ev){
   return `<div class="fact"><span class="k">${esc(k)}</span><div class="v"><p>${main}</p>${ev?`<p class="ev">${esc(ev)}</p>`:""}</div></div>`;
 }
 
+function parkingFact(p){
+  const pk = p.parkingInfo;
+  if(!pk || pk.type==="unconfirmed"){
+    return fact("Parking", `<span class="badge neutral">Parking unconfirmed</span>`,
+      (pk && pk.evidenceNote) || "We couldn't confirm a suggested spot, so there's no Parking button guessing at one.");
+  }
+  const lines = [];
+  if(pk.suggestedName && pk.type!=="onsite") lines.push(pk.suggestedName + (pk.suggestedAddress ? ", " + pk.suggestedAddress : ""));
+  if(pk.costDetail) lines.push(pk.costDetail);
+  if(pk.timeLimit) lines.push("Time limit: " + pk.timeLimit);
+  if(pk.walkMinutes) lines.push("About a " + pk.walkMinutes + " minute walk to the shop");
+  (pk.warnings||[]).forEach(w=>{ if(w && !lines.includes(w)) lines.push(w); });
+  const badge = pk.longStay==="limited" ? ` <span class="badge warn">Tight for a long session</span>`
+    : pk.longStay==="caution" ? ` <span class="badge warn">Check the limit</span>`
+    : pk.longStay==="ok" ? ` <span class="badge up">Long stay fine</span>` : "";
+  return fact("Parking", esc(pk.summary || "See Parking button") + badge, lines.join("\n"));
+}
+
 function card(p){
   const typeLabel = p.type==="boba" ? "Boba" : p.type==="both" ? "Coffee + boba" : "Coffee";
   const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(p.name + " " + p.address);
   const h = p.hours || {};
-  let hours = esc(h.weekday || "Hours unconfirmed");
+  const dh = dayH(p);
+  const hoursMain = dh && dh.closed ? `Closed · ${DAYS[F.day]}`
+    : dh ? `${DAYS[F.day]} ${esc(dh.openLabel)}–${esc(dh.closeLabel)}`
+    : esc((F.day==="weekday" ? h.weekday : h.weekend) || "Hours unconfirmed");
   const evs = [];
+  if(F.day!=="weekday" && h.weekday) evs.push("Weekday: " + h.weekday);
   if(h.weekend && h.weekend !== h.weekday) evs.push("Weekend: " + h.weekend);
-  if(h.note) evs.push(h.note);
+  if(h.note && !(dh && dh.closed && /closed/i.test(h.note) && h.note.length<20)) evs.push(h.note);
   const signals = (p.studySignals||[]).filter(Boolean);
   const warns = [...(p.warnings||[])];
   if(p.restroom && p.restroom.status==="none" && !warns.some(w=>/restroom/i.test(w))) warns.unshift("No customer restroom, tough for a long session");
-  const extra = [];
-  if(p.parking) extra.push(fact("Parking", esc(p.parking)));
+  const extra = [parkingFact(p)];
   if(p.noise) extra.push(fact("Noise", esc(p.noise)));
   if(p.food) extra.push(fact("Food", esc(p.food)));
   const src = (p.sources||[]).filter(s=>s.url).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label||"Source")}</a>`).join(" · ");
+  const pk = p.parkingInfo;
   return `<article class="place-card" id="p-${slug(p)}">
     <div class="place-head">
       <div style="min-width:0">
         <h3>${esc(p.name)}</h3>
+        <p class="opens-line">${opensBadge(p)}</p>
         ${ratingLine(p)}
         <p class="addr">${esc(p.city)} · ${esc(typeLabel)}</p>
         <p class="addr">${esc(p.address)}</p>
@@ -61,7 +100,7 @@ function card(p){
     </div>
     ${p.why?`<p class="why">${esc(p.why)}</p>`:""}
     <div class="facts">
-      ${fact("Hours", hours + (h.closeLabel?` <span class="badge ${h.closeMinutes>=1260?"brand":"neutral"}">Closes ${esc(h.closeLabel)}</span>`:""), evs.join("\n"))}
+      ${fact("Hours", esc(hoursMain), evs.join("\n"))}
       ${fact("Outlets", badgeFor("outlets", p.outlets?.status), p.outlets?.evidence)}
       ${fact("Wifi", badgeFor("wifi", p.wifi?.status), p.wifi?.evidence)}
       ${fact("Restroom", badgeFor("restroom", p.restroom?.status), p.restroom?.evidence)}
@@ -71,24 +110,28 @@ function card(p){
     ${warns.length?`<div class="warnbox">${warns.map(w=>`<p>${esc(w)}</p>`).join("")}</div>`:""}
     <div class="row-actions">
       <a class="btn btn-primary" href="${maps}" target="_blank" rel="noopener">Maps</a>
+      ${pk && pk.mapsUrl && pk.type!=="unconfirmed" ? `<a class="btn" href="${esc(pk.mapsUrl)}" target="_blank" rel="noopener">Parking</a>` : ""}
       ${(p.sources||[]).find(s=>/yelp/i.test(s.label||s.url))?`<a class="btn" href="${esc(p.sources.find(s=>/yelp/i.test(s.label||s.url)).url)}" target="_blank" rel="noopener">Yelp</a>`:""}
     </div>
     ${src?`<p class="sources">Checked ${esc(D.checked)} · ${src}</p>`:""}
   </article>`;
 }
-// evidence newlines -> separate lines
-document.addEventListener("DOMContentLoaded",()=>{});
 
 function applyFilters(list){
   let out = list.filter(p=>{
+    const h = dayH(p);
     if(F.q && !(p.name+" "+p.city+" "+p.address).toLowerCase().includes(F.q.toLowerCase())) return false;
     if(F.type!=="all" && p.type!==F.type && p.type!=="both") return false;
-    if(F.late && !((p.hours?.closeMinutes||0) > 1260)) return false; // after 9:00pm
+    if(F.openBy && !(h && !h.closed && h.open<=F.openBy)) return false;
+    if(F.late && !(h && !h.closed && h.close>1260)) return false; // still open past 9:00pm
     if(F.outlets && p.outlets?.status!=="confirmed") return false;
     if(F.cleanRR && p.restroom?.status!=="clean-confirmed") return false;
     return true;
   });
-  if(F.sort==="latest") out.sort((a,b)=>(b.hours?.closeMinutes||0)-(a.hours?.closeMinutes||0) || miles(a)-miles(b));
+  const openOf = p => { const h=dayH(p); return h && !h.closed ? h.open : 9999; };
+  const closeOf = p => { const h=dayH(p); return h && !h.closed ? h.close : 0; };
+  if(F.sort==="earliest") out.sort((a,b)=>openOf(a)-openOf(b) || miles(a)-miles(b));
+  else if(F.sort==="latest") out.sort((a,b)=>closeOf(b)-closeOf(a) || miles(a)-miles(b));
   else if(F.sort==="rating") out.sort((a,b)=>{
     const s=p=> p.rating?.value==null ? -1 : p.rating.value - (p.rating.count && p.rating.count<100 ? 0.35 : 0);
     return s(b)-s(a) || miles(a)-miles(b);
@@ -97,33 +140,50 @@ function applyFilters(list){
   return out;
 }
 
+const chip=(id,label,on)=>`<button type="button" class="chip ${on?"is-on":""}" data-chip="${id}">${label}</button>`;
+function dayRow(){
+  return `<div class="chip-row day-row" role="group" aria-label="Which day">
+    ${Object.keys(DAYS).map(d=>chip("day:"+d, DAYS[d], F.day===d)).join("")}
+  </div>`;
+}
+
 function controls(){
-  const chip=(id,label,on)=>`<button type="button" class="chip ${on?"is-on":""}" data-chip="${id}">${label}</button>`;
   return `<div class="controls">
     <input id="q" type="search" placeholder="Search shop or city" value="${esc(F.q)}" aria-label="Search">
+    ${dayRow()}
     <div class="chip-row">
-      ${chip("type:all","All",F.type==="all")}${chip("type:coffee","Coffee",F.type==="coffee")}${chip("type:boba","Boba",F.type==="boba")}
+      <span class="row-label">Open by</span>${chip("openBy:0","Any",!F.openBy)}${chip("openBy:360","6:00am",F.openBy===360)}${chip("openBy:420","7:00am",F.openBy===420)}${chip("openBy:480","8:00am",F.openBy===480)}
     </div>
     <div class="chip-row">
-      ${chip("late","Open past 9:00pm",F.late)}${chip("outlets","Outlets confirmed",F.outlets)}${chip("cleanRR","Clean restroom ✓",F.cleanRR)}
+      ${chip("type:all","All",F.type==="all")}${chip("type:coffee","Coffee",F.type==="coffee")}${chip("type:boba","Boba",F.type==="boba")}
+      ${chip("outlets","Outlets confirmed",F.outlets)}${chip("cleanRR","Clean restroom ✓",F.cleanRR)}${chip("late","Past 9:00pm",F.late)}
     </div>
     <div class="sort-row"><label for="sort">Sort</label>
       <select id="sort">
         <option value="nearest" ${F.sort==="nearest"?"selected":""}>Nearest first</option>
-        <option value="latest" ${F.sort==="latest"?"selected":""}>Latest closing</option>
+        <option value="earliest" ${F.sort==="earliest"?"selected":""}>Earliest opening</option>
         <option value="rating" ${F.sort==="rating"?"selected":""}>Highest rating</option>
+        <option value="latest" ${F.sort==="latest"?"selected":""}>Latest closing</option>
       </select>
     </div>
   </div>`;
 }
 
+// Morning-first score for the selected day: opening early and staying open
+// long enough to work matter most, then outlets, restroom, parking, distance.
+// A boba shop that opens at 11:00am can't top a morning list by closing late.
 function score(p){
+  const h = dayH(p);
+  if(!h || h.closed) return -999;
   let s=0;
+  if(h.open<=360) s+=3.5; else if(h.open<=420) s+=2.5; else if(h.open<=480) s+=1.5;
+  else if(h.open>=600) s-=2.5; else if(h.open>540) s-=1;
+  if(h.hoursOpen>=14) s+=2; else if(h.hoursOpen>=12) s+=1.5; else if(h.hoursOpen>=10) s+=1; else if(h.hoursOpen<8) s-=1;
   if(p.outlets?.status==="confirmed") s+=3; if(p.outlets?.status==="limited") s+=1;
   if(p.wifi?.status==="confirmed") s+=2;
   if(p.restroom?.status==="clean-confirmed") s+=3; if(p.restroom?.status==="has-unrated") s+=1;
   if(p.restroom?.status==="none") s-=4; if(p.restroom?.status==="problem") s-=2;
-  const c=p.hours?.closeMinutes||0; if(c>=1380)s+=3; else if(c>1260)s+=2; else if(c>=1200)s+=1;
+  if(p.parkingInfo?.longStay==="limited") s-=1.5; if(p.parkingInfo?.longStay==="caution") s-=0.5;
   if(p.rating?.value) s += (p.rating.value-4) + (p.rating.count>300?0.5:0) - (p.rating.count&&p.rating.count<100?0.5:0);
   s -= miles(p)*0.12;
   s += Math.min((p.studySignals||[]).length,3)*0.3;
@@ -132,55 +192,67 @@ function score(p){
 
 function pickRow(title, p, note){
   if(!p) return "";
-  const a=AREAS.find(x=>x.id===p.area);
+  const h = dayH(p);
+  const when = h && !h.closed ? `opens ${h.openLabel}, until ${h.closeLabel}` : h && h.closed ? "closed this day" : "hours on card";
   return `<div class="pick-row"><div style="min-width:0"><h3>${esc(title)}</h3>
-    <p class="note">${esc(p.name)} · ${esc(p.city)} · ${miles(p).toFixed(1)} miles · closes ${esc(p.hours?.closeLabel||"—")}${note?" · "+esc(note):""}</p></div>
+    <p class="note">${esc(p.name)} · ${esc(p.city)} · ${miles(p).toFixed(1)} miles · ${esc(when)}${note?" · "+esc(note):""}</p></div>
     <button type="button" class="btn" data-jump="${slug(p)}" data-area="${p.area}">Go</button></div>`;
 }
 function overview(){
   const all = D.places;
+  const open = all.filter(p=>!isClosed(p) && dayH(p));
   const byScore = l => [...l].sort((a,b)=>score(b)-score(a))[0];
-  const cleanRR = all.filter(p=>p.restroom?.status==="clean-confirmed");
-  const latest = [...all].sort((a,b)=>(b.hours?.closeMinutes||0)-(a.hours?.closeMinutes||0)||miles(a)-miles(b))[0];
-  const top = [...all].sort((a,b)=>score(b)-score(a)).slice(0,4);
+  const by6 = open.filter(p=>dayH(p).open<=360);
+  const by8 = open.filter(p=>dayH(p).open<=480);
+  const cleanRR = open.filter(p=>p.restroom?.status==="clean-confirmed");
+  const earliest = [...open].sort((a,b)=>dayH(a).open-dayH(b).open || miles(a)-miles(b))[0];
+  const top = [...open].sort((a,b)=>score(b)-score(a)).slice(0,3);
+  const bestMorning = byScore(by8);
+  const day = DAYS[F.day].toLowerCase();
   return `
+  <div class="controls home-day">${dayRow()}
+    <p class="count-line">Planning a ${day} that starts from 6:00am on. Hours below follow the day you picked.</p>
+  </div>
   <div class="stat-grid">
-    <div class="stat"><b>${all.length}</b><span>shops within 20 miles of 92841</span></div>
+    <div class="stat"><b>${by6.length}</b><span>already open at 6:00am, ${day}</span></div>
+    <div class="stat"><b>${by8.length}</b><span>open by 8:00am, of ${all.length} shops</span></div>
     <div class="stat"><b>${all.filter(p=>p.outlets?.status==="confirmed").length}</b><span>outlets confirmed by reviews</span></div>
     <div class="stat"><b>${cleanRR.length}</b><span>clean restroom confirmed</span></div>
-    <div class="stat"><b>${all.filter(p=>(p.hours?.closeMinutes||0)>1260).length}</b><span>open past 9:00pm</span></div>
   </div>
-  <div class="section-head"><h2>Tonight</h2></div>
+  <div class="section-head"><h2>Start early</h2></div>
   <div class="card">
-    ${pickRow("Nearest", [...all].sort((a,b)=>miles(a)-miles(b))[0])}
-    ${pickRow("Open latest", latest, latest.restroom?.status==="problem"?"restroom flagged, see card":"")}
-    ${pickRow("Late, outlets confirmed", byScore(all.filter(p=>(p.hours?.closeMinutes||0)>1260 && p.outlets?.status==="confirmed")))}
-    ${pickRow("Clean restroom confirmed", byScore(cleanRR), cleanRR.length+" shops in all")}
-    ${pickRow("Boba for studying", byScore(all.filter(p=>p.type==="boba"||p.type==="both")))}
+    ${pickRow("Nearest open by 6:00am", [...by6].sort((a,b)=>miles(a)-miles(b))[0], by6.length+" shops at 6:00am")}
+    ${pickRow("Earliest opening", earliest)}
+    ${pickRow("Best long morning session", bestMorning)}
+    ${pickRow("Clean restroom, open by 8:00am", byScore(cleanRR.filter(p=>dayH(p).open<=480 && p!==bestMorning)))}
+    ${pickRow("Earliest boba worth studying at", byScore(open.filter(p=>(p.type==="boba"||p.type==="both") && dayH(p).open<=480)), "most boba opens 9:00am or later")}
   </div>
   <div class="section-head"><h2>Areas</h2></div>
   <div class="shortcut-grid">${AREAS.map(a=>{
     const n=all.filter(p=>p.area===a.id);
-    return `<button type="button" class="shortcut" data-go="${a.id}"><b>${esc(a.label)}</b><span>${n.length} shops · nearest ${n.length?Math.min(...n.map(miles)).toFixed(1):"—"} miles</span><span>${esc(a.cities)}</span></button>`;
+    return `<button type="button" class="shortcut" data-go="${a.id}"><b>${esc(a.label)}</b><span>${n.length} shops · ${openByCount(n,480)} open by 8:00am</span><span>${esc(a.cities)}</span></button>`;
   }).join("")}</div>
   <div class="section-head"><h2>Best bets for a long session</h2></div>
   <div class="card">${top.map((p,i)=>pickRow((i+1)+". "+p.name, p, (AREAS.find(a=>a.id===p.area)||{}).label)).join("")}</div>
   <details class="more card" style="margin-top:16px"><summary>How to read this</summary><div class="kv" style="margin-top:10px">
+    <p><b>Hours</b> follow the day you picked at the top. Weekend hours differ at plenty of shops, and a few close entirely, so check the day before you plan around one.</p>
+    <p><b>Parking</b> opens the suggested spot itself, not the shop pin. A time limit or a short validation is flagged on the card, because it decides whether a long session works at all.</p>
     <p><b>Distance</b> is straight-line miles from the center of 92841, not driving time.</p>
     <p><b>Confirmed</b> means a review, photo or the shop itself said so. Unconfirmed means we couldn't find proof, not that it's missing.</p>
     <p><b>Ratings</b> show their source and review count. A 5.0 ⭐ from a handful of reviews isn't the same as 4.6 ⭐ from thousands.</p>
-    <p><b>Long stay</b> is rarely a written policy, so cards show real signals: laptops in reviews, big tables, late closing, no time limit seen.</p>
-    <p class="note">Checked ${esc(D.checked)} from Google and Yelp reviews, shop sites and Places. Hours change, so tap Maps before a late drive.</p>
+    <p><b>Long stay</b> is rarely a written policy, so cards show real signals: laptops in reviews, big tables, hours open, no time limit seen.</p>
+    <p class="note">Checked ${esc(D.checked)} from Google and Yelp reviews, shop sites, city parking pages and Places. Hours change, so tap Maps before an early drive.</p>
   </div></details>`;
 }
 
 function areaPage(a){
   const list = D.places.filter(p=>p.area===a.id);
   const shown = applyFilters(list);
+  const sortLabel = {nearest:"nearest first, from 92841",earliest:"earliest opening first",latest:"latest closing first",rating:"highest rating first, review counts on each card"}[F.sort];
   return `<p class="count-line">${esc(a.cities)}</p>
   ${controls()}
-  <p class="count-line">${shown.length} of ${list.length} shops · ${F.sort==="nearest"?"nearest first, from 92841":F.sort==="latest"?"latest closing first":"highest rating first, review counts on each card"}</p>
-  ${shown.length?shown.map(card).join(""):`<div class="empty">Nothing matches these filters here. Try clearing one.</div>`}`;
+  <p class="count-line">${shown.length} of ${list.length} shops · ${DAYS[F.day]} hours · ${openByCount(list,360)} open by 6:00am, ${openByCount(list,480)} by 8:00am · ${sortLabel}</p>
+  ${shown.length?shown.map(card).join(""):`<div class="empty">Nothing matches these filters here. A 6:00am start is thin in most areas, so try 7:00am or 8:00am.</div>`}`;
 }
 
 function render(){
@@ -189,7 +261,7 @@ function render(){
     `<button type="button" data-tab="${a.id}" class="nav-btn ${tab===a.id?"is-active":""}"><span>${esc(a.short||a.label)}</span></button>`).join("");
   const a = AREAS.find(x=>x.id===tab);
   document.getElementById("pageTitle").textContent = a ? a.label : "Study Spots";
-  document.getElementById("pageSub").textContent = a ? `Within 20 miles of 92841 · checked ${D.checked}` : `Coffee + boba for long study · 20 miles of 92841`;
+  document.getElementById("pageSub").textContent = a ? `From 6:00am on · within 20 miles of 92841` : `Coffee + boba from 6:00am on · 20 miles of 92841`;
   const main = document.getElementById("main");
   main.innerHTML = a ? areaPage(a) : overview();
   // evidence lines: keep each cluster on its own line
@@ -198,7 +270,8 @@ function render(){
   main.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{tab=b.dataset.go; render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{
     // Clear filters so the target card is guaranteed to be on the page.
-    Object.assign(F,{q:"",type:"all",late:false,outlets:false,cleanRR:false,sort:"nearest"});
+    // The chosen day stays, since the pick was made for that day.
+    Object.assign(F,{q:"",type:"all",openBy:0,late:false,outlets:false,cleanRR:false,sort:"nearest"});
     tab=b.dataset.area; history.replaceState(null,"","#"+tab); render();
     const el=document.getElementById("p-"+b.dataset.jump);
     if(el){ el.scrollIntoView({behavior:"smooth",block:"start"}); el.classList.add("is-target"); setTimeout(()=>el.classList.remove("is-target"),2400); }
@@ -208,7 +281,10 @@ function render(){
   const s=document.getElementById("sort"); if(s) s.onchange=()=>{F.sort=s.value; render();};
   main.querySelectorAll("[data-chip]").forEach(b=>b.onclick=()=>{
     const id=b.dataset.chip;
-    if(id.startsWith("type:")) F.type=id.slice(5); else F[id]=!F[id];
+    if(id.startsWith("type:")) F.type=id.slice(5);
+    else if(id.startsWith("day:")) F.day=id.slice(4);
+    else if(id.startsWith("openBy:")) F.openBy=Number(id.slice(7));
+    else F[id]=!F[id];
     render();
   });
 }

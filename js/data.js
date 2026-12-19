@@ -56,7 +56,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–7:00pm",
     "closeMinutes": 1140,
     "closeLabel": "7:00pm",
-    "note": "Hours conflict: Places lists till 10:00pm, several Nov 2026 listings say 7:00pm; verify"
+    "note": "Hours conflict: Places lists till 10:00pm, several Nov 2026 listings say 7:00pm; verify",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -95,7 +121,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 0.81
+   "distanceMiles": 0.81,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Airoma Cafe",
+    "suggestedAddress": "8315 Garden Grove Blvd, Garden Grove, CA 92844",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Airoma+Cafe%2C+8315+Garden+Grove+Blvd%2C+Garden+Grove%2C+CA+92844",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Lot gets busy at peak cafe hours"
+    ],
+    "summary": "Huge free lot on site, easy for a long session",
+    "evidence": "confirmed",
+    "evidenceNote": "Google reviews call it a huge free parking lot with plenty of parking, including a Sept 2026 studier; one Nov 2026 review notes it gets busy. No time limit found in sources.",
+    "sources": [
+     {
+      "label": "Google reviews via MenuNora",
+      "url": "https://airoma-cafe.menunora.com"
+     },
+     {
+      "label": "Google reviews via Restaurantji",
+      "url": "https://www.restaurantji.com/ca/garden-grove/airoma-cafe-2/comments/"
+     }
+    ]
+   }
   },
   {
    "name": "Taty's Specialty Coffee & Tea",
@@ -110,7 +163,33 @@ window.STUDY_DATA = {
     "weekend": "9:00am–8:30pm",
     "closeMinutes": 1230,
     "closeLabel": "8:30pm",
-    "note": "Places showed Tuesday till 7:00pm; other current listings say 8:30pm"
+    "note": "Places showed Tuesday till 7:00pm; other current listings say 8:30pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 510,
+      "close": 1230,
+      "openLabel": "8:30am",
+      "closeLabel": "8:30pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 540,
+      "close": 1230,
+      "openLabel": "9:00am",
+      "closeLabel": "8:30pm",
+      "hoursOpen": 11.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 540,
+      "close": 1230,
+      "openLabel": "9:00am",
+      "closeLabel": "8:30pm",
+      "hoursOpen": 11.5
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -148,7 +227,32 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 1.34
+   "distanceMiles": 1.34,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Westminster Bowling plaza lot",
+    "suggestedAddress": "6427 Westminster Blvd, Westminster, CA 92683",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taty%27s+Specialty+Coffee+%26+Tea%2C+6427+Westminster+Blvd%2C+Westminster%2C+CA+92683",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free plaza lot on site",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm a free private parking lot plus street parking for this Westminster branch, and a visitor post describes ample plaza parking. No review of lot size at peak or any time limit found; the 30-minute spots mentioned online belong to the Brookhurst branch, not this one.",
+    "sources": [
+     {
+      "label": "Listing amenities",
+      "url": "https://www.bobaplaces.com/california/westminster/tatys-specialty-coffee-tea"
+     },
+     {
+      "label": "Reviews via LocalityBiz",
+      "url": "https://localitybiz.com/32044925/taty%27s-specialty-coffee-%26-tea-westminster"
+     }
+    ]
+   }
   },
   {
    "name": "Cortado Coffee",
@@ -167,7 +271,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–5:00pm",
     "closeMinutes": 1020,
     "closeLabel": "5:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1020,
+      "openLabel": "6:30am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -206,7 +336,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 1.74
+   "distanceMiles": 1.74,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shared plaza lot at Cortado Coffee",
+    "suggestedAddress": "9240 Garden Grove Blvd Ste 8, Garden Grove, CA 92844",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cortado+Coffee%2C+9240+Garden+Grove+Blvd+Ste+8%2C+Garden+Grove%2C+CA+92844",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Many spots are marked reserved for the school in the plaza",
+     "Lot is moderately busy on weekends"
+    ],
+    "summary": "Large free plaza lot on site, but watch for reserved spots",
+    "evidence": "confirmed",
+    "evidenceNote": "A Nov 2026 Yelp reviewer found a large shared lot with no trouble parking, while another warns many spots say reserved for the school in the plaza. Free parking lot listed; no time limit found.",
+    "sources": [
+     {
+      "label": "Yelp reviews",
+      "url": "https://en.yelp.ch/biz/cortado-coffee-garden-grove?hrid=xuLKQ3uM7JBSMksWiCB4hg"
+     },
+     {
+      "label": "Yelp search listing",
+      "url": "https://www.yelp.com/search?find_desc=Coffee&find_loc=Garden+Grove%2C+CA"
+     }
+    ]
+   }
   },
   {
    "name": "Cafe Orange",
@@ -225,7 +383,28 @@ window.STUDY_DATA = {
     "weekend": "9:00am–9:00pm",
     "closeMinutes": 1260,
     "closeLabel": "9:00pm",
-    "note": "Closed Sunday"
+    "note": "Closed Sunday",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 540,
+      "close": 1260,
+      "openLabel": "9:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 540,
+      "close": 1260,
+      "openLabel": "9:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": true
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -264,7 +443,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 1.92
+   "distanceMiles": 1.92,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shared plaza lot at Cafe Orange",
+    "suggestedAddress": "9436 Garden Grove Blvd, Garden Grove, CA 92844",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+Orange%2C+9436+Garden+Grove+Blvd%2C+Garden+Grove%2C+CA+92844",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Shared lot can be packed on Saturdays",
+     "You may need to park around the building"
+    ],
+    "summary": "Free plaza lot on site, tight on weekends",
+    "evidence": "confirmed",
+    "evidenceNote": "Reviews split by timing: plenty of parking on ordinary visits, but a Saturday visit found the shared plaza pretty packed and one reviewer called parking terrible with spots around the building. Free lot listed; no time limit found.",
+    "sources": [
+     {
+      "label": "Yelp reviews",
+      "url": "https://www.yelp.com/biz/cafe-orange-garden-grove"
+     },
+     {
+      "label": "Google reviews via Wanderlog",
+      "url": "https://wanderlog.com/place/details/5688776/cafe-orange"
+     }
+    ]
+   }
   },
   {
    "name": "Da Vien Coffee",
@@ -279,7 +486,33 @@ window.STUDY_DATA = {
     "weekend": "6:00am–10:00pm",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": "Places showed Thursday till 9:00pm"
+    "note": "Places showed Thursday till 9:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -318,7 +551,36 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 2.03
+   "distanceMiles": 2.03,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Da Vien Coffee",
+    "suggestedAddress": "9562 Garden Grove Blvd Ste A, Garden Grove, CA 92844",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Da+Vien+Coffee%2C+9562+Garden+Grove+Blvd+Ste+A%2C+Garden+Grove%2C+CA+92844",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "limited",
+    "walkMinutes": 0,
+    "warnings": [
+     "Small lot shared with the market next door",
+     "Parking is rough from lunch through afternoon and on weekends",
+     "Easiest early in the morning"
+    ],
+    "summary": "Free plaza lot on site, but small and often crowded",
+    "evidence": "confirmed",
+    "evidenceNote": "Repeated reviews, including Nov 2026, call parking a nightmare or tricky from noon into the afternoon and on weekends; the lot is small and crowded around the market, though mornings are easy. Free lot listed; no time limit found, so the risk is finding a spot, not a posted limit.",
+    "sources": [
+     {
+      "label": "Yelp reviews",
+      "url": "https://www.yelp.co.nz/biz/da-vien-coffee-garden-grove-3"
+     },
+     {
+      "label": "Review summary",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4efaf34189963500d1f/"
+     }
+    ]
+   }
   },
   {
    "name": "Da Vien Coffee (Drive-thru)",
@@ -333,7 +595,33 @@ window.STUDY_DATA = {
     "weekend": "6:00am–10:00pm",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -376,7 +664,39 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 2.96
+   "distanceMiles": 2.96,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Da Vien on-site lot",
+    "suggestedAddress": "5930 Cerritos Ave, Cypress, CA 90630",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Da%20Vien%20Coffee%205930%20Cerritos%20Ave%20Cypress%20CA%2090630",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed; no time limit found in sources.",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Medium lot; finding a spot can be hit or miss.",
+     "Drive-thru wraps the building, so reversing out of spaces can be hard."
+    ],
+    "summary": "Free on-site lot, but spots are hit or miss and the drive-thru makes exiting awkward.",
+    "evidence": "partial",
+    "evidenceNote": "Google-review summaries list free lot/street parking and describe a medium lot; no plaza time-limit policy found.",
+    "sources": [
+     {
+      "label": "Reviews and amenities",
+      "url": "https://www.top-rated.online/cities/Cypress/place/p/15352165/Da+Vien+Coffee+%28Drive-thru%29"
+     },
+     {
+      "label": "Google reviews via Crema",
+      "url": "https://cremaapp.com/shop/70164c31-db51-4549-a903-08388a9c44f8"
+     },
+     {
+      "label": "Yelp",
+      "url": "https://en.yelp.com.ph/biz/da-vien-coffee-cypress?hrid=EBhFPesy8P3C4cd2WqHFnw&osq=Vietnamese+Coffee"
+     }
+    ]
+   }
   },
   {
    "name": "September",
@@ -395,7 +715,33 @@ window.STUDY_DATA = {
     "weekend": "9:00am–10:00pm",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 540,
+      "close": 1320,
+      "openLabel": "9:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 540,
+      "close": 1320,
+      "openLabel": "9:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 540,
+      "close": 1320,
+      "openLabel": "9:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 13.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -433,7 +779,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 2.97
+   "distanceMiles": 2.97,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Lot at September Cafe",
+    "suggestedAddress": "9547 Bolsa Ave Ste A, Westminster, CA 92683",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=September%2C+9547+Bolsa+Ave+Ste+A%2C+Westminster%2C+CA+92683",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Lot is only small to medium, so peak times may fill it",
+     "Free street parking is the backup"
+    ],
+    "summary": "Free lot on site, small to medium in size",
+    "evidence": "partial",
+    "evidenceNote": "Google review data lists a free parking lot, described as small to medium with spots usually easy to find, plus free street parking. No time limit or peak-hour failure found in sources.",
+    "sources": [
+     {
+      "label": "Google reviews via Top-Rated",
+      "url": "https://www.top-rated.online/cities/Garden+Grove/place/p/13496220/September+Cafe"
+     },
+     {
+      "label": "Cafe listing",
+      "url": "https://laptopfriendlycafe.com/cafes/garden-grove/september-coffee-tea"
+     }
+    ]
+   }
   },
   {
    "name": "Teascape Coffee and Tea Bar",
@@ -452,7 +826,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–12:00am",
     "closeMinutes": 1440,
     "closeLabel": "12:00am",
-    "note": "Places and Yelp list midnight close; some older listings show earlier hours, so confirm before a late session"
+    "note": "Places and Yelp list midnight close; some older listings show earlier hours, so confirm before a late session",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1440,
+      "openLabel": "8:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 16.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1440,
+      "openLabel": "8:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 16.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1440,
+      "openLabel": "8:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 16.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -496,7 +896,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 2.97
+   "distanceMiles": 2.97,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shared plaza lot at Teascape",
+    "suggestedAddress": "9774 Katella Ave, Anaheim, CA 92804",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teascape%20Coffee%20and%20Tea%20Bar%209774%20Katella%20Ave%20Anaheim%20CA%2092804",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Easy to miss from Katella; turn in by the recycling center."
+    ],
+    "summary": "Free in the large shared lot on site; spots are usually easy to find.",
+    "evidence": "partial",
+    "evidenceNote": "Reviews say large shared lot, plenty of spots, easy; no posted time limit found online.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://www.themugsusa.com/catalog/california/anaheim/cafe/teascape-coffee-and-tea-bar"
+     },
+     {
+      "label": "Listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4eeaf341899634ff683/"
+     }
+    ]
+   }
   },
   {
    "name": "INC Coffee Roasters",
@@ -515,7 +942,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–6:00pm Sat, 7:00am–3:00pm Sun",
     "closeMinutes": 1080,
     "closeLabel": "6:00pm",
-    "note": "Sunday closes early at 3:00pm"
+    "note": "Sunday closes early at 3:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 900,
+      "openLabel": "7:00am",
+      "closeLabel": "3:00pm",
+      "hoursOpen": 8.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -557,7 +1010,43 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 2.99
+   "distanceMiles": 2.99,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Apartment-complex lot at INC Coffee Roasters",
+    "suggestedAddress": "7451 Edinger Ave Ste 115, Huntington Beach, CA 92647",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=INC%20Coffee%20Roasters%207451%20Edinger%20Ave%20Huntington%20Beach%20CA%2092647",
+    "cost": "validation",
+    "costDetail": "Reviewers report 2 free hours with a code/QR validation inside the shop; prepaid/paid parking also listed. Rate after 2 hours not confirmed.",
+    "timeLimit": "2 free hours with code inside",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "Timed, limited parking with signs everywhere; read the restrictions before leaving the car.",
+     "A session over 2 hours may cost money; reviewers suggest walking over from Bella Terra instead."
+    ],
+    "summary": "On-site lot with 2 free hours via a code inside; not a free all-day lot.",
+    "evidence": "partial",
+    "evidenceNote": "Aug 2025 Google review says 2 free hours, go inside for code; Atly and an Instagram visit also mention prepaid/QR validation. Listings conflict (free + paid), and no official rate page was found, so this is not the plain free lot the earlier field suggested.",
+    "sources": [
+     {
+      "label": "Google reviews via Restaurantji",
+      "url": "https://www.restaurantji.com/ca/huntington-beach/able-coffee-roasters-/comments/"
+     },
+     {
+      "label": "Atly review summary",
+      "url": "https://www.atly.com/location/INCCOFFEEROASTERS1"
+     },
+     {
+      "label": "Corner reviews",
+      "url": "https://www.corner.inc/place/p1dAb5r1c2mq"
+     },
+     {
+      "label": "Wanderlog reviews",
+      "url": "https://wanderlog.com/place/details/1055426/inc-coffee-roasters"
+     }
+    ]
+   }
   },
   {
    "name": "Coffee &",
@@ -572,7 +1061,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–6:00pm Sat, 8:00am–6:00pm Sun",
     "closeMinutes": 1080,
     "closeLabel": "6:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1080,
+      "openLabel": "8:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 10.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -614,7 +1129,38 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 3.22
+   "distanceMiles": 3.22,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at 4959 Katella Ave (Mitsuwa center)",
+    "suggestedAddress": "4959 Katella Ave, Cypress, CA 90720",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coffee%20%26%204959%20Katella%20Ave%20Cypress%20CA%2090720",
+    "cost": "free",
+    "costDetail": "Free parking praised in visit posts; no time limit found in sources.",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Shared plaza with Mitsuwa Marketplace, so peak grocery hours may be busier (crowding not yet reported for this new branch)."
+    ],
+    "summary": "Free shared plaza lot at the Mitsuwa center; no time limit found.",
+    "evidence": "partial",
+    "evidenceNote": "Visit posts contrast this branch's free parking with scarce parking in Buena Park; leasing brochure confirms Coffee & and Mitsuwa share 4959 Katella. No official parking policy found.",
+    "sources": [
+     {
+      "label": "Instagram visit",
+      "url": "https://www.instagram.com/reel/DaYb9TiP_jE/"
+     },
+     {
+      "label": "Plaza leasing brochure",
+      "url": "https://cdn.prod.website-files.com/66fe5dfa99dc61d3a62ba899/68aceb1e609d765fad698b6d_Katella Ave & Siboney St_Marketing Brochure_Beta_2025.pdf"
+     },
+     {
+      "label": "Shop site",
+      "url": "https://coffeen4u.com/"
+     }
+    ]
+   }
   },
   {
    "name": "Boban",
@@ -633,7 +1179,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–7:00pm",
     "closeMinutes": 1140,
     "closeLabel": "7:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -672,7 +1244,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 3.41
+   "distanceMiles": 3.41,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Boban on-site lot",
+    "suggestedAddress": "9952 Valley View St, Cypress, CA 90630",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Boban%209952%20Valley%20View%20St%20Cypress%20CA%2090630",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking; usually plenty per listings.",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "One review called parking limited, against most reviewers who say tons or plenty."
+    ],
+    "summary": "Free on-site lot that most reviewers call plentiful.",
+    "evidence": "confirmed",
+    "evidenceNote": "Multiple Yelp/Google reviews say tons/plenty/loads of parking in its own dedicated lot; amenities list free lot. No time limit mentioned.",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://m.yelp.com.au/biz/boban-cypress-2"
+     },
+     {
+      "label": "Amenities and reviews",
+      "url": "https://www.top-rated.online/cities/Cypress/place/p/15363703/Boban"
+     }
+    ]
+   }
   },
   {
    "name": "Phin Smith",
@@ -687,7 +1286,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–4:00pm",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": "Mon–Thu till 8:00pm; Fri–Sun till 4:00pm"
+    "note": "Mon–Thu till 8:00pm; Fri–Sun till 4:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 960,
+      "openLabel": "8:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 8.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 960,
+      "openLabel": "8:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 8.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -726,7 +1351,45 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 3.45
+   "distanceMiles": 3.45,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Pine St parking lot, Historic Main Street",
+    "suggestedAddress": "Pine St off Acacia Pkwy, Garden Grove, CA 92840",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pine+St+Parking+Lot+Garden+Grove+CA+92840",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 1,
+    "warnings": [
+     "Enter from Acacia Pkwy by turning onto Pine St",
+     "Some Main St street spots have restricted times, so read the signs",
+     "Parking gets limited during Main Street events and Friday car shows",
+     "A Main Street review also gives plus code 8554Q3F6+X4 for the lot across from the cafe"
+    ],
+    "summary": "Free Pine St lot behind Main Street, better than restricted curbside spots",
+    "evidence": "partial",
+    "evidenceNote": "A July 2026 Main Street car-show page directs drivers to take Acacia Parkway and turn on Pine Street to reach the parking area in the middle section of Main Street, and 2026 event posts name Pine St parking as the available lot. Yelp Main Street reviews describe free parking in a lot right across from Phin Smith and lots behind the stores, with plus code 8554Q3F6+X4. One cafe reviewer warns some street spots have restricted times and another advises reading signs to avoid a ticket. No official city page confirming the lot's own time limit was found, so the exact limit stays unconfirmed.",
+    "sources": [
+     {
+      "label": "Main Street car show parking directions",
+      "url": "https://orangecounty.buickclub.org/event/main-street-garden-grove-car-show/"
+     },
+     {
+      "label": "Yelp Main Street Garden Grove",
+      "url": "https://www.yelp.com/biz/main-street-garden-grove-garden-grove?osq=Parking"
+     },
+     {
+      "label": "Phin Smith reviews via Wanderlog",
+      "url": "https://wanderlog.com/place/details/450243/phin-smith--garden-grove"
+     },
+     {
+      "label": "Tripadvisor review",
+      "url": "https://www.tripadvisor.ca/ShowUserReviews-g32420-d17734568-r714523151-Phin_Smith_Coffee-Garden_Grove_California.html"
+     }
+    ]
+   }
   },
   {
    "name": "7 Leaves Cafe Anaheim",
@@ -745,7 +1408,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–11:00pm Sat, 7:00am–10:00pm Sun",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": "Friday and Saturday until 11:00pm"
+    "note": "Friday and Saturday until 11:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1380,
+      "openLabel": "7:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 16.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1320,
+      "openLabel": "7:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -789,7 +1478,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 3.57
+   "distanceMiles": 3.57,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "7 Leaves private lot",
+    "suggestedAddress": "2429 W Ball Rd, Anaheim, CA 92804",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7%20Leaves%20Cafe%202429%20W%20Ball%20Rd%20Anaheim%20CA%2092804",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Drive-thru traffic keeps the lot moving."
+    ],
+    "summary": "Free lot on site; capacity at peak times is not well documented.",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm free parking lot / private lot; no review found on capacity or time limit.",
+    "sources": [
+     {
+      "label": "Listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4efaf34189963500d0d/"
+     },
+     {
+      "label": "Boba Places",
+      "url": "https://www.bobaplaces.com/california/anaheim/7-leaves-cafe"
+     }
+    ]
+   }
   },
   {
    "name": "Factory Tea Bar",
@@ -808,7 +1524,33 @@ window.STUDY_DATA = {
     "weekend": "11:00am–11:00pm",
     "closeMinutes": 1380,
     "closeLabel": "11:00pm",
-    "note": "Fri–Sat till 2:00am per Places and shop site; one Nov 2026 aggregator listed shorter hours, verify before a late night"
+    "note": "Fri–Sat till 2:00am per Places and shop site; one Nov 2026 aggregator listed shorter hours, verify before a late night",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -847,7 +1589,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 3.68
+   "distanceMiles": 3.68,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Strip-mall lot at Factory Tea Bar",
+    "suggestedAddress": "10487 Bolsa Ave, Westminster, CA 92683",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Factory+Tea+Bar%2C+10487+Bolsa+Ave%2C+Westminster%2C+CA+92683",
+    "cost": "unconfirmed",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Parking can be limited when the plaza's other shops are busy",
+     "Late-night visits found parking decent"
+    ],
+    "summary": "Shared strip-mall lot on site, can fill at busy times",
+    "evidence": "partial",
+    "evidenceNote": "2026 Yelp reviews place it in a strip mall where parking can be limited at times, though a late-night visit found it decent. No source states the cost or any time limit, so cost stays unconfirmed rather than assumed free.",
+    "sources": [
+     {
+      "label": "Yelp reviews",
+      "url": "https://www.yelp.com/biz/factory-tea-bar-westminster-westminster?page_src=related_bizes"
+     },
+     {
+      "label": "Shop site",
+      "url": "https://www.factoryteabar.com/"
+     }
+    ]
+   }
   },
   {
    "name": "Kei Coffee House",
@@ -862,7 +1632,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–9:00pm",
     "closeMinutes": 1260,
     "closeLabel": "9:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -901,7 +1697,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 3.77
+   "distanceMiles": 3.77,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shopping center lot at Kei Coffee House",
+    "suggestedAddress": "15691 Brookhurst St, Westminster, CA 92683",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kei+Coffee+House%2C+15691+Brookhurst+St%2C+Westminster%2C+CA+92683",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Weekends fill the close spots, so expect a walk across the center"
+    ],
+    "summary": "Huge free shopping center lot on site",
+    "evidence": "confirmed",
+    "evidenceNote": "Nov 2026 Yelp reviewers describe a huge shopping center with plenty or a ton of parking, just not always close when packed, and Yelp highlights free parking. No time limit found.",
+    "sources": [
+     {
+      "label": "Yelp reviews",
+      "url": "https://www.yelp.com/biz/kei-coffee-house-westminster-2"
+     },
+     {
+      "label": "Cafe visit report",
+      "url": "https://www.theseconddiscovery.com/2026/07/05/westminster-coffee-shop-kei-coffee-house/"
+     }
+    ]
+   }
   },
   {
    "name": "Moon Cha",
@@ -920,7 +1743,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–7:00pm",
     "closeMinutes": 1140,
     "closeLabel": "7:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -962,7 +1811,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 3.97
+   "distanceMiles": 3.97,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at 6829 Warner Ave",
+    "suggestedAddress": "6829 Warner Ave, Huntington Beach, CA 92647",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Moon%20Cha%206829%20Warner%20Ave%20Huntington%20Beach%20CA%2092647",
+    "cost": "free",
+    "costDetail": "Yelp tags free parking; lot size and any time limit not confirmed.",
+    "timeLimit": "",
+    "longStay": "unconfirmed",
+    "walkMinutes": null,
+    "warnings": [
+     "Free parking is listed, but no review I found describes lot size, crowding or a time limit."
+    ],
+    "summary": "Free parking listed at the plaza; size and time limit unconfirmed.",
+    "evidence": "partial",
+    "evidenceNote": "Yelp consistently tags free parking and reviewers study for hours, but no source describes the lot itself, so long-stay comfort stays unconfirmed.",
+    "sources": [
+     {
+      "label": "Yelp study search",
+      "url": "https://www.yelp.co.uk/search?find_desc=Study&find_loc=Huntington+Beach%2C+CA"
+     },
+     {
+      "label": "Roadtrippers/Yelp details",
+      "url": "https://maps.roadtrippers.com/us/huntington-beach-ca/food-drink/moon-cha-huntington-beach-ca--0"
+     }
+    ]
+   }
   },
   {
    "name": "Brew Story",
@@ -981,7 +1857,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–7:00pm",
     "closeMinutes": 1140,
     "closeLabel": "7:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -1019,7 +1921,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 3.97
+   "distanceMiles": 3.97,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Beach Warner Plaza lot",
+    "suggestedAddress": "16889 Beach Blvd, Huntington Beach, CA 92647",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Beach%20Warner%20Plaza%2016889%20Beach%20Blvd%20Huntington%20Beach%20CA",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed; no time limit found.",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Large lot can still get quite full, per a review; weekend mornings are the cafe's peak."
+    ],
+    "summary": "Free Beach Warner Plaza lot (109 spaces), usually plenty.",
+    "evidence": "confirmed",
+    "evidenceNote": "LoopNet lists Beach Warner Plaza with 109 spaces and Brew Story as a tenant; reviewers who stayed several hours call parking plenty, with one noting it can fill.",
+    "sources": [
+     {
+      "label": "Beach Warner Plaza listing",
+      "url": "https://www.loopnet.com/Listing/16889-16929-Beach-Blvd-Huntington-Beach-CA/20178272/"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://businessesmap.com/us/ca/huntington-beach/coffee-shops/brew-story"
+     }
+    ]
+   }
   },
   {
    "name": "Trung Nguyen E-Coffee",
@@ -1038,7 +1967,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–8:00pm",
     "closeMinutes": 1020,
     "closeLabel": "5:00pm",
-    "note": "Weekend hours differ by listing: Places says 8:00am–8:00pm, Yelp says 7:00am–7:00pm"
+    "note": "Weekend hours differ by listing: Places says 8:00am–8:00pm, Yelp says 7:00am–7:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -1082,7 +2037,40 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 4.07
+   "distanceMiles": 4.07,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Small shared lot at Euclid and 5th",
+    "suggestedAddress": "427 N Euclid St, Santa Ana, CA 92703",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Trung%20Nguyen%20E-Coffee%20427%20N%20Euclid%20St%20Santa%20Ana%20CA%2092703%20parking",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed; no posted time limit found in sources",
+    "timeLimit": "",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "Small lot shared with adjacent businesses; reviewers say it can fill at peak times",
+     "You may need curbside or residential street parking a couple of minutes away",
+     "Check street signs before a long session"
+    ],
+    "summary": "Small free shared lot; arrive off-peak or expect street parking",
+    "evidence": "partial",
+    "evidenceNote": "Reviews confirm a small shared lot and peak difficulty, but no source states a posted time limit",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.themugsusa.com/catalog/california/santa-ana/coffee-shop/trung-nguyen-e-coffee"
+     },
+     {
+      "label": "Wanderlog reviews",
+      "url": "https://wanderlog.com/place/details/8660294/trung-nguyen-e-coffee"
+     },
+     {
+      "label": "Listing amenities",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4faaf34189963511b6c/"
+     }
+    ]
+   }
   },
   {
    "name": "Solid Coffee Roasters - Huntington Beach",
@@ -1101,7 +2089,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–7:00pm",
     "closeMinutes": 1140,
     "closeLabel": "7:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -1140,7 +2154,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 4.09
+   "distanceMiles": 4.09,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shared plaza lot at Beach and Warner",
+    "suggestedAddress": "7862 Warner Ave, Huntington Beach, CA 92647",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Solid%20Coffee%20Roasters%207862%20Warner%20Ave%20Huntington%20Beach%20CA%2092647",
+    "cost": "free",
+    "costDetail": "Free but tight, per Yelp reviewers; no time limit found.",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Busy plaza with many restaurants; parking called tight and tricky at times.",
+     "Sunday mornings get busy, with church-service traffic in the same plaza."
+    ],
+    "summary": "Free shared plaza lot, but tight at busy times.",
+    "evidence": "confirmed",
+    "evidenceNote": "Sep 2026 Yelp review: parking is tight but free; Jun 2026 review blames a busy restaurant plaza. No time-limit policy found.",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com/biz/solid-coffee-roasters-huntington-beach?hrid=GZaadAluMZ1E0gDCdPlwNg&osq=Matcha+Latte"
+     },
+     {
+      "label": "Shop site",
+      "url": "https://www.solidcoffeeroasters.com/"
+     }
+    ]
+   }
   },
   {
    "name": "7 Leaves Cafe",
@@ -1155,7 +2197,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–10:00pm",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1320,
+      "openLabel": "6:30am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1320,
+      "openLabel": "7:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1320,
+      "openLabel": "7:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -1193,7 +2261,39 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 4.21
+   "distanceMiles": 4.21,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Campus View Center shared lot",
+    "suggestedAddress": "9111 Valley View St, Cypress, CA 90630",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7%20Leaves%20Cafe%209111%20Valley%20View%20St%20Cypress%20CA%2090630",
+    "cost": "free",
+    "costDetail": "Free parking lot plus free street parking listed; no time limit found.",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Shared strip-mall lot (gym, pizza, other shops) across from Cypress College; parking is hit or miss when busy.",
+     "You may need to wait or use street parking at peak times."
+    ],
+    "summary": "Free shared strip-mall lot across from Cypress College; hit or miss when busy.",
+    "evidence": "confirmed",
+    "evidenceNote": "Listings confirm free lot/street parking in Campus View Center; reviews split between plenty and hit-or-miss, with street parking as the fallback.",
+    "sources": [
+     {
+      "label": "Review report",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4efaf34189963500d23/"
+     },
+     {
+      "label": "Customer reviews",
+      "url": "https://restaurants-cafes.com/california/Cypress/7_Leaves_Cafe_Cypress"
+     },
+     {
+      "label": "Apple Maps listing",
+      "url": "https://maps.apple.com/place?place-id=I8057D90CBAD00CBE&address=9111+Valley+View+St%2C+Unit+101%2C+Cypress%2C+CA+90630%2C+United+States&coordinate=33.830119%2C-118.028698&name=7+Leaves+Cafe&_provider=9902"
+     }
+    ]
+   }
   },
   {
    "name": "Peet's Coffee",
@@ -1208,7 +2308,33 @@ window.STUDY_DATA = {
     "weekend": "6:00am–7:30pm",
     "closeMinutes": 1140,
     "closeLabel": "7:00pm",
-    "note": "Friday until 7:30pm on the shop site; other listings disagree, so verify before a late visit"
+    "note": "Friday until 7:30pm on the shop site; other listings disagree, so verify before a late visit",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 330,
+      "close": 1140,
+      "openLabel": "5:30am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 13.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1170,
+      "openLabel": "6:00am",
+      "closeLabel": "7:30pm",
+      "hoursOpen": 13.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1170,
+      "openLabel": "6:00am",
+      "closeLabel": "7:30pm",
+      "hoursOpen": 13.5
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -1246,7 +2372,38 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 4.23
+   "distanceMiles": 4.23,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "The Shops at Rossmoor shared lot",
+    "suggestedAddress": "12203 Seal Beach Blvd, Seal Beach, CA 90740",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Shops%20at%20Rossmoor%2012235%20Seal%20Beach%20Blvd%20Seal%20Beach%20CA",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed; no time limit found.",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "One review said parking close to the shop can be a problem; the wider center lot is huge, so park farther out."
+    ],
+    "summary": "Huge free shared lot at The Shops at Rossmoor; close spots fill first.",
+    "evidence": "confirmed",
+    "evidenceNote": "Peet's own page places it in a shopping center; LoopNet lists The Shops at Rossmoor with 3,923 spaces and Peet's as a tenant. Listings say free lot.",
+    "sources": [
+     {
+      "label": "Peet's store page",
+      "url": "https://www.peets.com/pages/store/seal-beach"
+     },
+     {
+      "label": "Shops at Rossmoor listing",
+      "url": "https://www.loopnet.com/Listing/12235-Seal-Beach-Blvd-Seal-Beach-CA/12086115/"
+     },
+     {
+      "label": "Review report",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4f5af3418996350aef5/"
+     }
+    ]
+   }
   },
   {
    "name": "TONLE Coffee and Tea",
@@ -1261,7 +2418,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–9:00pm Sat, 8:00am–8:00pm Sun",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": "Friday and Saturday until 9:00pm"
+    "note": "Friday and Saturday until 9:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 450,
+      "close": 1200,
+      "openLabel": "7:30am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1260,
+      "openLabel": "8:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -1299,7 +2482,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "coast",
-   "distanceMiles": 4.8
+   "distanceMiles": 4.8,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Small private lot at TONLE (street parking fallback)",
+    "suggestedAddress": "10525 Los Alamitos Blvd, Los Alamitos, CA 90720",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=TONLE%20Coffee%20and%20Tea%2010525%20Los%20Alamitos%20Blvd%20Los%20Alamitos%20CA%2090720",
+    "cost": "unconfirmed",
+    "costDetail": "Private lot; no source states a fee or time limit, so cost stays unconfirmed rather than assumed free.",
+    "timeLimit": "",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "Really small, tight lot; reviewers have had to park down the street and walk when busy.",
+     "Many spaces are signed for other businesses in the complex, so check signs before leaving the car for hours."
+    ],
+    "summary": "Tiny private lot with signed spaces; street and neighborhood parking nearby is the fallback.",
+    "evidence": "partial",
+    "evidenceNote": "Yelp reviews agree the lot is tight/small, note other-business spaces, and point to street/neighborhood parking nearby. No fee or time-limit source found.",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com.au/biz/tonle-coffee-and-tea-los-alamitos"
+     },
+     {
+      "label": "Roadtrippers reviews",
+      "url": "https://maps.roadtrippers.com/us/los-alamitos-ca/food-drink/tonle-coffee-and-tea-los-alamitos-ca--0"
+     }
+    ]
+   }
   },
   {
    "name": "Ding Tea Near Disney",
@@ -1318,7 +2529,33 @@ window.STUDY_DATA = {
     "weekend": "9:00am–11:00pm",
     "closeMinutes": 1380,
     "closeLabel": "11:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 540,
+      "close": 1380,
+      "openLabel": "9:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 540,
+      "close": 1380,
+      "openLabel": "9:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 540,
+      "close": 1380,
+      "openLabel": "9:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 14.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1361,7 +2598,39 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 5.12
+   "distanceMiles": 5.12,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Ding Tea",
+    "suggestedAddress": "2306 S Harbor Blvd, Anaheim, CA 92802",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ding%20Tea%20Near%20Disney%202306%20S%20Harbor%20Blvd%20Anaheim%20CA%2092802",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Check the lot signs when you arrive: no time limit was found online, but that is not proof there is none this close to Disneyland.",
+     "Disney and convention crowds can fill the area on weekends."
+    ],
+    "summary": "Free plaza lot on site with plenty of parking in reviews; read the signs before a long session.",
+    "evidence": "partial",
+    "evidenceNote": "Google amenities list free parking lot; reviews say plenty/easy. I found no public review mentioning a Disney ban, towing, or a time limit, and no plaza policy page.",
+    "sources": [
+     {
+      "label": "Google amenities",
+      "url": "https://www.top-rated.online/cities/Anaheim/place/p/5449235/Ding+Tea"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.restaurantji.com/ca/anaheim/ding-tea-near-disney-/"
+     },
+     {
+      "label": "Tripadvisor",
+      "url": "https://www.tripadvisor.co.nz/Restaurant_Review-g29092-d19680142-Reviews-Ding_Tea-Anaheim_California.html"
+     }
+    ]
+   }
   },
   {
    "name": "Dex Coffee",
@@ -1380,7 +2649,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–8:00pm",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -1418,7 +2713,32 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 5.32
+   "distanceMiles": 5.32,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Dex Coffee",
+    "suggestedAddress": "18065 Magnolia St, Fountain Valley, CA 92708",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dex+Coffee%2C+18065+Magnolia+St%2C+Fountain+Valley%2C+CA+92708",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free plaza lot on site with ample spots",
+    "evidence": "partial",
+    "evidenceNote": "A Jan 2026 review notes ample parking spaces near the gym, a study post lists free parking, and listings show a free on-site lot with plenty of parking. No time limit or crowding complaint found.",
+    "sources": [
+     {
+      "label": "Reviews via MapQuest",
+      "url": "https://www.mapquest.com/us/california/dex-coffee-791936510"
+     },
+     {
+      "label": "Cafe listing",
+      "url": "https://laptopfriendlycafe.com/cafes/garden-grove/dex-coffee"
+     }
+    ]
+   }
   },
   {
    "name": "Intentional Coffee",
@@ -1437,7 +2757,33 @@ window.STUDY_DATA = {
     "weekend": "7:30am–6:00pm Sat, 8:00am–6:00pm Sun",
     "closeMinutes": 1080,
     "closeLabel": "6:00pm",
-    "note": "Older listings showed 9:00pm; current Places hours end at 6:00pm"
+    "note": "Older listings showed 9:00pm; current Places hours end at 6:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 450,
+      "close": 1080,
+      "openLabel": "7:30am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 10.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1080,
+      "openLabel": "8:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 10.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -1481,7 +2827,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 6.38
+   "distanceMiles": 6.38,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Strip mall lot at Intentional Coffee",
+    "suggestedAddress": "1805 W Orangethorpe Ave, Fullerton, CA 92833",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Intentional%20Coffee%201805%20W%20Orangethorpe%20Ave%20Fullerton%20CA%2092833",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Shared with the other plaza businesses, so it can get crowded."
+    ],
+    "summary": "Free strip mall lot on site; reviewers usually find plenty of spots.",
+    "evidence": "partial",
+    "evidenceNote": "Reviews say plenty of parking in the strip mall, one says a bit of a problem because it is shared; no time limit found.",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.sluurpy.us/fullerton/restaurant/3605343/intentional-coffee/reviews"
+     },
+     {
+      "label": "Tripadvisor",
+      "url": "https://www.tripadvisor.ie/Restaurant_Review-g32416-d15056776-Reviews-Intentional_Coffee-Fullerton_California.html#REVIEWS"
+     }
+    ]
+   }
   },
   {
    "name": "Summerfield Tea Bar",
@@ -1500,7 +2873,33 @@ window.STUDY_DATA = {
     "weekend": "9:30am–12:00am",
     "closeMinutes": 1440,
     "closeLabel": "12:00am",
-    "note": "Some older reviews and Yelp search snippets mention 1:00am, but Places and the current Yelp branch page say midnight"
+    "note": "Some older reviews and Yelp search snippets mention 1:00am, but Places and the current Yelp branch page say midnight",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 570,
+      "close": 1440,
+      "openLabel": "9:30am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 14.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 570,
+      "close": 1440,
+      "openLabel": "9:30am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 14.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 570,
+      "close": 1440,
+      "openLabel": "9:30am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 14.5
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1549,7 +2948,40 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 6.54
+   "distanceMiles": 6.54,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Tiny plaza lot at the shop",
+    "suggestedAddress": "1722 W 1st St, Santa Ana, CA 92703",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Summerfield%20Tea%20Bar%201722%20W%201st%20St%20Santa%20Ana%20CA%2092703%20parking",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed; no posted time limit found in sources",
+    "timeLimit": "",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "Tiny plaza lot that reviewers repeatedly say fills fast, especially at peak and late-night study hours",
+     "One reviewer warned some spaces belong to the nail salon and 99 Cents store, so read the signs",
+     "Carpool if meeting friends"
+    ],
+    "summary": "Tiny free plaza lot; parking is the main risk for a long late session",
+    "evidence": "partial",
+    "evidenceNote": "Many reviews, including Oct-Nov 2026, call parking limited or hard; space ownership and time limits were not officially confirmed",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.top-rated.online/cities/Santa+Ana/place/p/15058005/Summerfield+Tea+Bar"
+     },
+     {
+      "label": "Recent review roundup",
+      "url": "https://tabi.place/place/WsALnjRk3PExP6xC6fjf"
+     },
+     {
+      "label": "Reviews with space warning",
+      "url": "https://www.themugsusa.com/catalog/california/santa-ana/tea-house/summerfield-tea-bar"
+     }
+    ]
+   }
   },
   {
    "name": "Artisan by 7 Leaves & Crema Bakery",
@@ -1568,7 +3000,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–6:00pm",
     "closeMinutes": 1080,
     "closeLabel": "6:00pm",
-    "note": "Shop site hours; some aggregators still show an older 9:00pm close"
+    "note": "Shop site hours; some aggregators still show an older 9:00pm close",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -1607,7 +3065,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "garden-grove",
-   "distanceMiles": 6.59
+   "distanceMiles": 6.59,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Artisan by 7 Leaves",
+    "suggestedAddress": "10065 Garfield Ave, Fountain Valley, CA 92708",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Artisan+by+7+Leaves+%26+Crema+Bakery%2C+10065+Garfield+Ave%2C+Fountain+Valley%2C+CA+92708",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Front spots can fill, but the rest of the plaza usually has room"
+    ],
+    "summary": "Free plaza lot on site with tons of parking",
+    "evidence": "confirmed",
+    "evidenceNote": "Reviewers report tons of parking with no issue finding a spot beyond the front row, and listings confirm a free lot with plenty of parking. One low-quality guide claimed a small nightmare lot, which conflicts with the review evidence and was not used. No time limit found.",
+    "sources": [
+     {
+      "label": "Reviews via TheMugsUSA",
+      "url": "https://www.themugsusa.com/catalog/california/fountain-valley/cafe/artisan-by-7-leaves-and-crema-bakery"
+     },
+     {
+      "label": "Listing amenities",
+      "url": "https://www.top-rated.online/cities/Fountain+Valley/place/p/15819810/Artisan+by+7+Leaves+and+Crema+Bakery"
+     }
+    ]
+   }
   },
   {
    "name": "Better Buzz Coffee Fullerton",
@@ -1626,7 +3111,33 @@ window.STUDY_DATA = {
     "weekend": "4:30am–11:00pm",
     "closeMinutes": 1380,
     "closeLabel": "11:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 270,
+      "close": 1380,
+      "openLabel": "4:30am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 18.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 270,
+      "close": 1380,
+      "openLabel": "4:30am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 18.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 270,
+      "close": 1380,
+      "openLabel": "4:30am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 18.5
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1670,7 +3181,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 7.3
+   "distanceMiles": 7.3,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Better Buzz",
+    "suggestedAddress": "1329 S Harbor Blvd, Fullerton, CA 92832",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Better%20Buzz%20Coffee%201329%20S%20Harbor%20Blvd%20Fullerton%20CA%2092832",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Parking can be hard at busy times, and the drive-thru line backs up."
+    ],
+    "summary": "Free plaza lot on site; arrive off-peak because busy times fill it.",
+    "evidence": "partial",
+    "evidenceNote": "Conflicting: one review says lots of parking in the plaza, another summary says hard at busy times; free lot listed.",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://joe.coffee/locations/ca/fullerton/better-buzz-coffee-fullerton-fullerton-3dda0220-59cf-47f0-b533-3a401657da35/"
+     },
+     {
+      "label": "Listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4edaf341899634fdaf0/"
+     }
+    ]
+   }
   },
   {
    "name": "Auria Coffee",
@@ -1689,7 +3227,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–11:00pm",
     "closeMinutes": 1380,
     "closeLabel": "11:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1734,7 +3298,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 7.69
+   "distanceMiles": 7.69,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Lot at Auria Coffee",
+    "suggestedAddress": "5254 Beach Blvd, Buena Park, CA 90621",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Auria%20Coffee%205254%20Beach%20Blvd%20Buena%20Park%20CA%2090621",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "Limited lot; finding a spot can be challenging, especially on weekends.",
+     "Free street parking is listed as the fallback."
+    ],
+    "summary": "Small free lot on site; the risk is finding a spot, not a posted time limit.",
+    "evidence": "partial",
+    "evidenceNote": "Review summaries repeatedly call parking limited/challenging; listing says free street parking and a lot. No time limit found.",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.atly.com/location/AuriaCoffee"
+     },
+     {
+      "label": "Google listing",
+      "url": "https://auria-coffee.menunora.com"
+     }
+    ]
+   }
   },
   {
    "name": "The Classic Cafe",
@@ -1753,7 +3345,33 @@ window.STUDY_DATA = {
     "weekend": "10:00am–9:00pm",
     "closeMinutes": 1260,
     "closeLabel": "9:00pm",
-    "note": "Shop site now says open every day; older posts listed Monday closed, so confirm Mondays"
+    "note": "Shop site now says open every day; older posts listed Monday closed, so confirm Mondays",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 600,
+      "close": 1260,
+      "openLabel": "10:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 600,
+      "close": 1260,
+      "openLabel": "10:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 600,
+      "close": 1260,
+      "openLabel": "10:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1797,7 +3415,44 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 7.77
+   "distanceMiles": 7.77,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Fullerton Public Library lot",
+    "suggestedAddress": "353 W Commonwealth Ave, Fullerton, CA 92832",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fullerton%20Public%20Library%20353%20W%20Commonwealth%20Ave%20Fullerton%20CA%2092832",
+    "cost": "unconfirmed",
+    "costDetail": "No fee found online; check the posted signs",
+    "timeLimit": "Downtown public lots are typically posted 2-3 hours between 9:00am and 4:00pm",
+    "longStay": "limited",
+    "walkMinutes": 2,
+    "warnings": [
+     "The cafe's own back lot is small and street parking around it is scarce.",
+     "Read the library lot signs before a long daytime session; the City posts each lot individually.",
+     "Evenings after the posted hours are the safer bet for a long stay."
+    ],
+    "summary": "Skip the tiny back lot: use the library lot a block away, but daytime limits likely apply.",
+    "evidence": "partial",
+    "evidenceNote": "Reviews point to the library one block away and call cafe parking limited/scarce. City page: public lots individually posted, typically 2-3 hours 9am-4pm. I could not confirm the library lot's own sign.",
+    "sources": [
+     {
+      "label": "City of Fullerton downtown parking",
+      "url": "https://www.cityoffullerton.com/about-us/downtown-fullerton/parking"
+     },
+     {
+      "label": "Google reviews",
+      "url": "https://cremaapp.com/shop/b85f0fff-e45e-4be4-a8f2-9b3006d6d3b7"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.restaurantji.com/ca/fullerton/the-classic-cafe-/comments/"
+     },
+     {
+      "label": "Library",
+      "url": "https://www.fullertonlibrary.org/about-library/locations-and-hours"
+     }
+    ]
+   }
   },
   {
    "name": "Hidden House Coffee",
@@ -1816,7 +3471,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–5:00pm",
     "closeMinutes": 1020,
     "closeLabel": "5:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1859,7 +3540,40 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 8.09
+   "distanceMiles": 8.09,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Garage B (5th and Spurgeon)",
+    "suggestedAddress": "300 East 5th Street, Santa Ana, CA 92701",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Garage%20B%20300%20East%205th%20Street%20Santa%20Ana%20CA%2092701",
+    "cost": "paid",
+    "costDetail": "First 60 minutes free, then $1.75 per hour, $15 daily maximum; automated 24/7 per City of Santa Ana",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 7,
+    "warnings": [
+     "Street parking near the shop was reported as only 2 hours free, so it does not suit a long study session",
+     "Check the marked 'HHC' stalls in the adjacent lot first; a June 2026 video showed them, but availability is not guaranteed",
+     "A paid lot next door was also reported, without a published rate in sources found"
+    ],
+    "summary": "Garage B, about 7 min walk: first hour free, then $1.75/hr, $15 max",
+    "evidence": "confirmed",
+    "evidenceNote": "City page gives Garage B address, rates and 24/7 operation; reviews report 2-hour street parking and marked HHC stalls",
+    "sources": [
+     {
+      "label": "City of Santa Ana downtown parking",
+      "url": "https://santa-ana.gov/parking/"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.restaurantji.com/ca/santa-ana/hidden-house-coffee-/comments/"
+     },
+     {
+      "label": "June 2026 video showing HHC stalls",
+      "url": "https://www.instagram.com/reel/DZLQ07bSOGs/"
+     }
+    ]
+   }
   },
   {
    "name": "Sunny Tea Studio",
@@ -1878,7 +3592,33 @@ window.STUDY_DATA = {
     "weekend": "11:00am–9:30pm",
     "closeMinutes": 1290,
     "closeLabel": "9:30pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1290,
+      "openLabel": "11:00am",
+      "closeLabel": "9:30pm",
+      "hoursOpen": 10.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1290,
+      "openLabel": "11:00am",
+      "closeLabel": "9:30pm",
+      "hoursOpen": 10.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1290,
+      "openLabel": "11:00am",
+      "closeLabel": "9:30pm",
+      "hoursOpen": 10.5
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1922,7 +3662,44 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 8.2
+   "distanceMiles": 8.2,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Plummer Structure",
+    "suggestedAddress": "230 E Chapman Ave, Fullerton, CA 92832",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plummer%20Structure%20230%20E%20Chapman%20Ave%20Fullerton%20CA%2092832",
+    "cost": "paid",
+    "costDetail": "$2.00 daily fee on the City parking map; free Friday and Saturday after 5:00pm and all day Sunday. Parkopedia lists $3.00, so check the entrance sign.",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 8,
+    "warnings": [
+     "The public lot next to the shop is 2 hour parking, so it does not cover a long study session.",
+     "Nearby Wilshire and City Pointe structures are 2 hours, 7:00am to 4:00pm.",
+     "No overnight parking in City lots or structures."
+    ],
+    "summary": "For hours, pay the flat daily fee at Plummer instead of using the 2 hour lot next door.",
+    "evidence": "partial",
+    "evidenceNote": "Shop listing: public parking lot next door, 2 hour parking. City parking map lists Plummer at 230 E Chapman, 421 spaces, $2 daily, free Fri/Sat after 5pm and Sundays, with no time limit shown; the map is undated and Parkopedia says $3, so the entrance sign is final.",
+    "sources": [
+     {
+      "label": "City of Fullerton parking map",
+      "url": "https://www.cityoffullerton.com/home/showpublisheddocument/3030/637459321364270000"
+     },
+     {
+      "label": "City of Fullerton downtown parking",
+      "url": "https://www.cityoffullerton.com/about-us/downtown-fullerton/parking"
+     },
+     {
+      "label": "Sunny Tea listing",
+      "url": "https://www.chamberofcommerce.com/business-directory/california/fullerton/miscellaneous/2026447690-sunny-tea-studio-qing-tian-wu-yu"
+     },
+     {
+      "label": "Fullerton College Hornet on Plummer",
+      "url": "https://fchornetmedia.com/38406/uncategorized/students-no-longer-able-to-park-in-chapman-and-lemon-lot/"
+     }
+    ]
+   }
   },
   {
    "name": "Tierra Mia Coffee",
@@ -1941,7 +3718,33 @@ window.STUDY_DATA = {
     "weekend": "6:30am–10:00pm",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": "Yelp lists a 10:30pm close, while Places and Google-derived listings say 10:00pm"
+    "note": "Yelp lists a 10:30pm close, while Places and Google-derived listings say 10:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1320,
+      "openLabel": "6:30am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 390,
+      "close": 1320,
+      "openLabel": "6:30am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 390,
+      "close": 1320,
+      "openLabel": "6:30am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.5
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -1985,7 +3788,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 8.29
+   "distanceMiles": 8.29,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "On-site lot at the shop",
+    "suggestedAddress": "1708 S Main St, Santa Ana, CA 92707",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tierra%20Mia%20Coffee%201708%20S%20Main%20St%20Santa%20Ana%20CA%2092707%20parking",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed; no posted time limit found in sources",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Weekends stay busy, though an Oct 2026 reviewer still found plenty of parking in an easy-to-access lot"
+    ],
+    "summary": "Free on-site lot with plenty of parking in recent reviews",
+    "evidence": "partial",
+    "evidenceNote": "Oct 2026 review for this branch says plenty of parking; listings say free, but no official time-limit policy was found",
+    "sources": [
+     {
+      "label": "Travel Santa Ana with Yelp reviews",
+      "url": "https://www.travelsantaana.com/listing/tierra-mia-coffee/387/"
+     },
+     {
+      "label": "Listing amenities",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4d2af341899634f27c8/"
+     }
+    ]
+   }
   },
   {
    "name": "Smoking Tiger Coffee & Bread",
@@ -2004,7 +3834,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–10:00pm Sat, 8:00am–8:00pm Sun",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": "Sunday closes earlier; Places briefly showed a shorter Wednesday, Yelp lists 10:00pm"
+    "note": "Sunday closes earlier; Places briefly showed a shorter Wednesday, Yelp lists 10:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2045,7 +3901,30 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 8.39
+   "distanceMiles": 8.39,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Smoking Tiger",
+    "suggestedAddress": "4600 Beach Blvd, Buena Park, CA 90621",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Smoking%20Tiger%20Coffee%204600%20Beach%20Blvd%20Buena%20Park%20CA%2090621",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Weekend afternoons get busy inside, even if the lot copes."
+    ],
+    "summary": "Free, spacious plaza lot on site.",
+    "evidence": "partial",
+    "evidenceNote": "Yelp highlights free parking; a 2026 review calls the lot spacious. No time limit found.",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com/biz/smoking-tiger-coffee-and-bread-buena-park-2?hrid=um3v-ES3jt7i-v5NrO1o1g"
+     }
+    ]
+   }
   },
   {
    "name": "Stereoscope Coffee",
@@ -2064,7 +3943,33 @@ window.STUDY_DATA = {
     "weekend": "6:00am–8:00pm Sat, 7:00am–8:00pm Sun",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1200,
+      "openLabel": "6:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1200,
+      "openLabel": "6:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2108,7 +4013,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 8.43
+   "distanceMiles": 8.43,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Stereoscope",
+    "suggestedAddress": "4542 Beach Blvd, Buena Park, CA 90621",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stereoscope%20Coffee%204542%20Beach%20Blvd%20Buena%20Park%20CA%2090621",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Large lot, but one reviewer calls finding a spot hit or miss."
+    ],
+    "summary": "Free plaza lot on site; it is large, though spots can be hit or miss.",
+    "evidence": "partial",
+    "evidenceNote": "Free parking lot listed; reviews split between plenty and hit-or-miss. No time limit found.",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://localitybiz.com/32046610/stereoscope-coffee-buena-park"
+     },
+     {
+      "label": "Listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4deaf341899634f5c75/"
+     }
+    ]
+   }
   },
   {
    "name": "Play Coffee Orange",
@@ -2127,7 +4059,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–8:00pm",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -2171,7 +4129,41 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 8.59
+   "distanceMiles": 8.59,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Lot 10 - Lemon Street Parking Structure",
+    "suggestedAddress": "130 N. Lemon Street, Orange, CA 92866",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lemon%20Street%20Parking%20Structure%20130%20N%20Lemon%20Street%20Orange%20CA%2092866",
+    "cost": "free",
+    "costDetail": "Free structure and surface lot; Old Towne paid parking nearby runs 9:00am-6:00pm daily",
+    "timeLimit": "Posted signage at the free lot; exact limit unconfirmed",
+    "longStay": "caution",
+    "walkMinutes": 9,
+    "warnings": [
+     "Do not rely on old 'free street parking' listings: meters went live in 2026, with Plaza Circle $2.00/hr and other streets $1.50/hr, both 3-hour limits 9:00am-6:00pm daily",
+     "Paid City Lots 2-9 are $1.25/hr with a 4-hour limit, so a longer session needs a free lot or a move",
+     "Free-lot time limits are set by posted signage, so read the sign at Lemon Street before settling in",
+     "Lot 1 at 148 S. Grand Street and Lot 11 at 326 E. Almond Avenue are other free options"
+    ],
+    "summary": "Free Lemon Street structure, about 9 min walk; avoid 3-hour paid streets",
+    "evidence": "partial",
+    "evidenceNote": "City confirms the Lemon structure at 130 N. Lemon; 2026 summaries of the City paid-parking program give rates, limits and free lots, but the structure's posted limit was not published in sources found",
+    "sources": [
+     {
+      "label": "City of Orange find parking",
+      "url": "https://www.cityoforange.org/our-city/visitor-information/find-parking"
+     },
+     {
+      "label": "2026 Old Towne parking guide citing City program",
+      "url": "http://betterlivingsocal.com/blog/old-towne-oranges-first-metered-holiday-runs-on-a-9-to-6-clock"
+     },
+     {
+      "label": "Old Towne guide citing City rates",
+      "url": "https://oc-ca.com/things-to-do/old-towne-orange/"
+     }
+    ]
+   }
   },
   {
    "name": "In-sīt Coffee",
@@ -2190,7 +4182,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–8:00pm",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": "Some listings show Fri–Sat till 9:00pm and Sun from 8:00am"
+    "note": "Some listings show Fri–Sat till 9:00pm and Sun from 8:00am",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2234,7 +4252,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 8.95
+   "distanceMiles": 8.95,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Baker Street Village plaza lot",
+    "suggestedAddress": "891 Baker St, Costa Mesa, CA 92626",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=891%20Baker%20St%2C%20Costa%20Mesa%2C%20CA%2092626",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Small, tight shared plaza lot; reviewers wait for a spot at busy times",
+     "No posted time limit found in public sources"
+    ],
+    "summary": "Free shared plaza lot at 891 Baker; tight at peak",
+    "evidence": "partial",
+    "evidenceNote": "Listings say free lot + street; plaza reviews call parking tight; time limit unconfirmed",
+    "sources": [
+     {
+      "label": "Study listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4eeaf341899634ff041/"
+     },
+     {
+      "label": "Baker Street Village",
+      "url": "https://www.corner.inc/place/pbT4J9Gs8wxE"
+     }
+    ]
+   }
   },
   {
    "name": "Feng Cha Teahouse",
@@ -2253,7 +4299,33 @@ window.STUDY_DATA = {
     "weekend": "11:00am–10:00pm",
     "closeMinutes": 1260,
     "closeLabel": "9:00pm",
-    "note": "Fri–Sat till 10:00pm; Sun till 9:00pm"
+    "note": "Fri–Sat till 10:00pm; Sun till 9:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1260,
+      "openLabel": "11:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1320,
+      "openLabel": "11:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1320,
+      "openLabel": "11:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -2293,7 +4365,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 8.98
+   "distanceMiles": 8.98,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Baker Street Village plaza lot",
+    "suggestedAddress": "891 Baker St, Costa Mesa, CA 92626",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=891%20Baker%20St%2C%20Costa%20Mesa%2C%20CA%2092626",
+    "cost": "free",
+    "costDetail": "Free parking lot listed",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Reviewers say basically no parking at times; expect to wait, especially weekends",
+     "No posted time limit found in public sources"
+    ],
+    "summary": "Free but tiny plaza lot; parking is the main complaint",
+    "evidence": "partial",
+    "evidenceNote": "Private/free lot in listings; multiple reviews on scarcity",
+    "sources": [
+     {
+      "label": "Boba Places",
+      "url": "https://www.bobaplaces.com/california/costa-mesa/feng-cha-teahouse"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://menuweb.menu/restaurants/costa-mesa/feng-cha-teahouse-costa-mesa"
+     }
+    ]
+   }
   },
   {
    "name": "Enchanted Coffee",
@@ -2312,7 +4412,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–8:00pm",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2355,7 +4481,38 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 9.34
+   "distanceMiles": 9.34,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Large shared plaza lot",
+    "suggestedAddress": "1935 E 17th St, Santa Ana, CA 92705",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Enchanted%20Coffee%201935%20E%2017th%20St%20Santa%20Ana%20CA%2092705%20parking",
+    "cost": "free",
+    "costDetail": "Ample free plaza parking in reviews; no posted time limit found in sources",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Busy plaza anchored by LA Fitness and Hobby Lobby; one reviewer found parking a little tough despite the huge lot"
+    ],
+    "summary": "Huge free plaza lot; easiest long-stay parking in this area",
+    "evidence": "partial",
+    "evidenceNote": "Multiple reviews call the plaza lot huge, ample and free; no official time-limit policy was found",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://wanderlog.com/place/details/9256243/enchanted-coffee-santa-ana"
+     },
+     {
+      "label": "Visit posts",
+      "url": "https://tabi.place/place/QpvuhlXzN8aHfKHnGhcq"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.restaurantji.com/ca/santa-ana/enchanted-coffee-santa-ana-/comments/"
+     }
+    ]
+   }
   },
   {
    "name": "Lion & Lamb Coffee Roasters",
@@ -2370,7 +4527,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–4:00pm",
     "closeMinutes": 1020,
     "closeLabel": "5:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 960,
+      "openLabel": "8:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 8.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 960,
+      "openLabel": "8:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 8.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -2411,7 +4594,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 9.61
+   "distanceMiles": 9.61,
+   "parkingInfo": {
+    "type": "street",
+    "suggestedName": "Pullman St street parking (free lot along building as backup)",
+    "suggestedAddress": "3186 Pullman St, Costa Mesa, CA 92626",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=3186%20Pullman%20St%2C%20Costa%20Mesa%2C%20CA%2092626",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 2,
+    "warnings": [
+     "Lot along the building can be hard at busy times; regulars say street is usually easier"
+    ],
+    "summary": "Free street parking on Pullman, usually easier than the lot",
+    "evidence": "partial",
+    "evidenceNote": "Listings + regular's review 'best to park along the street'; no time limit found",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.chamberofcommerce.com/business-directory/california/costa-mesa/coffee-shop/2015247302-lion-lamb-coffee-roasters"
+     },
+     {
+      "label": "Study listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4eeaf341899634ff037/"
+     }
+    ]
+   }
   },
   {
    "name": "MoonGoat Coffee Roasters",
@@ -2430,7 +4640,33 @@ window.STUDY_DATA = {
     "weekend": "6:00am–10:00pm",
     "closeMinutes": 1260,
     "closeLabel": "9:00pm",
-    "note": "Fri–Sat till 10:00pm; Sun till 9:00pm"
+    "note": "Fri–Sat till 10:00pm; Sun till 9:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1260,
+      "openLabel": "6:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 15.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1320,
+      "openLabel": "6:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 16.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -2469,7 +4705,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 9.64
+   "distanceMiles": 9.64,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "MoonGoat on-site lot (free valet reported)",
+    "suggestedAddress": "1985 Placentia Ave, Costa Mesa, CA 92627",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=1985%20Placentia%20Ave%2C%20Costa%20Mesa%2C%20CA%2092627",
+    "cost": "free",
+    "costDetail": "Free parking lot; shop reply mentions free valet service",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Small lot; reviewers waited for a spot and events warn limited first-come parking",
+     "One aggregator claims 2-hour validation, but that looks unreliable; check signs"
+    ],
+    "summary": "Small free on-site lot with valet reported; fills fast",
+    "evidence": "partial",
+    "evidenceNote": "Free lot/valet in listings and shop reply; time limit unconfirmed",
+    "sources": [
+     {
+      "label": "Listing + reviews",
+      "url": "https://promallu.com/toprated/united-states/moongoat-coffee-294l7/"
+     },
+     {
+      "label": "Event parking note",
+      "url": "https://www.eventbrite.com/e/laughin-in-costa-mesa-comedy-show-tickets-1775552809249?aff=ebpredboostfbandigads"
+     }
+    ]
+   }
   },
   {
    "name": "Fourtea",
@@ -2488,7 +4752,33 @@ window.STUDY_DATA = {
     "weekend": "11:30am–9:00pm",
     "closeMinutes": 1260,
     "closeLabel": "9:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 690,
+      "close": 1260,
+      "openLabel": "11:30am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 9.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 690,
+      "close": 1260,
+      "openLabel": "11:30am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 9.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 690,
+      "close": 1260,
+      "openLabel": "11:30am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 9.5
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -2531,7 +4821,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 9.66
+   "distanceMiles": 9.66,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Strip mall lot at the shop",
+    "suggestedAddress": "870 N Tustin St, Orange, CA 92867",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fourtea%20870%20N%20Tustin%20St%20Orange%20CA%2092867%20parking",
+    "cost": "unconfirmed",
+    "costDetail": "No fee is mentioned in reviews, but free parking was not explicitly confirmed for this branch",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Reviewers say parking is always easy and plentiful, but no source confirms the fee or a posted time limit, so check the lot signs"
+    ],
+    "summary": "Plentiful strip mall parking; fee and time limit not confirmed",
+    "evidence": "partial",
+    "evidenceNote": "Reviews consistently say easy, plentiful strip mall parking; cost and policy remain unconfirmed",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.restaurantji.com/ca/orange/fourtea-/comments/"
+     },
+     {
+      "label": "Review roundup",
+      "url": "https://www.atly.com/location/FourTea"
+     }
+    ]
+   }
   },
   {
    "name": "7 Leaves Cafe",
@@ -2550,7 +4867,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–11:00pm",
     "closeMinutes": 1320,
     "closeLabel": "10:00pm",
-    "note": "Friday until 11:00pm and Sunday 8:00am–10:00pm, per Places and Yelp; the shop site lists longer hours"
+    "note": "Friday until 11:00pm and Sunday 8:00am–10:00pm, per Places and Yelp; the shop site lists longer hours",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1320,
+      "openLabel": "7:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -2593,7 +4936,38 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 10.61
+   "distanceMiles": 10.61,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shopping center lot",
+    "suggestedAddress": "13771 Newport Ave, Tustin, CA 92780",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7%20Leaves%20Cafe%2013771%20Newport%20Ave%20Tustin%20CA%2092780%20parking",
+    "cost": "free",
+    "costDetail": "Free parking lot listed; no posted time limit found in sources",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Lot is usually ample, but reviewers say it can fill quickly during the Friday-Sunday dinner rush, helped by Gen Korean BBQ in the same plaza"
+    ],
+    "summary": "Free plaza lot, usually ample except weekend dinner rush",
+    "evidence": "partial",
+    "evidenceNote": "Reviews split by time of day: easy or ample most times, full at weekend dinner; no official time-limit policy was found",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://restaurants-cafes.com/california/Tustin/7_Leaves_Cafe_Tustin"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.top-rated.online/cities/Tustin/place/p/3429224/7+Leaves+Cafe+Tustin"
+     },
+     {
+      "label": "Listing amenities",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4d1af341899634f246b/"
+     }
+    ]
+   }
   },
   {
    "name": "Raised by Lions Coffee",
@@ -2612,7 +4986,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–5:00pm",
     "closeMinutes": 1080,
     "closeLabel": "6:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1080,
+      "openLabel": "6:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2655,7 +5055,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 10.66
+   "distanceMiles": 10.66,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Small plaza lot at the shop",
+    "suggestedAddress": "1631 Edinger Ave, Tustin, CA 92780",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raised%20by%20Lions%20Coffee%201631%20Edinger%20Ave%20Tustin%20CA%2092780%20parking",
+    "cost": "free",
+    "costDetail": "Free parking lot listed; a review summary describes the parking as untimed",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Shop gets crowded with students, especially Saturday mornings, though parking complaints were not found"
+    ],
+    "summary": "Free, reportedly untimed plaza parking with plenty of spaces",
+    "evidence": "partial",
+    "evidenceNote": "Listings say free lot and reviews say plenty or easy parking; 'untimed' comes from a review summary, not a posted policy",
+    "sources": [
+     {
+      "label": "Shop listing and reviews",
+      "url": "https://raisedbylionscoffee.com/"
+     },
+     {
+      "label": "Listing amenities",
+      "url": "https://studynearme.com/businesses/6829f4d1af341899634f2467/"
+     }
+    ]
+   }
   },
   {
    "name": "Dragonfly Tea Bar",
@@ -2674,7 +5101,33 @@ window.STUDY_DATA = {
     "weekend": "11:00am–1:00am",
     "closeMinutes": 1500,
     "closeLabel": "1:00am",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1500,
+      "openLabel": "11:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1500,
+      "openLabel": "11:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1500,
+      "openLabel": "11:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 14.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2719,7 +5172,39 @@ window.STUDY_DATA = {
     }
    ],
    "area": "santa-ana",
-   "distanceMiles": 10.69
+   "distanceMiles": 10.69,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Saddleback Plaza lot in front of the shop",
+    "suggestedAddress": "3533 E Chapman Ave, Orange, CA 92869",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dragonfly%20Tea%20Bar%203533%20E%20Chapman%20Ave%20Orange%20CA%2092869%20parking",
+    "cost": "free",
+    "costDetail": "Free parking in a study-spot post; no posted time limit found in sources",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Plenty of spaces in front, but reviewers also call the lot tight and say the In-N-Out drive-thru line can block the way",
+     "Late-night finals crowds can pack the shop, so arrive before the rush"
+    ],
+    "summary": "Free plaza lot in front; watch the In-N-Out line at busy times",
+    "evidence": "partial",
+    "evidenceNote": "Google Q&A summary and study post support plenty of free parking; Yelp reviews add the tight lot and In-N-Out warning, with no time limit published",
+    "sources": [
+     {
+      "label": "Google reviews roundup",
+      "url": "https://dragonfly-tea-bar.menunora.com"
+     },
+     {
+      "label": "Yelp reviews",
+      "url": "https://www.yelp.ca/biz/dragonfly-tea-bar-orange-2"
+     },
+     {
+      "label": "Study-spot post",
+      "url": "https://www.instagram.com/reel/DJIf9ttPv52/"
+     }
+    ]
+   }
   },
   {
    "name": "Cassel Earth Coffee",
@@ -2738,7 +5223,23 @@ window.STUDY_DATA = {
     "weekend": "Closed",
     "closeMinutes": 960,
     "closeLabel": "4:00pm",
-    "note": "Monday to Friday only"
+    "note": "Monday to Friday only",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 960,
+      "openLabel": "8:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 8.0
+     },
+     "saturday": {
+      "closed": true
+     },
+     "sunday": {
+      "closed": true
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2778,7 +5279,39 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 10.9
+   "distanceMiles": 10.9,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "The Atrium ticketed lot/garage (entrance on Von Karman)",
+    "suggestedAddress": "19100 Von Karman Ave, Irvine, CA 92612",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Atrium%20parking%20garage%2019100%20Von%20Karman%20Ave%20Irvine%20CA%2092612",
+    "cost": "validation",
+    "costDetail": "Cafe validates 1 hour; garage is $6/hour, $24 daily max; first 15 min free per Yelp",
+    "timeLimit": "1 hour validated",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "A 4-hour study session costs about $18 after the 1-hour validation",
+     "Weekdays only, closes 4:00pm; ask barista to validate when you order"
+    ],
+    "summary": "Ticketed garage $6/hr; cafe validates only 1 hour",
+    "evidence": "confirmed",
+    "evidenceNote": "Latitude clinic in same building lists $6/hr, $24 max; multiple reviews confirm 1-hr cafe validation",
+    "sources": [
+     {
+      "label": "Atrium tenant parking rates",
+      "url": "https://visit.latitudefoodallergycare.com/irvine"
+     },
+     {
+      "label": "Reviews $6/hr + 1hr validation",
+      "url": "https://www.themugsusa.com/catalog/california/irvine/coffee-shop/cassel-earth-coffee"
+     },
+     {
+      "label": "OCalpha",
+      "url": "https://www.ocalpha.com/cassel-earth-coffee/"
+     }
+    ]
+   }
   },
   {
    "name": "The Moon Coffee (Thé Moon)",
@@ -2797,7 +5330,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–7:00pm",
     "closeMinutes": 1140,
     "closeLabel": "7:00pm",
-    "note": "Hours conflict: Places says 8:00am–7:00pm daily, other listings for this address show 10:00am–8:00pm and 11:00am–9:00pm"
+    "note": "Hours conflict: Places says 8:00am–7:00pm daily, other listings for this address show 10:00am–8:00pm and 11:00am–9:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2836,7 +5395,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 11.06
+   "distanceMiles": 11.06,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot in front",
+    "suggestedAddress": "369 E 17th St, Costa Mesa, CA 92627",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=369%20E%2017th%20St%2C%20Costa%20Mesa%2C%20CA%2092627",
+    "cost": "free",
+    "costDetail": "Free parking lot out front",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Some reviewers find a spot challenging at busy times"
+    ],
+    "summary": "Free plaza lot out front",
+    "evidence": "partial",
+    "evidenceNote": "Free lot in listings; mixed ease reviews; no time limit found",
+    "sources": [
+     {
+      "label": "Corner",
+      "url": "https://www.corner.inc/place/pRJesMAXR4dW"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.atly.com/location/TheMoon"
+     }
+    ]
+   }
   },
   {
    "name": "Peaberry Coffee House",
@@ -2855,7 +5441,33 @@ window.STUDY_DATA = {
     "weekend": "7:00am–12:00am",
     "closeMinutes": 1440,
     "closeLabel": "12:00am",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1440,
+      "openLabel": "7:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 17.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1440,
+      "openLabel": "7:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 17.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1440,
+      "openLabel": "7:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 17.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2898,7 +5510,32 @@ window.STUDY_DATA = {
     }
    ],
    "area": "anaheim",
-   "distanceMiles": 11.18
+   "distanceMiles": 11.18,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Sierra Vista Plaza lot",
+    "suggestedAddress": "1804 N Placentia Ave, Placentia, CA 92870",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Peaberry%20Coffee%20House%201804%20N%20Placentia%20Ave%20Placentia%20CA%2092870",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [],
+    "summary": "Free in the big Sierra Vista Plaza lot on site; parking should not limit a late session.",
+    "evidence": "partial",
+    "evidenceNote": "Free lot and street parking listed, reviews say ample parking, and the plaza leasing sheet lists Peaberry in Sierra Vista Plaza with 428 stalls total. No time limit found.",
+    "sources": [
+     {
+      "label": "Listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4edaf341899634fdb10/"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.restaurantji.com/ca/placentia/peaberry-coffee-house-/"
+     }
+    ]
+   }
   },
   {
    "name": "7 Leaves Cafe",
@@ -2917,7 +5554,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–1:00am",
     "closeMinutes": 1440,
     "closeLabel": "12:00am",
-    "note": "Sat–Sun till 1:00am per Places; some listings say midnight"
+    "note": "Sat–Sun till 1:00am per Places; some listings say midnight",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1440,
+      "openLabel": "6:30am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 17.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1500,
+      "openLabel": "8:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 17.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1500,
+      "openLabel": "8:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 17.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -2956,7 +5619,35 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 11.26
+   "distanceMiles": 11.26,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Diamond Jamboree parking structure behind H Mart (5 levels)",
+    "suggestedAddress": "2700 Alton Pkwy, Irvine, CA 92606",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diamond%20Jamboree%20parking%20structure%202700%20Alton%20Pkwy%20Irvine%20CA",
+    "cost": "free",
+    "costDetail": "Five levels of complimentary parking, entrances from McGaw or Alton; surface lot in front",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 4,
+    "warnings": [
+     "Plaza parking is notorious: great before 11:00am, insane after, per Yelp",
+     "Skip circling the front lot and go straight to the garage"
+    ],
+    "summary": "Free 5-level Diamond Jamboree garage behind H Mart",
+    "evidence": "partial",
+    "evidenceNote": "Plaza about/parking page via Irvine Life; Yelp peak warning; no time limit stated",
+    "sources": [
+     {
+      "label": "Diamond Jamboree parking",
+      "url": "https://irvine.one/article/diamond-jamboree-vs-irvine-spectrum-which-food-hub-fits-your-night"
+     },
+     {
+      "label": "Yelp",
+      "url": "https://en.yelp.com.hk/biz/7-leaves-cafe-irvine-2?hrid=WS7bjSysbRSBq2XCh03i-Q"
+     }
+    ]
+   }
   },
   {
    "name": "Cha For Tea",
@@ -2975,7 +5666,33 @@ window.STUDY_DATA = {
     "weekend": "11:00am–11:00pm",
     "closeMinutes": 1380,
     "closeLabel": "11:00pm",
-    "note": "Places says 11:00pm nightly; older listings claimed 1:00am, so do not count on that"
+    "note": "Places says 11:00pm nightly; older listings claimed 1:00am, so do not count on that",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     }
+    }
    },
    "outlets": {
     "status": "unconfirmed",
@@ -3020,7 +5737,39 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 12.61
+   "distanceMiles": 12.61,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "University Center customer lot",
+    "suggestedAddress": "4187 Campus Dr, Irvine, CA 92612",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=University%20Center%20parking%204187%20Campus%20Dr%20Irvine%20CA%2092612",
+    "cost": "free",
+    "costDetail": "Free for customers",
+    "timeLimit": "2 hours",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "2-hour limit reported; security patrols and no student/commuter parking",
+     "Lunch rush parking 'crazy impossible'; tight spaces, park farther away"
+    ],
+    "summary": "Free University Center lot, but 2-hour limit and patrols",
+    "evidence": "partial",
+    "evidenceNote": "Reviewer: 'Parking is free for 2 hours'; Parkopedia free 2h customers only; Yelp patrols",
+    "sources": [
+     {
+      "label": "Reviews 2 hours",
+      "url": "https://www.novacircle.com/spots/usa/ca-irvine/cha-for-tea-university-center-c7922d"
+     },
+     {
+      "label": "Parkopedia",
+      "url": "https://en.parkopedia.com/parking/lot/university_center/92612/irvine/"
+     },
+     {
+      "label": "Yelp University Center",
+      "url": "https://m.yelp.com.tr/biz/university-center-irvine-2"
+     }
+    ]
+   }
   },
   {
    "name": "The Mugs",
@@ -3039,7 +5788,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–8:00pm",
     "closeMinutes": 1200,
     "closeLabel": "8:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1200,
+      "openLabel": "8:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -3078,7 +5853,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 14.48
+   "distanceMiles": 14.48,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Northwood Town Center plaza lot (Zion Market)",
+    "suggestedAddress": "4840 Irvine Blvd, Irvine, CA 92620",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=4840%20Irvine%20Blvd%2C%20Irvine%2C%20CA%2092620",
+    "cost": "free",
+    "costDetail": "Free parking lot",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Finding a close spot can be difficult at peak despite the big lot"
+    ],
+    "summary": "Free big plaza lot next to Zion Market",
+    "evidence": "partial",
+    "evidenceNote": "Free lot listings; plenty of parking in reviews; no time limit found",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://en.yelp.be/biz/the-mugs-irvine?osq=Study+Cafe"
+     },
+     {
+      "label": "Study listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4d2af341899634f27d8/"
+     }
+    ]
+   }
   },
   {
    "name": "Roosevelt Coffee",
@@ -3097,7 +5899,33 @@ window.STUDY_DATA = {
     "weekend": "8:00am–3:00pm",
     "closeMinutes": 1020,
     "closeLabel": "5:00pm",
-    "note": ""
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1020,
+      "openLabel": "8:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 9.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 900,
+      "openLabel": "8:00am",
+      "closeLabel": "3:00pm",
+      "hoursOpen": 7.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 900,
+      "openLabel": "8:00am",
+      "closeLabel": "3:00pm",
+      "hoursOpen": 7.0
+     }
+    }
    },
    "outlets": {
     "status": "limited",
@@ -3138,7 +5966,34 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 14.49
+   "distanceMiles": 14.49,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Office park lot at 670 Roosevelt",
+    "suggestedAddress": "670 Roosevelt, Irvine, CA 92620",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=670%20Roosevelt%2C%20Irvine%2C%20CA%2092620",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Tucked in an office park; if it feels like the wrong lot, it's probably right"
+    ],
+    "summary": "Free office-park lot, plenty of parking",
+    "evidence": "partial",
+    "evidenceNote": "Free lot/street listings; plenty of parking in local guide",
+    "sources": [
+     {
+      "label": "Irvine Community News",
+      "url": "https://irvinecommunitynewsandviews.org/best-coffee-shops-in-irvine/"
+     },
+     {
+      "label": "Study listing",
+      "url": "https://studynearme.com/businesses/6829f4d2af341899634f27c2/"
+     }
+    ]
+   }
   },
   {
    "name": "Capital One Café",
@@ -3157,7 +6012,33 @@ window.STUDY_DATA = {
     "weekend": "9:00am–10:00pm",
     "closeMinutes": 1260,
     "closeLabel": "9:00pm",
-    "note": "Fri–Sat till 10:00pm; Sun till 9:00pm"
+    "note": "Fri–Sat till 10:00pm; Sun till 9:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 540,
+      "close": 1260,
+      "openLabel": "9:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 540,
+      "close": 1320,
+      "openLabel": "9:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 540,
+      "close": 1320,
+      "openLabel": "9:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 13.0
+     }
+    }
    },
    "outlets": {
     "status": "confirmed",
@@ -3196,7 +6077,39 @@ window.STUDY_DATA = {
     }
    ],
    "area": "irvine",
-   "distanceMiles": 17.07
+   "distanceMiles": 17.07,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Irvine Spectrum nearest parking south of the cafe (official center link; Target deck is the big free backup)",
+    "suggestedAddress": "670 Spectrum Center Dr, Irvine, CA 92618",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=33.6488225%2C-117.744162",
+    "cost": "free",
+    "costDetail": "Center self-parking in open lots and structures is free; valet and premium lot by P.F. Chang's cost extra",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 3,
+    "warnings": [
+     "Weekend evenings and holidays are very crowded; garages fill and traffic backs up",
+     "Avoid the paid premium lot and the 100/150 Spectrum Center Dr deck that charges weekday daytimes"
+    ],
+    "summary": "Free Spectrum parking right south of cafe; weekends packed",
+    "evidence": "partial",
+    "evidenceNote": "Official Spectrum page 'Nearest Parking' coordinates 33.6488225,-117.744162, nearby Old Navy; free self-parking per Destination Irvine/center page",
+    "sources": [
+     {
+      "label": "Official store + nearest parking",
+      "url": "https://www.irvinespectrumcenter.com/shopping/stores/capital-one-cafe"
+     },
+     {
+      "label": "Official parking",
+      "url": "https://www.irvinespectrumcenter.com/guest-services/parking-transportation"
+     },
+     {
+      "label": "Free parking guide",
+      "url": "https://irvine.one/article/how-to-find-free-parking-near-irvine-spectrum"
+     }
+    ]
+   }
   }
  ],
  "excluded": [
