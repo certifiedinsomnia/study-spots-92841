@@ -2,7 +2,10 @@
 const D = window.STUDY_DATA;
 const AREAS = D.areas;
 let tab = (location.hash||"").slice(1) || "overview";
-if(tab!=="overview" && !D.areas.some(a=>a.id===tab)) tab="overview";
+if(tab!=="overview" && tab!=="results" && !D.areas.some(a=>a.id===tab)) tab="overview";
+// Which stat box the results screen is showing. Every box on Home opens the
+// list filtered exactly the way that box reads, the way Fine USA does it.
+let view = "by6";
 // One shared filter state, so switching areas keeps what Duy already chose.
 // This app plans a study day that starts from 6:00am on. It never filters by
 // the current time, because Duy is not looking for a shop open right now.
@@ -194,9 +197,9 @@ function pickRow(title, p, note){
   if(!p) return "";
   const h = dayH(p);
   const when = h && !h.closed ? `opens ${h.openLabel}, until ${h.closeLabel}` : h && h.closed ? "closed this day" : "hours on card";
-  return `<div class="pick-row"><div style="min-width:0"><h3>${esc(title)}</h3>
+  return `<button type="button" class="pick-row" data-jump="${slug(p)}" data-area="${p.area}"><div style="min-width:0"><h3>${esc(title)}</h3>
     <p class="note">${esc(p.name)} · ${esc(p.city)} · ${miles(p).toFixed(1)} miles · ${esc(when)}${note?" · "+esc(note):""}</p></div>
-    <button type="button" class="btn" data-jump="${slug(p)}" data-area="${p.area}">Go</button></div>`;
+    <span class="chev" aria-hidden="true">›</span></button>`;
 }
 function overview(){
   const all = D.places;
@@ -214,10 +217,10 @@ function overview(){
     <p class="count-line">Planning a ${day} that starts from 6:00am on. Hours below follow the day you picked.</p>
   </div>
   <div class="stat-grid">
-    <div class="stat"><b>${by6.length}</b><span>already open at 6:00am, ${day}</span></div>
-    <div class="stat"><b>${by8.length}</b><span>open by 8:00am, of ${all.length} shops</span></div>
-    <div class="stat"><b>${all.filter(p=>p.outlets?.status==="confirmed").length}</b><span>outlets confirmed by reviews</span></div>
-    <div class="stat"><b>${cleanRR.length}</b><span>clean restroom confirmed</span></div>
+    <button type="button" class="stat" data-view="by6"><b>${by6.length}</b><span>already open at 6:00am, ${day}</span><span class="stat-go">See the ${by6.length} shops ›</span></button>
+    <button type="button" class="stat" data-view="by8"><b>${by8.length}</b><span>open by 8:00am, of ${all.length} shops</span><span class="stat-go">See the ${by8.length} shops ›</span></button>
+    <button type="button" class="stat" data-view="outlets"><b>${open.filter(p=>p.outlets?.status==="confirmed").length}</b><span>outlets confirmed by reviews, open ${day}</span><span class="stat-go">See these shops ›</span></button>
+    <button type="button" class="stat" data-view="cleanRR"><b>${cleanRR.length}</b><span>clean restroom confirmed, open ${day}</span><span class="stat-go">See these shops ›</span></button>
   </div>
   <div class="section-head"><h2>Start early</h2></div>
   <div class="card">
@@ -255,19 +258,61 @@ function areaPage(a){
   ${shown.length?shown.map(card).join(""):`<div class="empty">Nothing matches these filters here. A 6:00am start is thin in most areas, so try 7:00am or 8:00am.</div>`}`;
 }
 
+// The list behind a Home stat box. The predicate here is the same one that
+// produced the number on the box, so the count and the list can't disagree.
+const VIEWS = {
+  by6:{title:()=>"Already open at 6:00am", sub:()=>DAYS[F.day]+" · every area · nearest first from 92841",
+       pick:p=>{const h=dayH(p); return h && !h.closed && h.open<=360;}},
+  by8:{title:()=>"Open by 8:00am", sub:()=>DAYS[F.day]+" · every area · nearest first from 92841",
+       pick:p=>{const h=dayH(p); return h && !h.closed && h.open<=480;}},
+  outlets:{title:()=>"Outlets confirmed", sub:()=>DAYS[F.day]+" · open that day · reviews confirm outlets",
+       pick:p=>!isClosed(p) && dayH(p) && p.outlets?.status==="confirmed"},
+  cleanRR:{title:()=>"Clean restroom confirmed", sub:()=>DAYS[F.day]+" · open that day · reviews praise the restroom",
+       pick:p=>!isClosed(p) && dayH(p) && p.restroom?.status==="clean-confirmed"}
+};
+function resultsPage(){
+  const v = VIEWS[view] || VIEWS.by6;
+  const list = D.places.filter(v.pick);
+  const shown = sortedOnly(list);
+  return `<button type="button" class="btn back-btn" data-go="overview">‹ Overview</button>
+  <div class="controls home-day" style="margin-top:10px">${dayRow()}
+    <div class="chip-row" style="margin-top:8px">${Object.keys(VIEWS).map(k=>chip("view:"+k, VIEWS[k].title(), view===k)).join("")}</div>
+    <div class="sort-row"><label for="sort">Sort</label>
+      <select id="sort">
+        <option value="nearest" ${F.sort==="nearest"?"selected":""}>Nearest first</option>
+        <option value="earliest" ${F.sort==="earliest"?"selected":""}>Earliest opening</option>
+        <option value="rating" ${F.sort==="rating"?"selected":""}>Highest rating</option>
+        <option value="latest" ${F.sort==="latest"?"selected":""}>Latest closing</option>
+      </select>
+    </div>
+  </div>
+  <p class="count-line">${shown.length} shops · ${esc(v.sub())}</p>
+  ${shown.length?shown.map(p=>card(p)).join(""):`<div class="empty">Nothing matches on a ${DAYS[F.day].toLowerCase()}. Try another day at the top.</div>`}`;
+}
+// Sort only. The filter is the box Duy tapped, so nothing here can quietly
+// narrow the list away from the number he saw on Home.
+function sortedOnly(list){
+  const keep = {...F};
+  Object.assign(F,{q:"",type:"all",openBy:0,late:false,outlets:false,cleanRR:false});
+  const out = applyFilters(list);
+  Object.assign(F,keep);
+  return out;
+}
+
 function render(){
   const nav = document.getElementById("nav");
   nav.innerHTML = [{id:"overview",short:"Overview"},...AREAS].map(a=>
     `<button type="button" data-tab="${a.id}" class="nav-btn ${tab===a.id?"is-active":""}"><span>${esc(a.short||a.label)}</span></button>`).join("");
   const a = AREAS.find(x=>x.id===tab);
-  document.getElementById("pageTitle").textContent = a ? a.label : "Study Spots";
-  document.getElementById("pageSub").textContent = a ? `From 6:00am on · within 20 miles of 92841` : `Coffee + boba from 6:00am on · 20 miles of 92841`;
+  document.getElementById("pageTitle").textContent = tab==="results" ? (VIEWS[view]||VIEWS.by6).title() : a ? a.label : "Study Spots";
+  document.getElementById("pageSub").textContent = a || tab==="results" ? `From 6:00am on · within 20 miles of 92841` : `Coffee + boba from 6:00am on · 20 miles of 92841`;
   const main = document.getElementById("main");
-  main.innerHTML = a ? areaPage(a) : overview();
+  main.innerHTML = tab==="results" ? resultsPage() : a ? areaPage(a) : overview();
   // evidence lines: keep each cluster on its own line
   main.querySelectorAll(".ev").forEach(el=>{ el.innerHTML = el.textContent.split("\n").map(esc).join("<br>"); });
   nav.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
-  main.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{tab=b.dataset.go; render(); window.scrollTo(0,0);});
+  main.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{tab=b.dataset.go; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
+  main.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view; tab="results"; history.replaceState(null,"","#results"); render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{
     // Clear filters so the target card is guaranteed to be on the page.
     // The chosen day stays, since the pick was made for that day.
@@ -284,6 +329,7 @@ function render(){
     if(id.startsWith("type:")) F.type=id.slice(5);
     else if(id.startsWith("day:")) F.day=id.slice(4);
     else if(id.startsWith("openBy:")) F.openBy=Number(id.slice(7));
+    else if(id.startsWith("view:")) view=id.slice(5);
     else F[id]=!F[id];
     render();
   });
