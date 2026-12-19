@@ -245,3 +245,18 @@ details.more summary{font-size:12.5px;font-weight:650;color:var(--brand);cursor:
 
 .row-label{font-size:12.5px;font-weight:650;color:var(--muted);align-self:center}
 .controls .chip{padding:6px 11px;min-height:34px}
+
+/* Tappable boxes (Duy, 18/12/2026): if it has a box, it has to be tappable,
+   the whole box and not a small button inside it, with a visible press. */
+button.stat{appearance:none;width:100%;text-align:left;font:inherit;color:var(--ink);cursor:pointer;
+  display:block;transition:border-color .15s, background .15s, transform .08s}
+button.stat:hover{border-color:var(--brand)}
+button.stat:active{background:var(--brand-tint);transform:scale(.985)}
+.stat-go{display:block;margin-top:8px;font-size:12.5px;font-weight:650;color:var(--brand)}
+button.pick-row{appearance:none;width:100%;background:none;border:0;border-top:1px solid var(--line-soft);
+  font:inherit;color:var(--ink);text-align:left;cursor:pointer;transition:background .15s}
+button.pick-row:first-child{border-top:0}
+button.pick-row:active{background:var(--brand-tint)}
+.chev{flex:none;font-size:22px;line-height:1;color:var(--brand);font-weight:600;padding:0 4px}
+.shortcut:active{background:var(--brand-tint);transform:scale(.985)}
+.back-btn{min-height:40px}
