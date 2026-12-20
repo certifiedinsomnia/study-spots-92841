@@ -206,10 +206,10 @@ function score(p){
   return s;
 }
 
-function pickRow(title, p, note, until){
+function pickRow(title, p, note){
   if(!p) return "";
   const h = dayH(p);
-  const when = h && !h.closed ? `opens ${h.openLabel}${until ? ", until "+h.closeLabel : ""}` : h && h.closed ? "closed this day" : "hours on card";
+  const when = h && !h.closed ? `opens ${h.openLabel}, until ${h.closeLabel}` : h && h.closed ? "closed this day" : "hours on card";
   return `<button type="button" class="pick-row" data-jump="${slug(p)}" data-area="${p.area}"><div style="min-width:0"><h3>${esc(title)}</h3>
     <p class="note">${esc(p.name)} · ${esc(p.city)} · ${miles(p).toFixed(1)} miles · ${esc(when)}${note?" · "+esc(note):""}</p></div>
     <span class="chev" aria-hidden="true">›</span></button>`;
@@ -227,40 +227,43 @@ function overview(){
   const day = DAYS[F.day].toLowerCase();
   return `
   <div class="controls home-day">${dayRow()}
-    <p class="count-line">Planning a ${day} from 6:00am on.</p>
+    <p class="count-line">Planning a ${day} that starts from 6:00am on. Hours below follow the day you picked.</p>
   </div>
   <div class="stat-grid">
-    <button type="button" class="stat" data-view="by6"><b>${by6.length}</b><span>open at 6:00am</span><span class="stat-go">See the ${by6.length} shops ›</span></button>
-    <button type="button" class="stat" data-view="by8"><b>${by8.length}</b><span>open by 8:00am · of ${all.length}</span><span class="stat-go">See the ${by8.length} shops ›</span></button>
-    <button type="button" class="stat" data-view="outlets"><b>${open.filter(p=>p.outlets?.status==="confirmed").length}</b><span>outlets confirmed</span><span class="stat-go">See these shops ›</span></button>
-    <button type="button" class="stat" data-view="cleanRR"><b>${cleanRR.length}</b><span>clean restroom confirmed</span><span class="stat-go">See these shops ›</span></button>
+    <button type="button" class="stat" data-view="by6"><b>${by6.length}</b><span>already open at 6:00am, ${day}</span><span class="stat-go">See the ${by6.length} shops ›</span></button>
+    <button type="button" class="stat" data-view="by8"><b>${by8.length}</b><span>open by 8:00am, of ${all.length} shops</span><span class="stat-go">See the ${by8.length} shops ›</span></button>
+    <button type="button" class="stat" data-view="outlets"><b>${open.filter(p=>p.outlets?.status==="confirmed").length}</b><span>outlets confirmed by reviews, open ${day}</span><span class="stat-go">See these shops ›</span></button>
+    <button type="button" class="stat" data-view="cleanRR"><b>${cleanRR.length}</b><span>clean restroom confirmed, open ${day}</span><span class="stat-go">See these shops ›</span></button>
   </div>
   <div class="section-head"><h2>Start early</h2></div>
   <div class="card">
-    ${pickRow("Nearest open by 6:00am", [...by6].sort((a,b)=>miles(a)-miles(b))[0])}
+    ${pickRow("Nearest open by 6:00am", [...by6].sort((a,b)=>miles(a)-miles(b))[0], by6.length+" shops at 6:00am")}
     ${pickRow("Earliest opening", earliest)}
-    ${pickRow("Best long morning session", bestMorning, "", true)}
+    ${pickRow("Best long morning session", bestMorning)}
+    ${pickRow("Clean restroom, open by 8:00am", byScore(cleanRR.filter(p=>dayH(p).open<=480 && p!==bestMorning)))}
     ${pickRow("Earliest boba worth studying at", byScore(open.filter(p=>(p.type==="boba"||p.type==="both") && dayH(p).open<=480)), "most boba opens 9:00am or later")}
   </div>
   <div class="section-head"><h2>Top rated</h2></div>
   <div class="card">
-    ${(()=>{ const t=ratedOpen()[0]; const h=t?dayH(t):null; return `<button type="button" class="pick-row" data-view="topRated"><div style="min-width:0">
-      <h3>${t?esc(t.name)+" · "+esc(t.rating.value)+" ⭐":"All rated shops, best first"}</h3>
-      <p class="note">${ratedOpen().length} rated shops open ${day}, best first · ${open.length-ratedOpen().length} shops have no trustworthy rating</p></div>
-      <span class="chev" aria-hidden="true">›</span></button>`; })()}
+    ${ratedOpen().slice(0,3).map((p,i)=>{
+      const h=dayH(p);
+      return `<button type="button" class="pick-row" data-jump="${slug(p)}" data-area="${p.area}"><div style="min-width:0">
+        <h3>${i+1}. ${esc(p.name)} · ${esc(p.rating.value)} ⭐</h3>
+        <p class="note">${fmtN(p.rating.count)} reviews, ${esc(p.rating.source)} · ${esc(p.city)} · ${miles(p).toFixed(1)} miles · opens ${esc(h.openLabel)}, until ${esc(h.closeLabel)}</p></div>
+        <span class="chev" aria-hidden="true">›</span></button>`;
+    }).join("")}
+    <button type="button" class="pick-row" data-view="topRated"><div style="min-width:0">
+      <h3>All rated shops, best first</h3>
+      <p class="note">${ratedOpen().length} shops open ${day} with a rating we could verify · ${open.length-ratedOpen().length} shops have no trustworthy rating, so they sit this one out</p></div>
+      <span class="chev" aria-hidden="true">›</span></button>
   </div>
   <div class="section-head"><h2>Areas</h2></div>
-  <div class="card area-card">${AREAS.map(a=>{
+  <div class="shortcut-grid">${AREAS.map(a=>{
     const n=all.filter(p=>p.area===a.id);
-    return `<button type="button" class="pick-row" data-go="${a.id}"><div style="min-width:0"><h3>${esc(a.label)}</h3>
-    <p class="note">${n.length} shops · ${openByCount(n,480)} open by 8:00am</p></div>
-    <span class="chev" aria-hidden="true">›</span></button>`;
+    return `<button type="button" class="shortcut" data-go="${a.id}"><b>${esc(a.label)}</b><span>${n.length} shops · ${openByCount(n,480)} open by 8:00am</span><span>${esc(a.cities)}</span></button>`;
   }).join("")}</div>
   <div class="section-head"><h2>Best bets for a long session</h2></div>
-  <div class="card"><button type="button" class="pick-row" data-view="bestBets"><div style="min-width:0">
-    <h3>${esc(top[0].name)}</h3>
-    <p class="note">Leads the morning score · then ${esc(top[1].name)} and ${esc(top[2].name)} · all ${open.length} open shops ranked</p></div>
-    <span class="chev" aria-hidden="true">›</span></button></div>
+  <div class="card">${top.map((p,i)=>pickRow((i+1)+". "+p.name, p, (AREAS.find(a=>a.id===p.area)||{}).label)).join("")}</div>
   <details class="more card" style="margin-top:16px"><summary>How to read this</summary><div class="kv" style="margin-top:10px">
     <p><b>Hours</b> follow the day you picked at the top. Weekend hours differ at plenty of shops, and a few close entirely, so check the day before you plan around one.</p>
     <p><b>Parking</b> opens the suggested spot itself, not the shop pin. A time limit or a short validation is flagged on the card, because it decides whether a long session works at all.</p>
@@ -296,30 +299,24 @@ const VIEWS = {
   cleanRR:{title:()=>"Clean restroom confirmed", sub:()=>DAYS[F.day]+" · open that day · reviews praise the restroom",
        pick:p=>!isClosed(p) && dayH(p) && p.restroom?.status==="clean-confirmed"},
   topRated:{title:()=>"Top rated", sub:()=>DAYS[F.day]+" · open that day · rating first, thin review counts pushed down",
-       pick:p=>!isClosed(p) && dayH(p) && p.rating?.value!=null},
-  bestBets:{title:()=>"Best bets for a long session", sub:()=>DAYS[F.day]+" · open that day · ranked by the morning score: early open, long hours, outlets, restroom, parking, distance",
-       pick:p=>!isClosed(p) && !!dayH(p)}
+       pick:p=>!isClosed(p) && dayH(p) && p.rating?.value!=null}
 };
 function resultsPage(){
   const v = VIEWS[view] || VIEWS.by6;
   const list = D.places.filter(v.pick);
-  // Best bets keeps its own ranking, the morning score, so the sort select
-  // (which cannot express that score) is left off this one view.
-  const shown = view==="bestBets"
-    ? list.filter(p=>!F.maxMiles || miles(p)<=F.maxMiles).sort((a,b)=>score(b)-score(a) || miles(a)-miles(b))
-    : sortedOnly(list);
+  const shown = sortedOnly(list);
   return `<button type="button" class="btn back-btn" data-go="overview">‹ Overview</button>
   <div class="controls home-day" style="margin-top:10px">${dayRow()}
     <div class="chip-row" style="margin-top:8px">${Object.keys(VIEWS).map(k=>chip("view:"+k, VIEWS[k].title(), view===k)).join("")}</div>
     ${distanceRow()}
-    ${view==="bestBets"?"":`<div class="sort-row"><label for="sort">Sort</label>
+    <div class="sort-row"><label for="sort">Sort</label>
       <select id="sort">
         <option value="nearest" ${F.sort==="nearest"?"selected":""}>Nearest first</option>
         <option value="earliest" ${F.sort==="earliest"?"selected":""}>Earliest opening</option>
         <option value="rating" ${F.sort==="rating"?"selected":""}>Highest rating</option>
         <option value="latest" ${F.sort==="latest"?"selected":""}>Latest closing</option>
       </select>
-    </div>`}
+    </div>
   </div>
   <p class="count-line">${shown.length} shops${F.maxMiles?` within ${F.maxMiles} miles`:""} · ${esc(v.sub())}</p>
   ${shown.length?shown.map(p=>card(p)).join(""):`<div class="empty">Nothing matches on a ${DAYS[F.day].toLowerCase()}. Try another day at the top.</div>`}`;
@@ -332,6 +329,39 @@ function sortedOnly(list){
   const out = applyFilters(list);
   Object.assign(F,keep);
   return out;
+}
+
+/* Owner-only build line. This page is public with no sign-in, so the line
+   does not exist on a normal visit: opening the page once with ?owner=1
+   turns it on for this browser only, and ?owner=0 turns it back off. The
+   flag is a display preference, not a credential. APP_VERSION matches the
+   service worker cache name in sw.js. */
+const APP_VERSION = "v7";
+const DATA_LOADED_AT = new Date();
+(function ownerFlag() {
+  const q = new URLSearchParams(location.search);
+  if (q.get("owner") === "1") { try { localStorage.setItem("ssOwnerMeta", "1"); } catch {} }
+  if (q.get("owner") === "0") { try { localStorage.removeItem("ssOwnerMeta"); } catch {} }
+})();
+const ownerMetaOn = () => { try { return localStorage.getItem("ssOwnerMeta") === "1"; } catch { return false; } };
+function fmtOwnerTime(d) {
+  return d.toLocaleString("en-US", {
+    month: "short", day: "numeric", year: "numeric",
+    hour: "numeric", minute: "2-digit", hour12: true,
+  }).replace(/\s?(AM|PM)/i, (m) => m.trim().toLowerCase());
+}
+function renderOwnerMeta() {
+  const app = document.getElementById("app");
+  const existing = document.getElementById("ownerMeta");
+  if (!ownerMetaOn() || !app) { if (existing) existing.remove(); return; }
+  let el = existing;
+  if (!el) {
+    el = document.createElement("footer");
+    el.id = "ownerMeta";
+    el.className = "owner-meta";
+    app.appendChild(el);
+  }
+  el.textContent = `${APP_VERSION} · Data updated ${fmtOwnerTime(DATA_LOADED_AT)}`;
 }
 
 function render(){
@@ -349,7 +379,7 @@ function render(){
   if(act) nav.scrollLeft = Math.max(0, act.offsetLeft - (nav.clientWidth-act.clientWidth)/2);
   nav.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{tab=b.dataset.go; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
-  main.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view; F.maxMiles=0; if(view==="topRated")F.sort="rating"; else if(view!=="bestBets")F.sort="nearest"; tab="results"; history.replaceState(null,"","#results"); render(); window.scrollTo(0,0);});
+  main.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view; F.maxMiles=0; F.sort=view==="topRated"?"rating":"nearest"; tab="results"; history.replaceState(null,"","#results"); render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{
     // Clear filters so the target card is guaranteed to be on the page.
     // The chosen day stays, since the pick was made for that day.
@@ -367,10 +397,11 @@ function render(){
     else if(id.startsWith("day:")) F.day=id.slice(4);
     else if(id.startsWith("openBy:")) F.openBy=Number(id.slice(7));
     else if(id.startsWith("maxMiles:")) F.maxMiles=Number(id.slice(9));
-    else if(id.startsWith("view:")){ view=id.slice(5); F.maxMiles=0; if(view==="topRated")F.sort="rating"; else if(view!=="bestBets")F.sort="nearest"; }
+    else if(id.startsWith("view:")){ view=id.slice(5); F.maxMiles=0; F.sort=view==="topRated"?"rating":"nearest"; }
     else F[id]=!F[id];
     render();
   });
+  renderOwnerMeta();
 }
 render();
 if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(()=>{});
