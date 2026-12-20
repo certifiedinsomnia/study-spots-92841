@@ -9,7 +9,7 @@ let view = "by6";
 // One shared filter state, so switching areas keeps what Duy already chose.
 // This app plans a study day that starts from 6:00am on. It never filters by
 // the current time, because Duy is not looking for a shop open right now.
-const F = { q:"", type:"all", day:"weekday", openBy:0, late:false, outlets:false, cleanRR:false, sort:"nearest" };
+const F = { q:"", type:"all", day:"weekday", openBy:0, late:false, outlets:false, cleanRR:false, maxMiles:0, sort:"nearest" };
 const DAYS = { weekday:"Weekday", saturday:"Saturday", sunday:"Sunday" };
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -135,6 +135,7 @@ function applyFilters(list){
     if(F.late && !(h && !h.closed && h.close>1260)) return false; // still open past 9:00pm
     if(F.outlets && p.outlets?.status!=="confirmed") return false;
     if(F.cleanRR && p.restroom?.status!=="clean-confirmed") return false;
+    if(F.maxMiles && miles(p)>F.maxMiles) return false;
     return true;
   });
   const openOf = p => { const h=dayH(p); return h && !h.closed ? h.open : 9999; };
@@ -153,6 +154,11 @@ function dayRow(){
   </div>`;
 }
 
+function distanceRow(){
+  return `<div class="chip-row">
+      <span class="row-label">Within</span>${chip("maxMiles:10","10 miles",F.maxMiles===10)}${chip("maxMiles:20","20 miles",F.maxMiles===20)}${chip("maxMiles:0","All 30",!F.maxMiles)}
+    </div>`;
+}
 function controls(){
   return `<div class="controls">
     <input id="q" type="search" placeholder="Search shop or city" value="${esc(F.q)}" aria-label="Search">
@@ -160,6 +166,7 @@ function controls(){
     <div class="chip-row">
       <span class="row-label">Open by</span>${chip("openBy:0","Any",!F.openBy)}${chip("openBy:360","6:00am",F.openBy===360)}${chip("openBy:420","7:00am",F.openBy===420)}${chip("openBy:480","8:00am",F.openBy===480)}
     </div>
+    ${distanceRow()}
     <div class="chip-row">
       ${chip("type:all","All",F.type==="all")}${chip("type:coffee","Coffee",F.type==="coffee")}${chip("type:boba","Boba",F.type==="boba")}
       ${chip("outlets","Outlets confirmed",F.outlets)}${chip("cleanRR","Clean restroom ✓",F.cleanRR)}${chip("late","Past 9:00pm",F.late)}
@@ -191,7 +198,10 @@ function score(p){
   if(p.restroom?.status==="none") s-=4; if(p.restroom?.status==="problem") s-=2;
   if(p.parkingInfo?.longStay==="limited") s-=1.5; if(p.parkingInfo?.longStay==="caution") s-=0.5;
   if(p.rating?.value) s += (p.rating.value-4) + (p.rating.count>300?0.5:0) - (p.rating.count&&p.rating.count<100?0.5:0);
-  s -= miles(p)*0.12;
+  // Distance costs more per mile the farther a shop sits, so a 29 mile shop
+  // can't take the morning pick from a near one by opening 15 minutes sooner.
+  s -= miles(p)*0.18 + Math.max(0, miles(p)-15)*0.22;
+  if(p.parkingInfo?.cost==="paid") s-=0.7;
   s += Math.min((p.studySignals||[]).length,3)*0.3;
   return s;
 }
@@ -244,7 +254,7 @@ function overview(){
     }).join("")}
     <button type="button" class="pick-row" data-view="topRated"><div style="min-width:0">
       <h3>All rated shops, best first</h3>
-      <p class="note">${ratedOpen().length} shops open ${day} with a rating we could verify · 10 shops have no trustworthy rating, so they sit this one out</p></div>
+      <p class="note">${ratedOpen().length} shops open ${day} with a rating we could verify · ${open.length-ratedOpen().length} shops have no trustworthy rating, so they sit this one out</p></div>
       <span class="chev" aria-hidden="true">›</span></button>
   </div>
   <div class="section-head"><h2>Areas</h2></div>
@@ -257,7 +267,9 @@ function overview(){
   <details class="more card" style="margin-top:16px"><summary>How to read this</summary><div class="kv" style="margin-top:10px">
     <p><b>Hours</b> follow the day you picked at the top. Weekend hours differ at plenty of shops, and a few close entirely, so check the day before you plan around one.</p>
     <p><b>Parking</b> opens the suggested spot itself, not the shop pin. A time limit or a short validation is flagged on the card, because it decides whether a long session works at all.</p>
-    <p><b>Distance</b> is straight-line miles from the center of 92841, not driving time.</p>
+    <p><b>Distance</b> is straight-line miles from the center of 92841, not driving time. The radius is 30 miles now, and traffic can turn 25 miles into an hour, so use the Within filter when you want somewhere near.</p>
+    <p><b>Farther shops</b> had to earn the drive: an early open, a room built for long sessions, a strong rating, or something the neighborhood doesn't have. The card says which.</p>
+    <p><b>LA parking</b> isn't automatically $15. It gets expensive in the nearest private garage or past a short validation, so each card names the lot worth using and what it costs.</p>
     <p><b>Confirmed</b> means a review, photo or the shop itself said so. Unconfirmed means we couldn't find proof, not that it's missing.</p>
     <p><b>Ratings</b> show their source and review count. A 5.0 ⭐ from a handful of reviews isn't the same as 4.6 ⭐ from thousands.</p>
     <p><b>Long stay</b> is rarely a written policy, so cards show real signals: laptops in reviews, big tables, hours open, no time limit seen.</p>
@@ -296,6 +308,7 @@ function resultsPage(){
   return `<button type="button" class="btn back-btn" data-go="overview">‹ Overview</button>
   <div class="controls home-day" style="margin-top:10px">${dayRow()}
     <div class="chip-row" style="margin-top:8px">${Object.keys(VIEWS).map(k=>chip("view:"+k, VIEWS[k].title(), view===k)).join("")}</div>
+    ${distanceRow()}
     <div class="sort-row"><label for="sort">Sort</label>
       <select id="sort">
         <option value="nearest" ${F.sort==="nearest"?"selected":""}>Nearest first</option>
@@ -305,11 +318,11 @@ function resultsPage(){
       </select>
     </div>
   </div>
-  <p class="count-line">${shown.length} shops · ${esc(v.sub())}</p>
+  <p class="count-line">${shown.length} shops${F.maxMiles?` within ${F.maxMiles} miles`:""} · ${esc(v.sub())}</p>
   ${shown.length?shown.map(p=>card(p)).join(""):`<div class="empty">Nothing matches on a ${DAYS[F.day].toLowerCase()}. Try another day at the top.</div>`}`;
 }
-// Sort only. The filter is the box Duy tapped, so nothing here can quietly
-// narrow the list away from the number he saw on Home.
+// The box Duy tapped sets the list, so it opens with exactly that count.
+// Only his own distance chips can narrow it after that, and the count follows.
 function sortedOnly(list){
   const keep = {...F};
   Object.assign(F,{q:"",type:"all",openBy:0,late:false,outlets:false,cleanRR:false});
@@ -324,18 +337,20 @@ function render(){
     `<button type="button" data-tab="${a.id}" class="nav-btn ${tab===a.id?"is-active":""}"><span>${esc(a.short||a.label)}</span></button>`).join("");
   const a = AREAS.find(x=>x.id===tab);
   document.getElementById("pageTitle").textContent = tab==="results" ? (VIEWS[view]||VIEWS.by6).title() : a ? a.label : "Study Spots";
-  document.getElementById("pageSub").textContent = a || tab==="results" ? `From 6:00am on · within 20 miles of 92841` : `Coffee + boba from 6:00am on · 20 miles of 92841`;
+  document.getElementById("pageSub").textContent = a || tab==="results" ? `From 6:00am on · within 30 miles of 92841` : `Coffee + boba from 6:00am on · 30 miles of 92841`;
   const main = document.getElementById("main");
   main.innerHTML = tab==="results" ? resultsPage() : a ? areaPage(a) : overview();
   // evidence lines: keep each cluster on its own line
   main.querySelectorAll(".ev").forEach(el=>{ el.innerHTML = el.textContent.split("\n").map(esc).join("<br>"); });
+  const act=nav.querySelector(".nav-btn.is-active");
+  if(act) nav.scrollLeft = Math.max(0, act.offsetLeft - (nav.clientWidth-act.clientWidth)/2);
   nav.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{tab=b.dataset.go; history.replaceState(null,"","#"+tab); render(); window.scrollTo(0,0);});
-  main.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view; F.sort=view==="topRated"?"rating":"nearest"; tab="results"; history.replaceState(null,"","#results"); render(); window.scrollTo(0,0);});
+  main.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view; F.maxMiles=0; F.sort=view==="topRated"?"rating":"nearest"; tab="results"; history.replaceState(null,"","#results"); render(); window.scrollTo(0,0);});
   main.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{
     // Clear filters so the target card is guaranteed to be on the page.
     // The chosen day stays, since the pick was made for that day.
-    Object.assign(F,{q:"",type:"all",openBy:0,late:false,outlets:false,cleanRR:false,sort:"nearest"});
+    Object.assign(F,{q:"",type:"all",openBy:0,late:false,outlets:false,cleanRR:false,maxMiles:0,sort:"nearest"});
     tab=b.dataset.area; history.replaceState(null,"","#"+tab); render();
     const el=document.getElementById("p-"+b.dataset.jump);
     if(el){ el.scrollIntoView({behavior:"smooth",block:"start"}); el.classList.add("is-target"); setTimeout(()=>el.classList.remove("is-target"),2400); }
@@ -348,7 +363,8 @@ function render(){
     if(id.startsWith("type:")) F.type=id.slice(5);
     else if(id.startsWith("day:")) F.day=id.slice(4);
     else if(id.startsWith("openBy:")) F.openBy=Number(id.slice(7));
-    else if(id.startsWith("view:")){ view=id.slice(5); F.sort=view==="topRated"?"rating":"nearest"; }
+    else if(id.startsWith("maxMiles:")) F.maxMiles=Number(id.slice(9));
+    else if(id.startsWith("view:")){ view=id.slice(5); F.maxMiles=0; F.sort=view==="topRated"?"rating":"nearest"; }
     else F[id]=!F[id];
     render();
   });

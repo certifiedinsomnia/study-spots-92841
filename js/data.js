@@ -1,5 +1,5 @@
 window.STUDY_DATA = {
- "checked": "Dec 18, 2026",
+ "checked": "Dec 18–19, 2026",
  "center": {
   "zip": "92841",
   "city": "Garden Grove",
@@ -23,19 +23,31 @@ window.STUDY_DATA = {
    "id": "anaheim",
    "label": "Anaheim",
    "short": "Anaheim",
-   "cities": "Anaheim · Fullerton · Buena Park · Placentia"
+   "cities": "Anaheim · Fullerton · Buena Park · Brea · Yorba Linda"
   },
   {
    "id": "irvine",
-   "label": "Irvine",
+   "label": "Irvine + South",
    "short": "Irvine",
-   "cities": "Irvine · Costa Mesa"
+   "cities": "Irvine · Costa Mesa · Lake Forest · Mission Viejo"
   },
   {
    "id": "coast",
    "label": "Coast",
    "short": "Coast",
-   "cities": "Huntington Beach · Seal Beach · Cypress · Los Alamitos"
+   "cities": "Huntington Beach · Long Beach · Torrance · Manhattan Beach"
+  },
+  {
+   "id": "la",
+   "label": "Los Angeles",
+   "short": "LA",
+   "cities": "Downtown · Koreatown · San Gabriel Valley · Pasadena"
+  },
+  {
+   "id": "inland",
+   "label": "Inland",
+   "short": "Inland",
+   "cities": "Diamond Bar · Chino Hills · Claremont · Corona"
   }
  ],
  "places": [
@@ -3095,6 +3107,219 @@ window.STUDY_DATA = {
    }
   },
   {
+   "name": "7 Leaves Cafe Cerritos",
+   "type": "both",
+   "city": "Cerritos",
+   "address": "20226 Pioneer Blvd, Cerritos, CA 90703",
+   "lat": 33.846231,
+   "lon": -118.081759,
+   "rating": {
+    "value": 3.9,
+    "count": 183,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–10:00pm",
+    "weekend": "8:00am–10:00pm",
+    "closeMinutes": 1320,
+    "closeLabel": "10:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1320,
+      "openLabel": "7:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "unconfirmed",
+    "evidence": "No branch review found confirms outlet count; bring a charged laptop until checked in person"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Reviews call out free wifi and students working on laptops"
+   },
+   "restroom": {
+    "status": "problem",
+    "evidence": "Reviews are mixed: one calls facilities clean, another mentions restroom trash on the floor that had not been checked"
+   },
+   "studySignals": [
+    "Quiet, peaceful cafe popular with students",
+    "Open to 10:00pm every day",
+    "Free wifi reported in reviews"
+   ],
+   "warnings": [
+    "Restroom upkeep is mixed in reviews",
+    "Outlets unconfirmed",
+    "Weekend afternoons get crowded"
+   ],
+   "parking": "Free plaza lot in Del Amo Plaza",
+   "noise": "Quiet on weekday mornings",
+   "food": "Vietnamese coffee, milk teas, macarons, croissants",
+   "why": "The closest long-hours option toward Cerritos, open to 10:00pm daily with a free plaza lot and a student crowd.",
+   "sources": [
+    {
+     "label": "Apple Maps / Yelp",
+     "url": "https://maps.apple.com/place?place-id=I86F2A6891840FEA4&address=20226+Pioneer+Blvd%2C+Cerritos%2C+CA++90703%2C+United+States&coordinate=33.846231%2C-118.081759&name=7+Leaves+Cafe&_provider=9902"
+    },
+    {
+     "label": "Restaurantji reviews",
+     "url": "https://www.restaurantji.com/ca/cerritos/7-leaves-cafe-/"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 6.82,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Del Amo Plaza lot at 7 Leaves Cafe",
+    "suggestedAddress": "20226 Pioneer Blvd, Cerritos, CA 90703",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "No posted time limit found in sources; check lot signs"
+    ],
+    "summary": "Free plaza lot on site, easy for a long session",
+    "evidence": "partial",
+    "evidenceNote": "Listings show free parking lot and free street parking. No source published a time limit.",
+    "sources": [
+     {
+      "label": "Study Near Me",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4f3af341899635067a9/"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Del+Amo+Plaza+lot+at+7+Leaves+Cafe%2C+20226+Pioneer+Blvd%2C+Cerritos%2C+CA+90703"
+   }
+  },
+  {
+   "name": "Solid Coffee Roasters - Artesia",
+   "type": "coffee",
+   "city": "Artesia",
+   "address": "12147 South St, Artesia, CA 90701",
+   "lat": 33.859149,
+   "lon": -118.07317,
+   "rating": {
+    "value": 4.4,
+    "count": 877,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–7:00pm",
+    "weekend": "7:00am–7:00pm",
+    "closeMinutes": 1140,
+    "closeLabel": "7:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "The shop itself advertises electrical outlets, and a Yelp reviewer lists outlets available as a pro"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi advertised by the shop; reviewers call it reliable"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "A Google reviewer notes a bathroom in the plaza shop; no cleanliness comment found"
+   },
+   "studySignals": [
+    "High counters suited to laptop work plus low tables",
+    "Plenty of indoor seating, updated with more seats",
+    "Quiet and calm outside peak hours"
+   ],
+   "warnings": [
+    "Popular spot, parking and seats fill at peak",
+    "Closes 7:00pm"
+   ],
+   "parking": "Shared plaza lot, free",
+   "noise": "Calm, light background music",
+   "food": "Breakfast burrito, bagels, pastries baked daily",
+   "why": "The strongest Artesia pick: the shop builds for laptop work with outlets, reliable wifi, real food, and a free plaza lot.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "https://www.solidcoffeeroasters.com/"
+    },
+    {
+     "label": "Apple Maps / Yelp",
+     "url": "https://maps.apple.com/place?place-id=I3FC60F2A9A9BCB14&address=12147+South+St%2C+Artesia%2C+CA++90701%2C+United+States&coordinate=33.859138%2C-118.073263&name=Solid+Coffee+Roasters&_provider=9902"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 7.21,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Solid Coffee Roasters",
+    "suggestedAddress": "12147 South St, Artesia, CA 90701",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Shared plaza lot; reviewers say give yourself a few extra minutes at peak"
+    ],
+    "summary": "Free shared plaza lot, busy at peak but no time limit found",
+    "evidence": "partial",
+    "evidenceNote": "Google reviews describe shared plaza parking, usually plenty, with peak crowding. No posted limit found.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://www.top-rated.online/cities/Artesia/place/p/5805796/Solid+Coffee+Roasters+-+Artesia"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plaza+lot+at+Solid+Coffee+Roasters%2C+12147+South+St%2C+Artesia%2C+CA+90701"
+   }
+  },
+  {
    "name": "Better Buzz Coffee Fullerton",
    "type": "coffee",
    "city": "Fullerton",
@@ -3208,6 +3433,109 @@ window.STUDY_DATA = {
       "url": "https://studyanywhere.netlify.app/businesses/6829f4edaf341899634fdaf0/"
      }
     ]
+   }
+  },
+  {
+   "name": "Cyclops Coffee",
+   "type": "coffee",
+   "city": "Long Beach",
+   "address": "1732 Clark Ave, Long Beach, CA 90815",
+   "lat": 33.788738,
+   "lon": -118.133596,
+   "rating": null,
+   "hours": {
+    "weekday": "6:00am–9:00pm",
+    "weekend": "7:00am–9:00pm",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1260,
+      "openLabel": "6:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 15.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews report plenty of outlets for laptop work; a Dec 2026 work-cafe walkthrough grades outlets A"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi in reviews; the same walkthrough grades wifi quick"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Google amenities list a wheelchair-accessible restroom; no cleanliness comment found"
+   },
+   "studySignals": [
+    "Open 6:00am weekdays and until 9:00pm nightly",
+    "Calm room full of people working quietly",
+    "Outlets everywhere per recent walkthrough"
+   ],
+   "warnings": [
+    "Small interior, seats go fast when CSULB is in session",
+    "Rating sources disagree (4.9/41 vs 4.3/97), so no rating shown"
+   ],
+   "parking": "Free lot, but few assigned spots",
+   "noise": "Calm",
+   "food": "Pastries, ube donuts, seasonal lattes",
+   "why": "A 6:00am weekday start with outlets everywhere and hours to 9:00pm, which most Long Beach independents do not offer.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "http://www.lbcyclops.com/"
+    },
+    {
+     "label": "Study Near Me",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4efaf34189963501372/"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 7.68,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Lot at Cyclops Coffee",
+    "suggestedAddress": "1732 Clark Ave, Long Beach, CA 90815",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Landlord assigned only a few spots per business; a reviewer calls parking very hard",
+     "Come early when CSULB is in session"
+    ],
+    "summary": "Free lot on site, but spots are scarce at school peak",
+    "evidence": "partial",
+    "evidenceNote": "Listings show a free parking lot; Google reviews conflict, one calling the lot solid and another saying only a few assigned spots and hard parking.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://www.top-rated.online/cities/Long+Beach/place/p/13567241/Cyclops+Coffee"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lot+at+Cyclops+Coffee%2C+1732+Clark+Ave%2C+Long+Beach%2C+CA+90815"
    }
   },
   {
@@ -4166,6 +4494,113 @@ window.STUDY_DATA = {
    }
   },
   {
+   "name": "The Library Coffee House",
+   "type": "both",
+   "city": "Long Beach",
+   "address": "3418 E Broadway, Long Beach, CA 90803",
+   "lat": 33.764372,
+   "lon": -118.152026,
+   "rating": {
+    "value": 4.5,
+    "count": 932,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "6:00am–11:00pm",
+    "weekend": "6:00am–11:00pm",
+    "closeMinutes": 1380,
+    "closeLabel": "11:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1380,
+      "openLabel": "6:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 17.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1380,
+      "openLabel": "6:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 17.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1380,
+      "openLabel": "6:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 17.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviewers report plugs at every seat and extension cords and outlets everywhere"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi with purchase; recent reviews call it reliable, though older feedback mentioned recurring connectivity issues"
+   },
+   "restroom": {
+    "status": "clean-confirmed",
+    "evidence": "A recent reviewer specifically notes a clean bathroom"
+   },
+   "studySignals": [
+    "6:00am to 11:00pm every day, the longest hours here",
+    "Book-lined room where laptop users are not rushed",
+    "Tables in all sizes plus a big sofa"
+   ],
+   "warnings": [
+    "Crowded at peak, especially Saturdays",
+    "Street parking can be tight later in the day"
+   ],
+   "parking": "Free street parking on Broadway",
+   "noise": "Calm and quiet",
+   "food": "Chicken adobo, pastries, Vietnamese iced coffee",
+   "why": "Worth the drive on hours alone: 6:00am to 11:00pm daily, plugs everywhere, real food, and 932 Google reviews at 4.5.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "https://thelibrarycoffee.com/"
+    },
+    {
+     "label": "Google reviews via Crema",
+     "url": "https://cremaapp.com/shop/680d87c6-4b18-44a0-b415-22c153dc94d0"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 8.69,
+   "parkingInfo": {
+    "type": "street",
+    "suggestedName": "E Broadway street parking near The Library Coffee House",
+    "suggestedAddress": "3418 E Broadway, Long Beach, CA 90803",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 2,
+    "warnings": [
+     "Arriving at opening helps; street parking gets tight later",
+     "Read curb signs for sweep days and limits"
+    ],
+    "summary": "Free street parking, easiest early and tight by midday",
+    "evidence": "partial",
+    "evidenceNote": "Listings and reviews describe free street parking that can be somewhat difficult to find. No source published a specific curb time limit for this block.",
+    "sources": [
+     {
+      "label": "Study Near Me",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4ecaf341899634fc51a/"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=E+Broadway+street+parking+near+The+Library+Coffee+House%2C+3418+E+Broadway%2C+Long+Beach%2C+CA+90803"
+   }
+  },
+  {
    "name": "In-sīt Coffee",
    "type": "coffee",
    "city": "Costa Mesa",
@@ -4396,6 +4831,113 @@ window.STUDY_DATA = {
    }
   },
   {
+   "name": "Wood Coffee Co.",
+   "type": "coffee",
+   "city": "Long Beach",
+   "address": "2728 E 10th St, Long Beach, CA 90804",
+   "lat": 33.778862,
+   "lon": -118.159584,
+   "rating": {
+    "value": 4.8,
+    "count": 220,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "6:30am–5:00pm",
+    "weekend": "7:00am–5:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1020,
+      "openLabel": "6:30am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviewers love that there are a lot of outlets for coworking"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Shop description and reviews list wifi; one directory says no wifi, so the sources disagree"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenities list a gender-neutral restroom; no cleanliness comment found"
+   },
+   "studySignals": [
+    "Plentiful seating in a bright, airy room",
+    "Quiet coworking atmosphere",
+    "Fully plant-based menu, unusual for this list"
+   ],
+   "warnings": [
+    "Closes 5:00pm",
+    "Parking can be hard to find",
+    "One directory contradicts the wifi listing"
+   ],
+   "parking": "Free street parking",
+   "noise": "Calm",
+   "food": "Vegan pastries, cinnamon rolls, bagels",
+   "why": "A calm, outlet-rich morning room at 4.8 on Google, and the only fully plant-based cafe in this expansion.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "https://www.woodcoffeeco.com/"
+    },
+    {
+     "label": "Google reviews via Crema",
+     "url": "https://cremaapp.com/shop/ca6d0cf9-a12b-43af-bf26-04d8f181a1c4"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 9.11,
+   "parkingInfo": {
+    "type": "street",
+    "suggestedName": "E 10th St street parking near Wood Coffee Co.",
+    "suggestedAddress": "2728 E 10th St, Long Beach, CA 90804",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 2,
+    "warnings": [
+     "A reviewer notes parking can be a little hard to find"
+    ],
+    "summary": "Free neighborhood street parking, sometimes a short hunt",
+    "evidence": "partial",
+    "evidenceNote": "Listings show free street parking only. No posted limit found in sources.",
+    "sources": [
+     {
+      "label": "HappyCow review",
+      "url": "https://www.happycow.net/reviews/wood-coffee-co-long-beach-273214"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=E+10th+St+street+parking+near+Wood+Coffee+Co.%2C+2728+E+10th+St%2C+Long+Beach%2C+CA+90804"
+   }
+  },
+  {
    "name": "Enchanted Coffee",
    "type": "coffee",
    "city": "Santa Ana",
@@ -4512,6 +5054,108 @@ window.STUDY_DATA = {
       "url": "https://www.restaurantji.com/ca/santa-ana/enchanted-coffee-santa-ana-/comments/"
      }
     ]
+   }
+  },
+  {
+   "name": "Hot Java",
+   "type": "coffee",
+   "city": "Long Beach",
+   "address": "2101 E Broadway, Long Beach, CA 90803",
+   "lat": 33.767108,
+   "lon": -118.165689,
+   "rating": null,
+   "hours": {
+    "weekday": "6:00am–5:00pm",
+    "weekend": "6:00am–5:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "Most listings say 6:00am-5:00pm daily; one says to 6:00pm, so check before a late session",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1020,
+      "openLabel": "6:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1020,
+      "openLabel": "6:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1020,
+      "openLabel": "6:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 11.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews report several great spots with power outlets, and one says plenty of electric plugs"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Free wifi, but reviews warn it blocks some AWS and banking sites"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenities list a gender-neutral restroom; no cleanliness comment found"
+   },
+   "studySignals": [
+    "Opens 6:00am every day across from Bixby Park",
+    "Plenty of indoor and outdoor seating, fireplace inside",
+    "Regulars parked with laptops are part of its identity"
+   ],
+   "warnings": [
+    "Wifi restricts some sites, so do not count on it for banking or cloud consoles",
+    "Busy weekend mornings"
+   ],
+   "parking": "Free curb parking, not wonderful at peak",
+   "noise": "Mixed, livelier on weekends",
+   "food": "Avocado toast, breakfast sandwiches, bagels",
+   "why": "A true 6:00am start seven days a week with plugs and a park view, as long as the wifi restrictions do not block your work.",
+   "sources": [
+    {
+     "label": "Study Near Me",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4f1af341899635036cd/"
+    },
+    {
+     "label": "Tripadvisor",
+     "url": "https://www.tripadvisor.co.nz/Restaurant_Review-g32648-d2205835-Reviews-Hot_Java_Coffeehouse-Long_Beach_California.html"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 9.47,
+   "parkingInfo": {
+    "type": "street",
+    "suggestedName": "E Broadway and Junipero curb parking",
+    "suggestedAddress": "2101 E Broadway, Long Beach, CA 90803",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 2,
+    "warnings": [
+     "Reviewers call parking not wonderful and a bit challenging at peak"
+    ],
+    "summary": "Free curb parking by the park, tighter on weekend mornings",
+    "evidence": "partial",
+    "evidenceNote": "Reviews describe free parking at the curb with peak difficulty. No specific curb limit found.",
+    "sources": [
+     {
+      "label": "Tripadvisor",
+      "url": "https://www.tripadvisor.co.nz/Restaurant_Review-g32648-d2205835-Reviews-Hot_Java_Coffeehouse-Long_Beach_California.html"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=E+Broadway+and+Junipero+curb+parking%2C+2101+E+Broadway%2C+Long+Beach%2C+CA+90803"
    }
   },
   {
@@ -4846,6 +5490,234 @@ window.STUDY_DATA = {
      {
       "label": "Review roundup",
       "url": "https://www.atly.com/location/FourTea"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Rabbit & Bean Coffee Bar",
+   "type": "coffee",
+   "city": "La Habra",
+   "address": "171 E Imperial Hwy, La Habra, CA 90631",
+   "lat": 33.917678,
+   "lon": -117.944798,
+   "area": "anaheim",
+   "rating": {
+    "value": 4.8,
+    "count": 466,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–5:00pm",
+    "weekend": "8:00am–5:00pm Sat, Closed Sun",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "Closed Sunday. A December 2026 listing gives Saturday from 8:00am, while another listing still shows 7:00am, so check Saturday morning before driving.",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1020,
+      "openLabel": "8:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 9.0
+     },
+     "sunday": {
+      "closed": true
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "A Ketchum University student guide reports tons of outlets at this La Habra shop"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "The same student guide says the wifi password is posted on the walls, and listings confirm free wifi"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a gender-neutral, wheelchair-accessible customer restroom, with no reliable cleanliness comment found"
+   },
+   "studySignals": [
+    "Student guide calls it the best drinks, best study spot, and best service near campus",
+    "Mornings can mean having the cafe mostly to yourself for a couple of hours",
+    "Indoor seating plus a patio, calm and unhurried"
+   ],
+   "warnings": [
+    "Closed Sunday",
+    "Closes at 5:00pm, so it is a morning session",
+    "Front parking can be tricky; extra spots sit in back"
+   ],
+   "parking": "Shared lot outside, plus spots in back",
+   "noise": "Calm, light background music",
+   "food": "Pastries, croffles, and light breakfast",
+   "why": "The strongest La Habra pick by far: 4.8 on Yelp, tons of outlets, posted wifi, and quiet mornings before the regulars arrive.",
+   "sources": [
+    {
+     "label": "Yelp search listing",
+     "url": "https://www.yelp.com/search?find_desc=Coffee&find_near=higo-sushi-la-habra"
+    },
+    {
+     "label": "Ketchum student study guide",
+     "url": "https://www.ketchum.edu/about-us/news-mbku/peer-advice-best-cafes-study"
+    },
+    {
+     "label": "Hours listing, Dec 2026",
+     "url": "https://www.restaurantji.com/ca/la-habra/rabbit-and-bean-/"
+    }
+   ],
+   "distanceMiles": 10.46,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shared lot at Rabbit & Bean Coffee Bar",
+    "suggestedAddress": "171 E Imperial Hwy, La Habra, CA 90631",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rabbit+%26+Bean+Coffee+Bar%2C+171+E+Imperial+Hwy%2C+La+Habra%2C+CA+90631",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Front spots can be tricky; extra parking sits in back"
+    ],
+    "summary": "Free shared lot outside, with more spots in back",
+    "evidence": "partial",
+    "evidenceNote": "A student guide calls parking really easy in the lot right outside, shared with neighboring businesses, while a 2026 visit and review summary say parking can be tricky with additional spots in back. No time limit found in sources.",
+    "sources": [
+     {
+      "label": "Yelp search listing",
+      "url": "https://www.yelp.com/search?find_desc=Coffee&find_near=higo-sushi-la-habra"
+     },
+     {
+      "label": "Ketchum student study guide",
+      "url": "https://www.ketchum.edu/about-us/news-mbku/peer-advice-best-cafes-study"
+     },
+     {
+      "label": "Hours listing, Dec 2026",
+      "url": "https://www.restaurantji.com/ca/la-habra/rabbit-and-bean-/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Daydream Surf Shop",
+   "type": "coffee",
+   "city": "Newport Beach",
+   "address": "864 W 16th St, Newport Beach, CA 92663",
+   "lat": 33.63273688,
+   "lon": -117.93426456,
+   "area": "irvine",
+   "rating": {
+    "value": 4.1,
+    "count": 271,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–5:00pm",
+    "weekend": "7:00am–5:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews describe benches, bleachers and tables with electric outlets underneath; a work-focused listing says outlets at nearly every seat"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi for this location, though one coffee app still tags it no wifi, so quality is not well documented"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Yelp and amenity listings show a gender-neutral, wheelchair-accessible restroom, with no reliable cleanliness comment found"
+   },
+   "studySignals": [
+    "Huge light-filled surf-shop warehouse with tons of indoor and outdoor seating",
+    "Reviewers call it a great place to post up and work, with tables, bleachers and a coffee bar",
+    "Coffee bar sits at the back behind open garage doors, away from the retail front"
+   ],
+   "warnings": [
+    "Some tables are small, so spreading out with books takes the right seat",
+    "Closes at 5:00pm, best for a morning-to-afternoon session"
+   ],
+   "parking": "Free lot behind the shop off Babok Street, plus free street parking",
+   "noise": "Quiet to moderate, retail browsing in front",
+   "food": "Avocado toast, bagels and pastries; strong matcha",
+   "why": "The Newport Beach gap-filler that actually works: a spacious warehouse cafe with outlets at the tables and free parking, in an area where most good coffee closes by 3:00pm or skips wifi entirely.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/BDn0sE6DuCB4MMQ_GZR6kQ"
+    },
+    {
+     "label": "Study listing",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4eeaf341899634ff055/"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://www.atly.com/location/Daydream"
+    }
+   ],
+   "distanceMiles": 10.47,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Daydream lot behind the shop (Babok Street)",
+    "suggestedAddress": "864 W 16th St, Newport Beach, CA 92663",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=864%20W%2016th%20St%2C%20Newport%20Beach%2C%20CA%2092663",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "No posted time limit found in public sources"
+    ],
+    "summary": "Free lot behind the shop off Babok Street, plus free street parking",
+    "evidence": "partial",
+    "evidenceNote": "Study listing says free lot and street; reviews say a lot of parking spots behind the shop; signage unconfirmed",
+    "sources": [
+     {
+      "label": "Study listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4eeaf341899634ff055/"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.atly.com/location/Daydream"
      }
     ]
    }
@@ -5204,6 +6076,114 @@ window.STUDY_DATA = {
       "url": "https://www.instagram.com/reel/DJIf9ttPv52/"
      }
     ]
+   }
+  },
+  {
+   "name": "Recreational Coffee",
+   "type": "coffee",
+   "city": "Long Beach",
+   "address": "237 Long Beach Blvd Ste A, Long Beach, CA 90802",
+   "lat": 33.770075,
+   "lon": -118.189561,
+   "rating": null,
+   "hours": {
+    "weekday": "7:00am–5:00pm",
+    "weekend": "7:00am–9:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "Places and Google-style listings say Mon-Wed to 5:00pm and Thu-Sun to 9:00pm; the shop site lists 7:00am-5:00pm daily, so verify before an evening session",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Review summaries call it good for working with available outlets"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Reviewers say ample seating and wifi make it a great spot to work or study, with solid wifi"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenities list a gender-neutral restroom; no cleanliness comment found"
+   },
+   "studySignals": [
+    "Open, industrial room with ample seating downtown",
+    "In-house roasting and a real toast menu",
+    "Quietest midweek mornings"
+   ],
+   "warnings": [
+    "Downtown parking costs money; meters cap at 2 hours",
+    "Evening hours conflict between the shop site and listings",
+    "They keep the thermostat low"
+   ],
+   "parking": "City Place garage, $12 daily max",
+   "noise": "Calm midweek",
+   "food": "Avocado toast, sausage and egg muffin, vegan donuts",
+   "why": "The downtown Long Beach option with room to spread out, worth it when you want a city session and accept garage parking.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "https://www.recreationalcoffee.com/"
+    },
+    {
+     "label": "Wanderlog reviews",
+     "url": "https://wanderlog.com/place/details/386427"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 10.83,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "City Place C parking garage",
+    "suggestedAddress": "51 E 3rd St, Long Beach, CA 90802",
+    "cost": "paid",
+    "costDetail": "$12.00 daily maximum; sources disagree on the free window (city memo: first hour free then $2.00/hour from Oct 1, 2026; a later guide: 90 minutes free then $2.00 per 30 minutes)",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 5,
+    "warnings": [
+     "Skip downtown meters for a long session: Downtown Core meters cap at 2 hours",
+     "Check the garage sign, since published rates conflict"
+    ],
+    "summary": "City Place garage beats 2-hour meters; $12 daily max for a full session",
+    "evidence": "partial",
+    "evidenceNote": "A city memo dated Aug 28, 2026 and an Oct 2026 parking guide agree on the $12 daily maximum but disagree on the free window and hourly step. Meter limits come from the city meter table.",
+    "sources": [
+     {
+      "label": "City of Long Beach memo",
+      "url": "https://LongBeach.gov/globalassets/city-manager/media-library/documents/memos-to-the-mayor-tabbed-file-list-folders/2026/august-28--2026---city-place-parking-garage-rate-change"
+     },
+     {
+      "label": "Downtown parking guide",
+      "url": "https://longbeach.biz/downtown-long-beach-parking-by-trip/"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=City+Place+C+parking+garage%2C+51+E+3rd+St%2C+Long+Beach%2C+CA+90802"
    }
   },
   {
@@ -5650,6 +6630,330 @@ window.STUDY_DATA = {
    }
   },
   {
+   "name": "Bixby Joe Coffee & Tea",
+   "type": "both",
+   "city": "Long Beach",
+   "address": "4245 Atlantic Ave, Long Beach, CA 90807",
+   "lat": 33.833589,
+   "lon": -118.18539,
+   "rating": null,
+   "hours": {
+    "weekday": "6:00am–6:00pm",
+    "weekend": "6:30am–6:00pm",
+    "closeMinutes": 1080,
+    "closeLabel": "6:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1080,
+      "openLabel": "6:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 390,
+      "close": 1080,
+      "openLabel": "6:30am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 390,
+      "close": 1080,
+      "openLabel": "6:30am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.5
+     }
+    }
+   },
+   "outlets": {
+    "status": "unconfirmed",
+    "evidence": "A work-cafe roundup grades outlets A, but review text found does not confirm outlet count"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Reviewers report great, good wifi and list free wifi"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenities list a wheelchair-accessible restroom; no cleanliness comment found"
+   },
+   "studySignals": [
+    "Opens 6:00am weekdays with a full breakfast and lunch menu",
+    "Indoor plus covered outdoor seating",
+    "Its own parking lot, rare in Long Beach"
+   ],
+   "warnings": [
+    "Music can sometimes distract",
+    "Weekend brunch crowds"
+   ],
+   "parking": "Free plaza lot on site",
+   "noise": "Livelier at brunch",
+   "food": "Bagel sandwiches, avocado toast, breakfast wraps, vegan options",
+   "why": "An early 6:00am weekday cafe where you can eat a real meal and park free on site, which downtown Long Beach cannot match.",
+   "sources": [
+    {
+     "label": "Study Near Me",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4f0af34189963503407/"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://www.top-rated.online/cities/Long+Beach/place/p/2493512/Bixby+Joe+Coffee+%26+Tea"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 11.36,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Bixby Joe Coffee & Tea",
+    "suggestedAddress": "4245 Atlantic Ave, Long Beach, CA 90807",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free plaza lot on site, easy by Long Beach standards",
+    "evidence": "partial",
+    "evidenceNote": "Reviews praise easy parking in the plaza lot and note a lot is unusual in Long Beach. No time limit found.",
+    "sources": [
+     {
+      "label": "MenuNora reviews",
+      "url": "https://bixby-joe-coffee-tea.menunora.com"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plaza+lot+at+Bixby+Joe+Coffee+%26+Tea%2C+4245+Atlantic+Ave%2C+Long+Beach%2C+CA+90807"
+   }
+  },
+  {
+   "name": "Enchanted Coffee (Brea)",
+   "type": "coffee",
+   "city": "Brea",
+   "address": "260 W Birch St Ste D4, Brea, CA 92821",
+   "lat": 33.918826,
+   "lon": -117.901119,
+   "area": "anaheim",
+   "rating": {
+    "value": 4.4,
+    "count": 453,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–9:00pm",
+    "weekend": "7:00am–10:00pm Sat, 7:00am–9:00pm Sun",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "Friday runs to 10:00pm like Saturday; Monday through Thursday close at 9:00pm.",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1320,
+      "openLabel": "7:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "The 2025 expansion added a dedicated study area with long wooden tables and ample outlets; older reviews describe the pre-expansion room, which had no indoor seating"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Current listings and post-expansion visits report free wifi, though one older review summary said there was none, which fits the pre-expansion layout"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenity lists show a wheelchair-accessible restroom, with no reliable cleanliness comment found"
+   },
+   "studySignals": [
+    "Expanded indoor study area with long tables built for laptops",
+    "Open 7:00am to 9:00pm or later, rare for north Orange County",
+    "All-day food menu, so lunch does not end the session"
+   ],
+   "warnings": [
+    "Downtown Brea gets busy on movie and event nights",
+    "Street parking on Birch is only 20 minutes; use the free structure"
+   ],
+   "parking": "Free downtown parking structure, not the curb",
+   "noise": "Lively, especially evenings",
+   "food": "Paninis, avocado toast, lox bagel, croissants, matcha",
+   "why": "Downtown Brea finally has a real long-session room: long study tables, outlets, food all day, and a 9:00pm or 10:00pm close with a free garage next door.",
+   "sources": [
+    {
+     "label": "Apple Maps with Yelp rating",
+     "url": "https://maps.apple.com/place?place-id=I77BA45202BF6799B&address=260+W+Birch+St%2C+Ste+D%2C+Brea%2C+CA++92821%2C+United+States&coordinate=33.918827%2C-117.901245&name=Enchanted+Coffee&_provider=9902"
+    },
+    {
+     "label": "Expansion visit",
+     "url": "https://www.instagram.com/reel/DNl6KTBS2J7/"
+    },
+    {
+     "label": "Brea Downtown parking",
+     "url": "https://www.breadowntown.com/parking-options/"
+    }
+   ],
+   "distanceMiles": 11.55,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Downtown Brea West Parking Structure",
+    "suggestedAddress": "375 W Birch St, Brea, CA 92821",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Downtown+Brea+West+Parking+Structure%2C+375+W+Birch+St%2C+Brea%2C+CA+92821",
+    "cost": "free",
+    "costDetail": "Self-parking is free in the three downtown structures",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 3,
+    "warnings": [
+     "W. Birch curb parking is 20 minutes only",
+     "Walnut and Madrona curb parking is one hour",
+     "Structures fill on movie and event nights; boards show open spaces"
+    ],
+    "summary": "Free downtown structure a short walk away; skip the 20-minute curb",
+    "evidence": "confirmed",
+    "evidenceNote": "Brea Downtown's own parking page says self-parking is free in the three structures, with 20-minute street parking on W. Birch and one hour on Walnut and Madrona. The city bans overnight parking 2:00am to 6:00am, which does not touch a study session.",
+    "sources": [
+     {
+      "label": "Brea Downtown parking",
+      "url": "https://www.breadowntown.com/parking-options/"
+     },
+     {
+      "label": "City of Brea parking app",
+      "url": "https://www.cityofbrea.gov/482/Brea-Downtown-Parking-App"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Stories Cafe",
+   "type": "coffee",
+   "city": "Whittier",
+   "address": "13563 Telegraph Rd Unit 150, Whittier, CA 90605",
+   "lat": 33.937543248453,
+   "lon": -118.04134190839,
+   "area": "la",
+   "rating": {
+    "value": 4.6,
+    "count": 144,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–8:00pm",
+    "weekend": "8:00am–7:00pm",
+    "closeMinutes": 1200,
+    "closeLabel": "8:00pm",
+    "note": "Some listings show Saturday till 8:00pm; Places lists 7:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1140,
+      "openLabel": "8:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 11.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "A 2026 visit video and review summaries for this branch report outlets for laptops"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Google reviewers report free wifi and people working or doing homework"
+   },
+   "restroom": {
+    "status": "unconfirmed",
+    "evidence": "No branch-specific restroom review found"
+   },
+   "studySignals": [
+    "Sunlit, clean room that nursing students name for study sessions",
+    "Open 7:00am to 8:00pm on weekdays, later than most Whittier independents",
+    "House pastries plus matcha and strong espresso drinks"
+   ],
+   "warnings": [
+    "Compact, oddly shaped interior, so seating is not endless",
+    "Restroom unconfirmed in sources"
+   ],
+   "parking": "Free plaza lot with plenty of parking",
+   "noise": "Calm in reviews",
+   "food": "Pastries, Dubai chocolate tres leches, matcha",
+   "why": "The closest real upgrade on the Whittier side: a 7:00am start, outlets, and a calm room that stays open through the evening.",
+   "sources": [
+    {
+     "label": "Google reviews",
+     "url": "https://www.top-rated.online/cities/South+Whittier/place/p/15084948/Stories+Cafe"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://storiescafe.net/"
+    },
+    {
+     "label": "Visit video",
+     "url": "https://www.instagram.com/reel/DblTShNqOZJ/"
+    }
+   ],
+   "distanceMiles": 11.55,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Stories Cafe",
+    "suggestedAddress": "13563 Telegraph Rd, Whittier, CA 90605",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stories+Cafe%2C+13563+Telegraph+Rd%2C+Whittier%2C+CA+90605",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free plaza lot on site, plenty of parking in listings",
+    "evidence": "partial",
+    "evidenceNote": "Google listing data shows a free parking lot with plenty of parking plus free street parking. No time limit found in sources.",
+    "sources": [
+     {
+      "label": "Google listing",
+      "url": "https://www.top-rated.online/cities/South+Whittier/place/p/15084948/Stories+Cafe"
+     }
+    ]
+   }
+  },
+  {
    "name": "Cha For Tea",
    "type": "boba",
    "city": "Irvine",
@@ -5767,6 +7071,351 @@ window.STUDY_DATA = {
      {
       "label": "Yelp University Center",
       "url": "https://m.yelp.com.tr/biz/university-center-irvine-2"
+     }
+    ]
+   }
+  },
+  {
+   "name": "The Lost Bean",
+   "type": "coffee",
+   "city": "Irvine",
+   "address": "4632 Barranca Pkwy, Irvine, CA 92604",
+   "lat": 33.6773619,
+   "lon": -117.799933,
+   "area": "irvine",
+   "rating": {
+    "value": 3.8,
+    "count": 520,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "6:30am–7:00pm",
+    "weekend": "6:30am–7:00pm",
+    "closeMinutes": 1140,
+    "closeLabel": "7:00pm",
+    "note": "Older listings show 6:00am–8:00pm; current Yelp and Places hours say 6:30am–7:00pm daily, so check before an early trip",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1140,
+      "openLabel": "6:30am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 390,
+      "close": 1140,
+      "openLabel": "6:30am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 390,
+      "close": 1140,
+      "openLabel": "6:30am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.5
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Review summaries mention booths with plugs and plenty of charging stations with good lighting for studying"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi, but reviews are mixed: a recent reviewer called it poor while others called it strong or reliable"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Yelp lists gender-neutral restrooms and listings show a customer restroom, with no reliable cleanliness comment found"
+   },
+   "studySignals": [
+    "Lakeside Woodbridge plaza cafe reviewers use as a study cafe near UCI",
+    "Plenty of indoor seats plus a small patio, with laptops common",
+    "Opens at 6:30am and stays open to 7:00pm, late for south Irvine"
+   ],
+   "warnings": [
+    "Can get very busy, especially on weekends; seating is limited at peak",
+    "Kitchen reportedly closes around 2:00pm",
+    "Wifi quality reports conflict"
+   ],
+   "parking": "Free Woodbridge Village Center plaza lot, reviewers say plenty",
+   "noise": "Moderate, kid-friendly plaza with a playground nearby",
+   "food": "Breakfast burritos, quiche and pastries",
+   "why": "South Irvine's early option: open at 6:30am with booth plugs, lots of seats and easy free parking by the lake, where the first round of the app had nothing this far south.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/JYadmOf0Nu4WGtnIX82IUA"
+    },
+    {
+     "label": "Study listing",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4d2af341899634f2800/"
+    },
+    {
+     "label": "Shop site",
+     "url": "https://www.thelostbean.com/"
+    }
+   ],
+   "distanceMiles": 13.34,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Woodbridge Village Center plaza lot",
+    "suggestedAddress": "4632 Barranca Pkwy, Irvine, CA 92604",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=4632%20Barranca%20Pkwy%2C%20Irvine%2C%20CA%2092604",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "No posted time limit found in public sources"
+    ],
+    "summary": "Free plaza lot at Woodbridge Village Center; reviewers say plenty, even in the morning",
+    "evidence": "partial",
+    "evidenceNote": "Listings say free lot and street; multiple reviews call parking ample and easy; signage unconfirmed",
+    "sources": [
+     {
+      "label": "Study listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4d2af341899634f2800/"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://joe.coffee/locations/ca/irvine/the-lost-bean-irvine-3f03b231-1ea0-4702-ae50-dd23eb5f5b37/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bodhi Leaf Coffee Traders (Yorba Linda)",
+   "type": "coffee",
+   "city": "Yorba Linda",
+   "address": "18659 Yorba Linda Blvd, Yorba Linda, CA 92886",
+   "lat": 33.888719,
+   "lon": -117.80841,
+   "area": "anaheim",
+   "rating": {
+    "value": 4.6,
+    "count": 125,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "6:30am–5:00pm",
+    "weekend": "7:00am–5:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1020,
+      "openLabel": "6:30am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews report outlets by each table and around the room for charging, though not a surplus"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Listings confirm free wifi at this branch; no review found that tests its speed"
+   },
+   "restroom": {
+    "status": "clean-confirmed",
+    "evidence": "A Yelp reviewer specifically calls the bathrooms clean, and another notes one bathroom inside this location"
+   },
+   "studySignals": [
+    "Quiet even with light music, reviewers send people here to work or study",
+    "Plenty of indoor seating plus a few outdoor tables",
+    "Opens 6:30am on weekdays, the earliest independent option in Yorba Linda"
+   ],
+   "warnings": [
+    "Closes at 5:00pm every day",
+    "One 2025 review found the seats uncomfortable for working",
+    "Lot is a little cramped, though it rarely gets busy"
+   ],
+   "parking": "Free plaza lot, a little cramped",
+   "noise": "Quiet",
+   "food": "Avocado toast, breakfast sandwiches, pastries",
+   "why": "The early, quiet east-side option: 6:30am open, an outlet by each table, clean bathrooms, and enough seats that you are not fighting for one.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.co.uk/biz/bodhi-leaf-coffee-traders-yorba-linda"
+    },
+    {
+     "label": "Review summary with Google rating",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4edaf341899634fe1b1/"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://www.bodhileafcoffee.com/"
+    }
+   ],
+   "distanceMiles": 13.62,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Bodhi Leaf Coffee Traders",
+    "suggestedAddress": "18659 Yorba Linda Blvd, Yorba Linda, CA 92886",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bodhi+Leaf+Coffee+Traders+%28Yorba+Linda%29%2C+18659+Yorba+Linda+Blvd%2C+Yorba+Linda%2C+CA+92886",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Lot is a little cramped, though reviews say it rarely gets busy"
+    ],
+    "summary": "Free plaza lot on site",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm a free parking lot and free street parking; Yelp reviews call parking ample in one visit and a little cramped but not busy in another. No time limit found.",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.co.uk/biz/bodhi-leaf-coffee-traders-yorba-linda"
+     },
+     {
+      "label": "Review summary with Google rating",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4edaf341899634fe1b1/"
+     },
+     {
+      "label": "Shop site",
+      "url": "http://www.bodhileafcoffee.com/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "3rd Street Coffee",
+   "type": "both",
+   "city": "Downey",
+   "address": "8221 3rd St Unit 101, Downey, CA 90241",
+   "lat": 33.94254374,
+   "lon": -118.13290182,
+   "area": "la",
+   "rating": {
+    "value": 4.6,
+    "count": 383,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–6:00pm",
+    "weekend": "7:00am–7:00pm",
+    "closeMinutes": 1080,
+    "closeLabel": "6:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "unconfirmed",
+    "evidence": "The shop advertises studying, but no review I found confirms outlet count at this branch"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "The shop's own site lists free wifi for all customers and invites people to work and study"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a wheelchair-accessible customer restroom; cleanliness not rated"
+   },
+   "studySignals": [
+    "Downtown Downey institution since 2000, used by students for exam study and group projects",
+    "Real food plus boba, so lunch does not end the session",
+    "Patio seating across from the cinema"
+   ],
+   "warnings": [
+    "Outlets unconfirmed, so arrive charged",
+    "Can get packed and loud on weekend evenings"
+   ],
+   "parking": "Free public structure at 2nd and New, plus street parking",
+   "noise": "Quiet weekdays, livelier weekends",
+   "food": "Paninis, breakfast burritos, bagels, boba",
+   "why": "Downey's study standby, and the free city parking structure a block away makes a long session cheap and simple.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "https://www.3rdstreetcoffee.com/contact"
+    },
+    {
+     "label": "Google review summary",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4f0af341899635033fd/"
+    }
+   ],
+   "distanceMiles": 13.9,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Downtown Downey public parking structure",
+    "suggestedAddress": "2nd St and New St, Downey, CA 90241",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Public+Parking+Structure+2nd+St+New+St+Downey+CA+90241",
+    "cost": "free",
+    "costDetail": "City structure adjacent to LOOK Cinema; listings and local guides call downtown structures free",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Street spots on 3rd St fill on weekend evenings",
+     "Read signs; some downtown curb spaces are 2 hours"
+    ],
+    "summary": "Free city parking structure at 2nd and New, a short walk",
+    "evidence": "partial",
+    "evidenceNote": "The City of Downey lists a public parking structure adjacent to LOOK Cinema and Legacy lots off 3rd Street; Google data for the cafe lists a free parking garage and lot. No official rate page found, so free rests on listings and local guides.",
+    "sources": [
+     {
+      "label": "City of Downey parking post",
+      "url": "https://www.instagram.com/p/DPXP2kaAR2M/"
+     },
+     {
+      "label": "Google listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4f0af341899635033fd/"
      }
     ]
    }
@@ -5996,6 +7645,122 @@ window.STUDY_DATA = {
    }
   },
   {
+   "name": "Cafe BT",
+   "type": "both",
+   "city": "Walnut",
+   "address": "19820 Colima Rd, Walnut, CA 91789",
+   "lat": 33.9867181,
+   "lon": -117.8691152,
+   "area": "inland",
+   "rating": {
+    "value": 4.5,
+    "count": 279,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "11:00am–11:00pm",
+    "weekend": "11:00am–11:00pm",
+    "closeMinutes": 1380,
+    "closeLabel": "11:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews and a Cal Poly Pomona area study guide report plugs and convenient outlet placement"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi in listings and study guides; one guide calls it adequate rather than fast"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show gender-neutral, wheelchair-accessible restrooms, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "Cushioned indoor seats plus a big garden-style patio with heaters",
+    "Tables for solo work and groups of seven or eight",
+    "Open to 11:00pm daily with a full boba, coffee, and food menu"
+   ],
+   "warnings": [
+    "Opens at 11:00am, so it is not a morning start",
+    "Indoor seats fill; the patio is the overflow"
+   ],
+   "parking": "Free private lot on site",
+   "noise": "Peaceful, soft music",
+   "food": "Boba, slushes, croffles, sandwiches, churros, froyo",
+   "why": "Worth the drive for the evening half of the day: a genuinely comfortable boba cafe with plugs, food, a heated patio, and an 11:00pm close, which Garden Grove does not offer in this style.",
+   "sources": [
+    {
+     "label": "SAC Media study guide",
+     "url": "https://sac.media/2025/12/09/off-campus-coffee-shops-to-cram-last-minute-for-finals/"
+    },
+    {
+     "label": "Reviews and rating",
+     "url": "https://joe.coffee/locations/ca/walnut/cafe-bt-walnut-b9d60782-6219-4e3a-a68f-9c70d8b27064/"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://www.top-rated.online/cities/Rowland+Heights/place/p/14100954/Cafe+BT"
+    }
+   ],
+   "distanceMiles": 16.55,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Private lot at Cafe BT",
+    "suggestedAddress": "19820 Colima Rd, Walnut, CA 91789",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+BT%2C+19820+Colima+Rd%2C+Walnut%2C+CA+91789",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free private lot on site",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm a free private parking lot plus free street parking, and a reviewer notes enough parking in the lot. No time limit found in sources.",
+    "sources": [
+     {
+      "label": "SAC Media study guide",
+      "url": "https://sac.media/2025/12/09/off-campus-coffee-shops-to-cram-last-minute-for-finals/"
+     },
+     {
+      "label": "Reviews and rating",
+      "url": "https://joe.coffee/locations/ca/walnut/cafe-bt-walnut-b9d60782-6219-4e3a-a68f-9c70d8b27064/"
+     },
+     {
+      "label": "Google reviews",
+      "url": "https://www.top-rated.online/cities/Rowland+Heights/place/p/14100954/Cafe+BT"
+     }
+    ]
+   }
+  },
+  {
    "name": "Capital One Café",
    "type": "coffee",
    "city": "Irvine",
@@ -6107,6 +7872,3320 @@ window.STUDY_DATA = {
      {
       "label": "Free parking guide",
       "url": "https://irvine.one/article/how-to-find-free-parking-near-irvine-spectrum"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Outpost Coffee",
+   "type": "coffee",
+   "city": "Diamond Bar",
+   "address": "20657 Golden Springs Dr Unit 101, Diamond Bar, CA 91789",
+   "lat": 33.997735,
+   "lon": -117.853613,
+   "area": "inland",
+   "rating": {
+    "value": 4.3,
+    "count": 240,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–9:00pm",
+    "weekend": "7:00am–9:00pm",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "Mixed and getting worse: outlets remain by the wall seats, but recent reviews say the side table with many outlets was removed and several visitors call outlets minimal"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Free wifi with a password, but one reviewer found the login initially showed only one hour of access; whether re-login is painless is unconfirmed"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Public restrooms exist and need a code; a pre-rebrand review of the same space called the restroom pretty clean, so treat cleanliness as unconfirmed for Outpost itself"
+   },
+   "studySignals": [
+    "Big, bright room with window bar seating and communal tables",
+    "Open 7:00am to 9:00pm daily, the longest independent day in Diamond Bar",
+    "Croffles, bagels, and sandwiches cover lunch"
+   ],
+   "warnings": [
+    "Grab a wall seat early or bring a charged laptop",
+    "Busy and loud at peak, with long drink waits reported",
+    "Some chairs have no back support"
+   ],
+   "parking": "Free shared plaza lot, tight at peak",
+   "noise": "Moderate to lively",
+   "food": "Croffles, bagels, sandwiches, toast",
+   "why": "Included for its hours and size, with eyes open: 7:00am to 9:00pm in a spacious Diamond Bar room, as long as you land a wall outlet and do not count on the wifi login.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.co.uk/biz/outpost-coffee-diamond-bar-3?show_platform_modal=True"
+    },
+    {
+     "label": "SAC Media study guide",
+     "url": "https://sac.media/2025/12/09/off-campus-coffee-shops-to-cram-last-minute-for-finals/"
+    },
+    {
+     "label": "Recent review summary",
+     "url": "https://www.corner.inc/place/pn5bCNjv6v9f"
+    }
+   ],
+   "distanceMiles": 17.64,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shared plaza lot at Outpost Coffee",
+    "suggestedAddress": "20657 Golden Springs Dr Unit 101, Diamond Bar, CA 91789",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Outpost+Coffee%2C+20657+Golden+Springs+Dr+Unit+101%2C+Diamond+Bar%2C+CA+91789",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Plaza parking is tight at peak hours"
+    ],
+    "summary": "Free shared plaza lot, tight when the cafe is packed",
+    "evidence": "partial",
+    "evidenceNote": "Yelp lists free parking; reviews conflict by hour, from plenty of plaza parking to parking being a bit difficult or tight downstairs. No time limit found.",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.co.uk/biz/outpost-coffee-diamond-bar-3?show_platform_modal=True"
+     },
+     {
+      "label": "SAC Media study guide",
+      "url": "https://sac.media/2025/12/09/off-campus-coffee-shops-to-cram-last-minute-for-finals/"
+     },
+     {
+      "label": "Recent review summary",
+      "url": "https://www.corner.inc/place/pn5bCNjv6v9f"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tierra Mia Coffee (West Covina)",
+   "type": "coffee",
+   "city": "West Covina",
+   "address": "2301 S Azusa Ave, West Covina, CA 91792",
+   "lat": 34.034122,
+   "lon": -117.913667,
+   "area": "inland",
+   "rating": {
+    "value": 4.0,
+    "count": 477,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "6:00am–12:00am",
+    "weekend": "6:00am–12:00am",
+    "closeMinutes": 1440,
+    "closeLabel": "12:00am",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1440,
+      "openLabel": "6:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 18.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1440,
+      "openLabel": "6:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 18.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1440,
+      "openLabel": "6:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 18.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "A 2023 review says people come for the free wifi and laptop outlets, but current outlet counts are unverified and seats go first"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi in listings and reviews; no recent speed report found"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a wheelchair-accessible restroom, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "Open 6:00am to midnight every day, the widest window in this region",
+    "Reviewers call the interior clean and quiet during the day, with no loud music",
+    "Indoor tables plus a string-lit patio"
+   ],
+   "warnings": [
+    "Seats are often gone, and larger tables may be held for groups of two or more",
+    "Friday afternoons get packed and loud",
+    "Drive-thru line can block the corner of the lot"
+   ],
+   "parking": "Free shopping center lot, plenty in reviews",
+   "noise": "Quiet midday, loud when packed",
+   "food": "Pastries; horchata and Latin-inspired drinks",
+   "why": "A chain branch that earns its place on hours alone: 6:00am to midnight daily means it covers both an early start and a late finish when everything independent is closed.",
+   "sources": [
+    {
+     "label": "Yelp reviews via Roadtrippers",
+     "url": "https://maps.roadtrippers.com/us/west-covina-ca/food-drink/tierra-mia-coffee-west-covina"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://www.sirved.com/restaurant/west_covina-california-usa/tierra-mia-coffee/760789/reviews"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://www.tierramiacoffee.com/"
+    }
+   ],
+   "distanceMiles": 18.68,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shopping center lot at Tierra Mia Coffee",
+    "suggestedAddress": "2301 S Azusa Ave, West Covina, CA 91792",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tierra+Mia+Coffee+%28West+Covina%29%2C+2301+S+Azusa+Ave%2C+West+Covina%2C+CA+91792",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Drive-thru line runs through the corner of the center"
+    ],
+    "summary": "Free shopping center lot with plenty of spaces",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm a free parking lot, and a reviewer says the lot has plenty of parking despite the drive-thru line. No time limit found.",
+    "sources": [
+     {
+      "label": "Yelp reviews via Roadtrippers",
+      "url": "https://maps.roadtrippers.com/us/west-covina-ca/food-drink/tierra-mia-coffee-west-covina"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://www.sirved.com/restaurant/west_covina-california-usa/tierra-mia-coffee/760789/reviews"
+     },
+     {
+      "label": "Shop site",
+      "url": "http://www.tierramiacoffee.com/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "7 Leaves Cafe Torrance",
+   "type": "both",
+   "city": "Torrance",
+   "address": "18547 S Western Ave, Torrance, CA 90504",
+   "lat": 33.862157,
+   "lon": -118.309745,
+   "rating": null,
+   "hours": {
+    "weekday": "6:30am–10:00pm",
+    "weekend": "8:00am–11:00pm Sat, 8:00am–10:00pm Sun",
+    "closeMinutes": 1320,
+    "closeLabel": "10:00pm",
+    "note": "Friday to 11:00pm; some listings show a 7:00am weekday open instead of 6:30am",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1320,
+      "openLabel": "6:30am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews report lots of outlets, including strips lining underneath the communal tables"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Mixed: a Mar 2025 review says guest wifi was down or real slow, while another reviewer later edited that the wifi is way better now"
+   },
+   "restroom": {
+    "status": "clean-confirmed",
+    "evidence": "A reviewer calls the restroom clean and gender neutral, with security code access"
+   },
+   "studySignals": [
+    "Library-like room with communal tables and bookshelves",
+    "Open to 10:00pm, 11:00pm Friday and Saturday",
+    "Focused, quiet study crowd"
+   ],
+   "warnings": [
+    "Wifi has a spotty history; bring a hotspot for critical work",
+    "Plaza parking gets crowded"
+   ],
+   "parking": "Free plaza lot, crowded at peak",
+   "noise": "Quiet study room, louder when full",
+   "food": "House coffee, milk teas, macarons; limited food",
+   "why": "Past 18 miles, so it earns its place on hours and outlets: a quiet library-style room open to 10:00pm or 11:00pm with plugs under the tables and a clean restroom.",
+   "sources": [
+    {
+     "label": "7 Leaves",
+     "url": "https://7leavescafe.com/"
+    },
+    {
+     "label": "Restaurantji reviews",
+     "url": "https://www.restaurantji.com/ca/torrance/7-leaves-cafe-/"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 18.74,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at 7 Leaves Cafe Torrance",
+    "suggestedAddress": "18547 S Western Ave, Torrance, CA 90504",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Reviews conflict: plenty out front for some, always a hassle and crowded for others"
+    ],
+    "summary": "Free plaza lot, but expect a hunt at plaza peak",
+    "evidence": "partial",
+    "evidenceNote": "Reviews agree the plaza lot is free and disagree on how crowded it gets. No time limit found.",
+    "sources": [
+     {
+      "label": "Restaurant reviews",
+      "url": "https://restaurantjump.com/7-leaves-cafe-90504/"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plaza+lot+at+7+Leaves+Cafe+Torrance%2C+18547+S+Western+Ave%2C+Torrance%2C+CA+90504"
+   }
+  },
+  {
+   "name": "Grid Coffee",
+   "type": "coffee",
+   "city": "Diamond Bar",
+   "address": "1139 S Diamond Bar Blvd Ste B, Diamond Bar, CA 91765",
+   "lat": 34.002726,
+   "lon": -117.810974,
+   "area": "inland",
+   "rating": {
+    "value": 4.3,
+    "count": 602,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–5:30pm",
+    "weekend": "7:00am–5:30pm",
+    "closeMinutes": 1050,
+    "closeLabel": "5:30pm",
+    "note": "One listing shows Saturday to 7:00pm; most sources and the shop listing give 5:30pm daily, so plan on 5:30pm.",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1050,
+      "openLabel": "7:00am",
+      "closeLabel": "5:30pm",
+      "hoursOpen": 10.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1050,
+      "openLabel": "7:00am",
+      "closeLabel": "5:30pm",
+      "hoursOpen": 10.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1050,
+      "openLabel": "7:00am",
+      "closeLabel": "5:30pm",
+      "hoursOpen": 10.5
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Study guides and reviews report many outlets, including tables with an outlet right behind the seat"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Mixed: a study guide calls the free wifi steady and one review calls it reliable, while a recent visit found it spotty and an older review found it very poor; bring a hotspot backup"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show gender-neutral, wheelchair-accessible restrooms, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "Spacious, minimal room with lots of tables and working space",
+    "Reviewers describe a tranquil room, good for study without headphones on quiet days",
+    "Seat cushions provided for the wooden chairs"
+   ],
+   "warnings": [
+    "Wifi reports conflict; do not plan a video call on it",
+    "Weekend mornings get packed",
+    "Closes 5:30pm"
+   ],
+   "parking": "Free plaza lot, ample in reviews",
+   "noise": "Quiet on weekdays, livelier weekends",
+   "food": "Pastries and desserts; light on real food",
+   "why": "The calm Diamond Bar study room: Japanese-style minimal space, many outlets, and a quiet weekday atmosphere that the busier cafes near home do not match.",
+   "sources": [
+    {
+     "label": "Yelp search listing",
+     "url": "https://www.yelp.com/search?find_desc=Coffee&find_loc=Diamond+Bar%2C+CA"
+    },
+    {
+     "label": "SAC Media study guide",
+     "url": "https://sac.media/2025/12/09/off-campus-coffee-shops-to-cram-last-minute-for-finals/"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://grid-coffee.wherevi.com/"
+    }
+   ],
+   "distanceMiles": 19.22,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Grid Coffee",
+    "suggestedAddress": "1139 S Diamond Bar Blvd Ste B, Diamond Bar, CA 91765",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grid+Coffee%2C+1139+S+Diamond+Bar+Blvd+Ste+B%2C+Diamond+Bar%2C+CA+91765",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Weekend mornings are the cafe's peak"
+    ],
+    "summary": "Free plaza lot on site",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm a free parking lot and free street parking, and reviews describe ample parking. No time limit found in sources.",
+    "sources": [
+     {
+      "label": "Yelp search listing",
+      "url": "https://www.yelp.com/search?find_desc=Coffee&find_loc=Diamond+Bar%2C+CA"
+     },
+     {
+      "label": "SAC Media study guide",
+      "url": "https://sac.media/2025/12/09/off-campus-coffee-shops-to-cram-last-minute-for-finals/"
+     },
+     {
+      "label": "Google reviews",
+      "url": "https://grid-coffee.wherevi.com/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Ground Up Coffee",
+   "type": "coffee",
+   "city": "Montebello",
+   "address": "871 N Garfield Ave, Montebello, CA 90640",
+   "lat": 34.031758505445,
+   "lon": -118.12972606917,
+   "area": "la",
+   "rating": {
+    "value": 4.7,
+    "count": 307,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–6:00pm",
+    "weekend": "8:00am–3:00pm",
+    "closeMinutes": 1080,
+    "closeLabel": "6:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 900,
+      "openLabel": "8:00am",
+      "closeLabel": "3:00pm",
+      "hoursOpen": 7.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 900,
+      "openLabel": "8:00am",
+      "closeLabel": "3:00pm",
+      "hoursOpen": 7.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "The shop's own study videos show power outlets and invite ELAC and CSULA students to work there"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Free guest wifi is advertised, but a January 2025 reviewer found it too slow to work; newer speed unverified"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a gender-neutral customer restroom; cleanliness not rated"
+   },
+   "studySignals": [
+    "Built by a Montebello local as the off-campus study spot he wished he had",
+    "House-roasted coffee with indoor seats and a vine-covered patio",
+    "Reviewers usually find seating even when parking is tight"
+   ],
+   "warnings": [
+    "Wifi speed has a real complaint, so bring a hotspot for anything critical",
+    "Weekends close at 3:00pm",
+    "Parking is the hard part, not seating"
+   ],
+   "parking": "Small lot behind the shop plus street parking; front spots are 20 minutes",
+   "noise": "Calm",
+   "food": "Bagels, croissants, banana bread",
+   "why": "A weekday Montebello base with house-roasted coffee and a patio, best when you carry your own connection.",
+   "sources": [
+    {
+     "label": "Google review summary",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4e4af341899634f7658/"
+    },
+    {
+     "label": "Shop study video",
+     "url": "https://www.facebook.com/reel/1803263340717004/"
+    }
+   ],
+   "distanceMiles": 19.29,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Small lot behind Ground Up Coffee",
+    "suggestedAddress": "871 N Garfield Ave, Montebello, CA 90640",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ground+Up+Coffee%2C+871+N+Garfield+Ave%2C+Montebello%2C+CA+90640",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "20-minute spots out front",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Do not use the 20-minute front spots for a session",
+     "Reviewers repeatedly call parking the hard part"
+    ],
+    "summary": "Free but tight: small back lot and street, front spots are 20 minutes",
+    "evidence": "confirmed",
+    "evidenceNote": "Google reviewers say seating is easy but parking is the issue, with parking behind the shop, street parking, and 20-minute spots right out front that do not suit staying awhile.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://promallu.com/toprated/united-states/ground-up-coffee-5l57p/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sana'a Cafe",
+   "type": "coffee",
+   "city": "Lake Forest",
+   "address": "22621 Lake Forest Dr, Unit D2, Lake Forest, CA 92630",
+   "lat": 33.63416441,
+   "lon": -117.71044159,
+   "area": "irvine",
+   "rating": {
+    "value": 4.6,
+    "count": 391,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–11:00pm",
+    "weekend": "7:00am–1:00am Sat, 7:00am–11:00pm Sun",
+    "closeMinutes": 1380,
+    "closeLabel": "11:00pm",
+    "note": "Friday runs to 1:00am like Saturday. The chain locations page has also shown 6:00am–12:00am for this store, so check the day's hours before driving",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1380,
+      "openLabel": "7:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 16.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1500,
+      "openLabel": "7:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 18.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1380,
+      "openLabel": "7:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 16.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "A review summary quotes customers finding many outlets, with a note that a few on the left side were not working"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi; reviewers describe it as strong and stable for laptop work"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenity listings show a customer restroom, with no reliable cleanliness comment found"
+   },
+   "studySignals": [
+    "Large Yemeni coffee house with group tables, lounge seating, traditional couches and a patio",
+    "Student discount Monday to Thursday, 9:00am–2:00pm, per the shop's own posts",
+    "Reviewers specifically recommend it for studying and working"
+   ],
+   "warnings": [
+    "Tables can be hard to find at peak, especially Friday evenings and Sunday midday",
+    "A few outlets on one side were reported dead"
+   ],
+   "parking": "Free plaza lot in a large strip mall, reviewers say plenty",
+   "noise": "Moderate, livelier in the evening",
+   "food": "Honeycomb bread, Adeni chai, baklava and milk cakes",
+   "why": "Worth the 19 miles: a big, highly rated Yemeni coffee house that opens at 7:00am and runs to 11:00pm or 1:00am, so one seat can carry a whole day and evening in a way nothing near home does.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/AdAW7VWjsqEp37WrPelRrg"
+    },
+    {
+     "label": "Study listing",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4dfaf341899634f608f/"
+    },
+    {
+     "label": "Shop site",
+     "url": "https://sanaahousecafe.com/"
+    }
+   ],
+   "distanceMiles": 19.29,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at 22621 Lake Forest Drive",
+    "suggestedAddress": "22621 Lake Forest Dr, Lake Forest, CA 92630",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=22621%20Lake%20Forest%20Dr%2C%20Lake%20Forest%2C%20CA%2092630",
+    "cost": "free",
+    "costDetail": "Free self parking in the private plaza lot, per reviews",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Some listings also claim a parking garage, which could not be confirmed; count on the plaza lot",
+     "No posted time limit found in public sources"
+    ],
+    "summary": "Free plaza lot in a large strip mall; reviewers say plenty",
+    "evidence": "partial",
+    "evidenceNote": "Reviews say plenty of free self parking in the private lot and ample plaza parking; garage claim unconfirmed; signage unconfirmed",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://joe.coffee/locations/ca/lake-forest/sana-a-cafe-lake-forest-2d7e5ade-73e0-4427-8b73-1563bac88296/"
+     },
+     {
+      "label": "Study listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4dfaf341899634f608f/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sabr Coffee House",
+   "type": "coffee",
+   "city": "Lake Forest",
+   "address": "25431 Trabuco Rd, Ste 8, Lake Forest, CA 92630",
+   "lat": 33.64787541,
+   "lon": -117.68604987,
+   "area": "irvine",
+   "rating": {
+    "value": 4.2,
+    "count": 151,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–9:00pm",
+    "weekend": "8:00am–9:00pm",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "Some listings show Friday and Saturday to 10:00pm; Yelp and other current listings say 9:00pm, so check before a late session",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1260,
+      "openLabel": "8:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1260,
+      "openLabel": "8:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 13.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "Coworking and review notes found outlets at some booths and tables, but scattered rather than at every seat"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi, and a September 2026 tour of the new storefront confirms free wifi for working"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Current-address listings show restrooms at the Trabuco Road storefront, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "New standalone storefront since 2026, after years inside a mosque and office complex",
+    "Roomy, calm room with generous seating that a local coworking group has used for sessions",
+    "Middle Eastern and South Asian flavors like cardamom rose and double matcha"
+   ],
+   "warnings": [
+    "Much of the older review history belongs to the previous Towne Centre location",
+    "Outlets are scattered, so arrive charged or claim a booth early",
+    "Drinks run pricey and small by some reviews"
+   ],
+   "parking": "Plaza parking directly in front of the shop",
+   "noise": "Calm and polished",
+   "food": "Pastries, chai and specialty matcha",
+   "why": "A calm independent room open into the evening every day, with a menu you cannot get near home; it earns the drive as the quiet Lake Forest alternative when Sana'a is packed.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/pVf7jJhZLnhDfcG0u3-GNg"
+    },
+    {
+     "label": "Current listing",
+     "url": "https://maps.roadtrippers.com/us/lake-forest-ca/food-drink/sabr-coffee-house"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://www.restaurantji.com/ca/lake-forest/sabr-coffee-house-/"
+    }
+   ],
+   "distanceMiles": 20.09,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza parking in front of 25431 Trabuco Road",
+    "suggestedAddress": "25431 Trabuco Rd, Lake Forest, CA 92630",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=25431%20Trabuco%20Rd%2C%20Lake%20Forest%2C%20CA%2092630",
+    "cost": "unconfirmed",
+    "costDetail": "Yelp attributes say validated, but no validation terms are published",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Check the plaza signs and ask the shop about validation before a long session"
+    ],
+    "summary": "Ample plaza parking directly in front; validation terms unconfirmed",
+    "evidence": "partial",
+    "evidenceNote": "A September 2026 tour shows ample parking directly in front and reviews call plaza parking convenient; Yelp says validated with no terms",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com/biz/pVf7jJhZLnhDfcG0u3-GNg"
+     },
+     {
+      "label": "Current listing",
+      "url": "https://maps.roadtrippers.com/us/lake-forest-ca/food-drink/sabr-coffee-house"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bodhi Leaf Coffee Traders",
+   "type": "coffee",
+   "city": "Lake Forest",
+   "address": "20025 Lake Forest Dr, Ste 101, Lake Forest, CA 92630",
+   "lat": 33.67069831,
+   "lon": -117.661713,
+   "area": "irvine",
+   "rating": {
+    "value": 4.2,
+    "count": 335,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "6:00am–7:00pm",
+    "weekend": "6:00am–7:00pm Sat, 7:00am–6:00pm Sun",
+    "closeMinutes": 1140,
+    "closeLabel": "7:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1140,
+      "openLabel": "6:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1140,
+      "openLabel": "6:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "Reviews conflict: one praises a lot of charging ports and the communal table, while others say there are very few outlets and advise coming fully charged"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi, and a reviewer calls the wifi reliable"
+   },
+   "restroom": {
+    "status": "problem",
+    "evidence": "Mixed and worth knowing: an August 2025 review says the bathrooms are usually dirty, while a September 2025 review called them clean"
+   },
+   "studySignals": [
+    "Spacious roastery with high ceilings, couches, communal tables and roomy outdoor tables",
+    "Opens at 6:00am six days a week and keeps seats available even when busy",
+    "Popular with students and remote workers, open later than most area coffee shops"
+   ],
+   "warnings": [
+    "Weekend crowds bring long lines and parking strain around 10:00am–2:00pm",
+    "Bathroom cleanliness reports conflict, with a recent dirty report",
+    "Come charged in case the good outlet seats are taken"
+   ],
+   "parking": "Free shopping-plaza lot, strained at weekend peak",
+   "noise": "Relaxed on weekdays, buzzing on weekends",
+   "food": "Avocado toast, sandwiches, croissants and beans to take home",
+   "why": "The 6:00am anchor for South OC: a big independent roastery where a 6:00am start can realistically run to 7:00pm, which is exactly the long morning session this region usually cannot offer.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/0shDyNzsqjRfB1VaO_ztyg"
+    },
+    {
+     "label": "Study listing",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4e9af341899634f929f/"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://www.bodhileafcoffee.com/"
+    }
+   ],
+   "distanceMiles": 20.76,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shopping plaza lot at 20025 Lake Forest Drive",
+    "suggestedAddress": "20025 Lake Forest Dr, Lake Forest, CA 92630",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=20025%20Lake%20Forest%20Dr%2C%20Lake%20Forest%2C%20CA%2092630",
+    "cost": "free",
+    "costDetail": "Free parking lot and free street parking listed",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Reviews report insufficient parking and strain at weekend peak",
+     "No posted time limit found in public sources"
+    ],
+    "summary": "Free plaza lot; easy on weekdays, strained on weekend mornings",
+    "evidence": "partial",
+    "evidenceNote": "Listings say free lot and street with plenty of parking, while reviews split between lots of parking and peak-hour strain",
+    "sources": [
+     {
+      "label": "Study listing",
+      "url": "https://studyanywhere.netlify.app/businesses/6829f4e9af341899634f929f/"
+     },
+     {
+      "label": "Reviews",
+      "url": "https://menuweb.menu/restaurants/lake-forest/bodhi-leaf-coffee-traders-5/reviews"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Philz Coffee (Aliso Viejo)",
+   "type": "coffee",
+   "city": "Aliso Viejo",
+   "address": "26509 Aliso Creek Rd, Aliso Viejo, CA 92656",
+   "lat": 33.579051540246,
+   "lon": -117.72413849831,
+   "area": "irvine",
+   "rating": {
+    "value": 4.2,
+    "count": 85,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "6:00am–5:00pm",
+    "weekend": "6:00am–5:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "Places and a local guide show Friday to Sunday to 5:30pm, while Yelp and the shop page show 5:00pm; plan on 5:00pm and check",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 1020,
+      "openLabel": "6:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1020,
+      "openLabel": "6:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1020,
+      "openLabel": "6:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 11.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Branch reviews describe electrical outlets at every table in a large, clean space"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi, and reviewers call it a good spot for studying"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenity listings for this branch show a gender-neutral, wheelchair-accessible restroom, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "Large bright room with plenty of tables inside and a small patio",
+    "Outlets at every table, rare for Aliso Viejo",
+    "Opened March 2025 at The Commons, built as a sit-and-stay store"
+   ],
+   "warnings": [
+    "A parking source lists the Commons lot as free for 2 hours, so read the signs before a long session",
+    "The lot and shop get busy, and pour-overs take a few minutes at peak",
+    "Closes at 5:00pm"
+   ],
+   "parking": "Very large Commons plaza lot in front; one source lists free 2 hours",
+   "noise": "Moderate, busy shopping-center energy",
+   "food": "Pastries and light cafe food; 99 Ranch and restaurants in the same center",
+   "why": "The chain exception that earns it: this branch opens at 6:00am with outlets at every table, while Aliso Viejo's independents close by mid-afternoon or have no bathroom at all.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/philz-coffee-aliso-viejo-3?page_src=related_bizes"
+    },
+    {
+     "label": "Shop site",
+     "url": "https://philzcoffee.com/locations/aliso-viejo"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://www.atly.com/location/PhilzCoffee17"
+    }
+   ],
+   "distanceMiles": 20.84,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "The Commons at Aliso Viejo lot",
+    "suggestedAddress": "26501-26505 Aliso Creek Rd, Aliso Viejo, CA 92656",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=26501-26505%20Aliso%20Creek%20Rd%2C%20Aliso%20Viejo%2C%20CA%2092656",
+    "cost": "free",
+    "costDetail": "Parkopedia lists the Commons lot as free for 2 hours, customers and visitors only",
+    "timeLimit": "2 hours, per Parkopedia",
+    "longStay": "limited",
+    "walkMinutes": null,
+    "warnings": [
+     "Read the lot signs before planning more than 2 hours; no validation terms are published",
+     "Very large lot, but it can be quite busy around 99 Ranch and Trader Joe's"
+    ],
+    "summary": "Huge Commons lot in front, listed free for 2 hours; check signs for a long session",
+    "evidence": "partial",
+    "evidenceNote": "Parkopedia gives 1,415 spots and free 2 hours; Yelp reviewers call parking plentiful but busy, and Yelp attributes mention validation with no terms",
+    "sources": [
+     {
+      "label": "Parkopedia",
+      "url": "https://en.parkopedia.com/parking/lot/the_commons_at_aliso_viejo/92656/aliso_viejo/"
+     },
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com/biz/philz-coffee-aliso-viejo-3?page_src=related_bizes"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tea Brick",
+   "type": "boba",
+   "city": "Monterey Park",
+   "address": "501 W Garvey Ave #105, Monterey Park, CA 91754",
+   "lat": 34.06264859,
+   "lon": -118.12956991,
+   "area": "la",
+   "rating": {
+    "value": 4.4,
+    "count": 531,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "11:15am–9:00pm",
+    "weekend": "11:15am–9:00pm",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "One aggregator lists 10:00pm close; Places lists 9:00pm, so plan on 9:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 675,
+      "close": 1260,
+      "openLabel": "11:15am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 9.8
+     },
+     "saturday": {
+      "closed": false,
+      "open": 675,
+      "close": 1260,
+      "openLabel": "11:15am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 9.8
+     },
+     "sunday": {
+      "closed": false,
+      "open": 675,
+      "close": 1260,
+      "openLabel": "11:15am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 9.8
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "Reviews conflict: some found outlets for studying, a 2023 reviewer said the old sockets would not hold plugs"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Google reviewers call the wifi fast, and listings list free wifi"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "A reviewer notes the restroom needs a key from staff; cleanliness not rated"
+   },
+   "studySignals": [
+    "Long-running SGV tea house with fast wifi and snacks",
+    "Shaded underground plaza parking, a real perk on hot days",
+    "Quietest at weekday midday"
+   ],
+   "warnings": [
+    "Narrow shop with small tables, better for a focused block than a sprawl",
+    "One review found no air conditioning on a hot day",
+    "Check your outlet before you settle in"
+   ],
+   "parking": "Free plaza lot with shaded underground levels",
+   "noise": "Calm at midday, busy Sunday afternoons",
+   "food": "Popcorn chicken, fries, brick toast, fruit and milk teas",
+   "why": "Worth it for the tea and the fast wifi when you are already in the SGV, with free shaded parking under the plaza.",
+   "sources": [
+    {
+     "label": "Google reviews",
+     "url": "https://www.top-rated.online/cities/Monterey+Park/place/p/5708370/Tea+Brick"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://www.teabrick.online/"
+    }
+   ],
+   "distanceMiles": 21.28,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot with underground levels at Tea Brick",
+    "suggestedAddress": "501 W Garvey Ave, Monterey Park, CA 91754",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tea+Brick%2C+501+W+Garvey+Ave%2C+Monterey+Park%2C+CA+91754",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Surface lot crowds with the plaza restaurants; go underground"
+    ],
+    "summary": "Free plaza parking, including shaded underground levels",
+    "evidence": "confirmed",
+    "evidenceNote": "Reviewers describe plenty of parking underneath in a shaded basement, a top floor plus underground levels, and free street parking as backup. No time limit found.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://www.top-rated.online/cities/Monterey+Park/place/p/5708370/Tea+Brick"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Qamaria Yemeni Coffee Co.",
+   "type": "coffee",
+   "city": "Laguna Hills",
+   "address": "24751 Alicia Pkwy, Ste A, Laguna Hills, CA 92653",
+   "lat": 33.60325314,
+   "lon": -117.69213433,
+   "area": "irvine",
+   "rating": {
+    "value": 4.6,
+    "count": 89,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "8:00am–11:00pm",
+    "weekend": "8:00am–12:00am",
+    "closeMinutes": 1380,
+    "closeLabel": "11:00pm",
+    "note": "Friday also runs to 12:00am",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1440,
+      "openLabel": "8:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 16.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1440,
+      "openLabel": "8:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 16.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "unconfirmed",
+    "evidence": "No branch-specific review confirming outlets was found; upstairs and valet details in some listings belong to other Qamaria locations, so come charged"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi, and an October 2026 video of this branch shows many people working on laptops"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "The branch video shows enclosed restrooms and listings show a restroom, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "New in 2026, with a wide room, communal seating and laptops everywhere in recent video",
+    "Reviewers praise the amount of seating and call it good for getting work done",
+    "Open to 11:00pm on weekdays and midnight Friday to Sunday"
+   ],
+   "warnings": [
+    "Outlets are unconfirmed for this branch",
+    "Often busy in the evening",
+    "New store, so the review base is still small"
+   ],
+   "parking": "Onsite plaza parking space listed; cost and limits unconfirmed",
+   "noise": "Lively in the evening",
+   "food": "Adeni chai, mufawar, honeycomb and Yemeni pastries",
+   "why": "A new, roomy Yemeni cafe on the Laguna Niguel and Mission Viejo corridor that stays open to 11:00pm or midnight, giving the far south a real evening seat when the beach towns have long closed.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/hNQmwsHsnRdYs97Ih86zVw"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://reviews.birdeye.com/qamaria-yemeni-coffee-co-179275031881029"
+    },
+    {
+     "label": "Listing",
+     "url": "https://www.zabihah.com/restaurants/8c90e2b1-cbe6-4d69-8700-50b7f283f5ed/qamaria-yemeni-coffee-co-laguna-hills-ca"
+    }
+   ],
+   "distanceMiles": 21.31,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Onsite parking at 24751 Alicia Parkway",
+    "suggestedAddress": "24751 Alicia Pkwy, Laguna Hills, CA 92653",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=24751%20Alicia%20Pkwy%2C%20Laguna%20Hills%2C%20CA%2092653",
+    "cost": "unconfirmed",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "unconfirmed",
+    "walkMinutes": null,
+    "warnings": [
+     "Yelp attributes say no parking while another listing shows a parking space, so check the plaza signs on arrival"
+    ],
+    "summary": "Onsite plaza parking listed; cost and time limit unconfirmed",
+    "evidence": "unconfirmed",
+    "evidenceNote": "Zabihah lists a parking space for this branch, Yelp attributes disagree, and no public source publishes cost or limits; valet details online belong to other locations",
+    "sources": [
+     {
+      "label": "Listing",
+      "url": "https://www.zabihah.com/restaurants/8c90e2b1-cbe6-4d69-8700-50b7f283f5ed/qamaria-yemeni-coffee-co-laguna-hills-ca"
+     },
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com/biz/hNQmwsHsnRdYs97Ih86zVw"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Platform 909",
+   "type": "both",
+   "city": "Chino Hills",
+   "address": "15870 Soquel Canyon Pkwy Ste M, Chino Hills, CA 91709",
+   "lat": 33.963855,
+   "lon": -117.694157,
+   "area": "inland",
+   "rating": {
+    "value": 4.4,
+    "count": 415,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–7:00pm",
+    "weekend": "8:00am–6:00pm",
+    "closeMinutes": 1140,
+    "closeLabel": "7:00pm",
+    "note": "One stale listing still shows 8:30am to 8:00pm; current listings agree on 7:00am to 7:00pm weekdays.",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1080,
+      "openLabel": "8:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1080,
+      "openLabel": "8:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 10.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews report plenty of outlets, especially at the bigger tables in the back study area"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Reviews call the free wifi strong and reliable"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a gender-neutral, wheelchair-accessible restroom, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "Back section with bigger tables that suits a few hours of work",
+    "Coffee, boba, croffles, and an all-day brunch menu in one room",
+    "Calm on weekday middays in recent reviews"
+   ],
+   "warnings": [
+    "The back study area fills fast, even on weekday mornings",
+    "Drink waits of about 30 minutes reported at peak"
+   ],
+   "parking": "Free plaza lot, ample in listings",
+   "noise": "Calm to moderate",
+   "food": "All-day brunch, croffles, popcorn chicken, boba",
+   "why": "Chino Hills' best all-rounder and worth the drive for a full day: strong wifi, outlets at big back tables, real food, and a 7:00pm weekday close.",
+   "sources": [
+    {
+     "label": "Google reviews and rating",
+     "url": "https://platform-909.menunora.com"
+    },
+    {
+     "label": "Recent visit notes",
+     "url": "https://www.corner.inc/place/pr1RXLe6UYju"
+    },
+    {
+     "label": "Yelp search listing",
+     "url": "https://www.yelp.com/search?find_desc=Latte&find_loc=Eastvale%2C+CA"
+    }
+   ],
+   "distanceMiles": 21.97,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at Platform 909",
+    "suggestedAddress": "15870 Soquel Canyon Pkwy Ste M, Chino Hills, CA 91709",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Platform+909%2C+15870+Soquel+Canyon+Pkwy+Ste+M%2C+Chino+Hills%2C+CA+91709",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free plaza lot on site",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm a free parking lot and free street parking, described as ample. No time limit found in sources.",
+    "sources": [
+     {
+      "label": "Google reviews and rating",
+      "url": "https://platform-909.menunora.com"
+     },
+     {
+      "label": "Recent visit notes",
+      "url": "https://www.corner.inc/place/pr1RXLe6UYju"
+     },
+     {
+      "label": "Yelp search listing",
+      "url": "https://www.yelp.com/search?find_desc=Latte&find_loc=Eastvale%2C+CA"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Coffee Cartel",
+   "type": "coffee",
+   "city": "Redondo Beach",
+   "address": "1820 S Catalina Ave #102, Redondo Beach, CA 90277",
+   "lat": 33.81683,
+   "lon": -118.387143,
+   "rating": {
+    "value": 4.5,
+    "count": 573,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "6:30am–7:00pm",
+    "weekend": "6:30am–10:00pm Sat, 6:30am–7:00pm Sun",
+    "closeMinutes": 1140,
+    "closeLabel": "7:00pm",
+    "note": "Closing varies by day: Mon 6:00pm, Tue and Thu 7:00pm, Wed 9:00pm, Fri 10:00pm in most listings; a few listings show shorter evenings, so check the day",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 390,
+      "close": 1140,
+      "openLabel": "6:30am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 390,
+      "close": 1320,
+      "openLabel": "6:30am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 15.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 390,
+      "close": 1140,
+      "openLabel": "6:30am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.5
+     }
+    }
+   },
+   "outlets": {
+    "status": "unconfirmed",
+    "evidence": "A summary mentions outlets by the couches, but review-based checks leave outlet access unverified"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi listed, and reviewers describe reliable wifi for remote work"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Amenities list a restroom; no cleanliness comment found"
+   },
+   "studySignals": [
+    "Bookshelves, couches and nooks built for all-day study",
+    "Quiet, traditional coffeehouse near the beach",
+    "Opens 6:30am daily"
+   ],
+   "warnings": [
+    "Small lot; nearby meters cap a long session",
+    "Outlets unverified",
+    "Evening hours vary by day and source"
+   ],
+   "parking": "Small free lot, else $2.25/hour meters with a 4-hour limit",
+   "noise": "Calm, chill",
+   "food": "Pastries, frappes, chai",
+   "why": "Past 18 miles, and the draw is the room itself: a cozy, book-lined coffeehouse with study nooks near the beach that the closer suburbs do not have.",
+   "sources": [
+    {
+     "label": "BusinessesMap / Google",
+     "url": "https://businessesmap.com/us/ca/redondo-beach/coffee-shops/coffee-cartel"
+    },
+    {
+     "label": "Study Near Me",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4e9af341899634f8e1b/"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 22.37,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Small lot at Coffee Cartel, Riviera Village",
+    "suggestedAddress": "1820 S Catalina Ave, Redondo Beach, CA 90277",
+    "cost": "paid",
+    "costDetail": "Lot free if you get a spot; city meters $2.25/hour from Aug 20, 2026",
+    "timeLimit": "4 hours at Riviera Village meters",
+    "longStay": "limited",
+    "walkMinutes": 0,
+    "warnings": [
+     "Lot is small and everywhere else nearby is metered, per a reviewer",
+     "A 4-hour meter limit cuts a 5-6 hour session short; plan to move the car"
+    ],
+    "summary": "Grab the small free lot early, or meters cap you at 4 hours",
+    "evidence": "partial",
+    "evidenceNote": "The city ordinance sets $2.25/hour for the 1700-1900 blocks of S Catalina Ave from Aug 20, 2026; a Riviera Village guide gives the 4-hour meter limit. Reviews describe the small lot.",
+    "sources": [
+     {
+      "label": "Redondo Beach ordinance",
+      "url": "https://redondo.legistar1.com/redondo/attachments/fbe07c09-ce1d-449c-9c91-c497b531b28e.pdf"
+     },
+     {
+      "label": "Riviera Village guide",
+      "url": "https://fisherrealestate.com/riviera-village/"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Small+lot+at+Coffee+Cartel%2C+Riviera+Village%2C+1820+S+Catalina+Ave%2C+Redondo+Beach%2C+CA+90277"
+   }
+  },
+  {
+   "name": "Groundwork Coffee",
+   "type": "coffee",
+   "city": "Los Angeles",
+   "address": "811 Traction Ave, Los Angeles, CA 90013",
+   "lat": 34.04513321,
+   "lon": -118.23554599,
+   "area": "la",
+   "rating": {
+    "value": 4.5,
+    "count": 536,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "6:00am–3:00pm",
+    "weekend": "6:00am–4:00pm",
+    "closeMinutes": 900,
+    "closeLabel": "3:00pm",
+    "note": "Friday till 4:00pm; kitchen closes an hour before the cafe",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 360,
+      "close": 900,
+      "openLabel": "6:00am",
+      "closeLabel": "3:00pm",
+      "hoursOpen": 9.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 960,
+      "openLabel": "6:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 960,
+      "openLabel": "6:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 10.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "Recent visitors report a good amount of outlets, especially upstairs; a 2022 reviewer found loose wall sockets"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Reviews report reliable, unlimited wifi, though one visitor found it a bit wonky"
+   },
+   "restroom": {
+    "status": "clean-confirmed",
+    "evidence": "A recent visitor checklist lists a clean bathroom, and listings show a gender-neutral restroom"
+   },
+   "studySignals": [
+    "Two-level Arts District room where everyone is on a laptop",
+    "Opens 6:00am, the earliest start in this region",
+    "Does not get super packed even at peak, per a recent regular"
+   ],
+   "warnings": [
+    "Closes 3:00pm Monday to Thursday, so it is a morning play",
+    "Dimmer upstairs",
+    "Street parking takes hunting later in the day"
+   ],
+   "parking": "Metered Traction Ave, about $1/hour; Hewitt St lots $5-7 a day",
+   "noise": "Light music, calm",
+   "food": "Vegan breakfast burrito, bowls, organic coffee",
+   "why": "A 6:00am Arts District start in a big two-level room, with cheap meters if you arrive when it opens.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "https://www.groundworkcoffee.com/pages/arts-district-on-traction-ave"
+    },
+    {
+     "label": "Google review summary",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4ecaf341899634fc52a/"
+    },
+    {
+     "label": "Recent visitor notes",
+     "url": "https://www.corner.inc/place/pDFjXxfuKaN8"
+    },
+    {
+     "label": "Arts District parking guide",
+     "url": "https://estlr.com/blog/ultimate-parking-guide-for-estlr-the-arts-district-2026/"
+    }
+   ],
+   "distanceMiles": 23.07,
+   "parkingInfo": {
+    "type": "street",
+    "suggestedName": "Metered parking on Traction Ave",
+    "suggestedAddress": "811 Traction Ave, Los Angeles, CA 90013",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=811+Traction+Ave%2C+Los+Angeles%2C+CA+90013",
+    "cost": "paid",
+    "costDetail": "Meters on Traction listed around $1/hour with a 10-hour maximum. Backup lots: 405 S Hewitt St usually $5-7 daily max on weekdays, 351 S Hewitt St $5-15, 740 E Temple St about $5 for 10 hours. The 830 Traction lot runs about $3 per 20 minutes, skip it",
+    "timeLimit": "10-hour meter maximum listed",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Arrive near the 6:00am opening and meters are easy; midday is a hunt",
+     "Event days push lot rates up"
+    ],
+    "summary": "Cheap if you start early: about $1/hour meters, $5-7 lots as backup",
+    "evidence": "partial",
+    "evidenceNote": "Parkopedia lists Traction Ave meters at $1/hour with a 10-hour maximum, and a 2026 Arts District parking guide gives the Hewitt and Temple lot rates and warns the 830 Traction lot is about $3 per 20 minutes. Rates fluctuate with events, so treat lot prices as typical, not posted guarantees.",
+    "sources": [
+     {
+      "label": "Traction Ave meters",
+      "url": "https://en.parkopedia.com/parking/meter/540_traction_ave/90013/los_angeles/"
+     },
+     {
+      "label": "Arts District parking guide",
+      "url": "https://estlr.com/blog/ultimate-parking-guide-for-estlr-the-arts-district-2026/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bon Appetea Cafe",
+   "type": "both",
+   "city": "Alhambra",
+   "address": "7 S 2nd St, Alhambra, CA 91801",
+   "lat": 34.09377224,
+   "lon": -118.12879926,
+   "area": "la",
+   "rating": {
+    "value": 4.3,
+    "count": 401,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "11:00am–9:00pm",
+    "weekend": "11:00am–9:00pm Sat, 10:00am–9:00pm Sun",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1260,
+      "openLabel": "11:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1260,
+      "openLabel": "11:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 600,
+      "close": 1260,
+      "openLabel": "10:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 11.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "unconfirmed",
+    "evidence": "Outlet reports I found belong to other Bon Appetea branches, not this one"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Places attributes and recent Google reviews list free wifi, with laptops out around the room"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Reviewers mention one bathroom in the back; cleanliness not clearly rated"
+   },
+   "studySignals": [
+    "Calm, century-old room where everyone seems to be on a laptop",
+    "Taiwanese snacks and sandwiches carry a session through dinner",
+    "Student discount reported in listings"
+   ],
+   "warnings": [
+    "Seating fills, especially when Alhambra High next door is in session",
+    "City lots nearby are 2 to 4 hours during the day, so pick the right one",
+    "Ventilation complaints on warm days"
+   ],
+   "parking": "City library structure with 4-hour stalls; 2-hour lots across the street",
+   "noise": "Calm, music not too loud in reviews",
+   "food": "Popcorn chicken, paninis, milk teas, macarons",
+   "why": "The SGV boba-and-laptop room locals actually study in, as long as you park in the 4-hour structure instead of the 2-hour lot.",
+   "sources": [
+    {
+     "label": "Google reviews",
+     "url": "https://www.themugsusa.com/catalog/california/alhambra/restaurant/bon-appetea-cafe-alhambra"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://bonappeteacafe.com/"
+    },
+    {
+     "label": "City of Alhambra parking",
+     "url": "https://www.alhambraca.gov/410/Parking-Restrictions"
+    }
+   ],
+   "distanceMiles": 23.29,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Alhambra Civic Center Library Parking Structure",
+    "suggestedAddress": "101 S First St, Alhambra, CA 91801",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alhambra+Civic+Center+Library+Parking+Structure%2C+101+S+First+St%2C+Alhambra%2C+CA+91801",
+    "cost": "free",
+    "costDetail": "116 public stalls with a 4-hour limit, 7:00am to 6:00pm per the city",
+    "timeLimit": "4 hours, 7:00am-6:00pm",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "The lots across from the cafe are only 2 hours, 9:00am to 6:00pm except Sunday",
+     "After 6:00pm and on Sunday the 2-hour lots are unlimited, so evening sessions are easy",
+     "Street sweeping is strictly enforced weekday mornings"
+    ],
+    "summary": "Free, but timed: 4-hour library structure beats the 2-hour lots",
+    "evidence": "confirmed",
+    "evidenceNote": "The City of Alhambra lists 116 public 4-hour stalls at 101 South First Street, while the Second Street lots behind Pedrini's and Rick's are 2-hour during the day and unlimited after 6:00pm and Sunday. A 4-6 hour daytime session needs the structure and possibly one move.",
+    "sources": [
+     {
+      "label": "City of Alhambra",
+      "url": "https://www.alhambraca.gov/410/Parking-Restrictions"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Awesome Coffee DTLA",
+   "type": "coffee",
+   "city": "Los Angeles",
+   "address": "1200 S Grand Ave, Los Angeles, CA 90015",
+   "lat": 34.03997827,
+   "lon": -118.26327791,
+   "area": "la",
+   "rating": {
+    "value": 4.4,
+    "count": 117,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–9:00pm",
+    "weekend": "7:00am–9:00pm",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1260,
+      "openLabel": "7:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "The shop's December 2026 post and its sidewalk sign advertise outlets for laptops, outlets at every table per a visit video"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Google reviewers report strong free wifi, though one summary notes a possible user limit"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "A cafe listing shows a restroom available; cleanliness not rated"
+   },
+   "studySignals": [
+    "Korean-style DTLA cafe built as a third place for studying",
+    "Open till 9:00pm daily, long after most downtown coffee",
+    "Brunch and a patio, so a session can run through a meal"
+   ],
+   "warnings": [
+    "Find the covered lot entrance first; one visitor got an $80 street ticket",
+    "Newer shop, so review depth is thinner than Koreatown's"
+   ],
+   "parking": "Free covered parking for customers, rare downtown",
+   "noise": "Calm",
+   "food": "Brunch plates, chicken bowl, pastries, tiramisu latte",
+   "why": "Downtown's best deal: free covered parking, outlets at the tables, and hours that run to 9:00pm.",
+   "sources": [
+    {
+     "label": "Google reviews",
+     "url": "http://cremaapp.com/shop/962f189d-3b9a-4f5a-9f6c-798547c44026"
+    },
+    {
+     "label": "Shop post on parking and outlets",
+     "url": "https://www.instagram.com/reel/DgvOYiXuxE7/"
+    }
+   ],
+   "distanceMiles": 23.76,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Free covered parking at Awesome Coffee DTLA",
+    "suggestedAddress": "1200 S Grand Ave, Los Angeles, CA 90015",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Awesome+Coffee+DTLA%2C+1200+S+Grand+Ave%2C+Los+Angeles%2C+CA+90015",
+    "cost": "free",
+    "costDetail": "The shop advertises free covered parking for customers; no validation limit published in what I found",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Confirm the time limit at the counter on a first long visit",
+     "Do not default to the curb: one visitor posted an $80 city ticket"
+    ],
+    "summary": "Free covered customer parking, the downtown unicorn",
+    "evidence": "partial",
+    "evidenceNote": "The shop's December 2026 post leads with free covered parking and reviewers confirm free parking for customers. No source published a validation window, so a 4-6 hour stay should confirm at the counter first.",
+    "sources": [
+     {
+      "label": "Shop post",
+      "url": "https://www.instagram.com/reel/DgvOYiXuxE7/"
+     },
+     {
+      "label": "Google reviews",
+      "url": "http://cremaapp.com/shop/962f189d-3b9a-4f5a-9f6c-798547c44026"
+     }
+    ]
+   }
+  },
+  {
+   "name": "The Coffee Bean & Tea Leaf - Manhattan Beach",
+   "type": "both",
+   "city": "Manhattan Beach",
+   "address": "2616 N Sepulveda Blvd, Manhattan Beach, CA 90266",
+   "lat": 33.895286,
+   "lon": -118.394376,
+   "rating": null,
+   "hours": {
+    "weekday": "5:30am–9:00pm",
+    "weekend": "6:00am–9:00pm Sat, 6:00am–8:00pm Sun",
+    "closeMinutes": 1260,
+    "closeLabel": "9:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 330,
+      "close": 1260,
+      "openLabel": "5:30am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 15.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 360,
+      "close": 1260,
+      "openLabel": "6:00am",
+      "closeLabel": "9:00pm",
+      "hoursOpen": 15.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 360,
+      "close": 1200,
+      "openLabel": "6:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews report plenty of electrical outlets for students, with most seats having power"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi listed; a reviewer calls the wifi good"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Two bathrooms reported and amenities list a restroom; a clean-bathroom review belongs to an older nearby address, so cleanliness here stays unrated"
+   },
+   "studySignals": [
+    "Opens 5:30am weekdays, earliest in this expansion",
+    "Plentiful indoor and shaded outdoor seating",
+    "Easier to get a work table than nearby chains"
+   ],
+   "warnings": [
+    "A reviewer warns it turns loud with high schoolers after 2:00pm",
+    "Plaza parking is tricky"
+   ],
+   "parking": "Free Manhattan Village plaza lot, tricky at peak",
+   "noise": "Calm mornings, loud weekday afternoons",
+   "food": "Tea lattes, muffins, pastries",
+   "why": "Manhattan Beach independents mostly skip wifi, so this chain branch earns the far drive only for a 5:30am weekday start with outlets at most seats and free plaza parking.",
+   "sources": [
+    {
+     "label": "Coffee Bean store",
+     "url": "https://www.coffeebean.com/store/ca/manhattan-beach/2616-n-sepulveda-blvd"
+    },
+    {
+     "label": "Study Near Me",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4d8af341899634f4189/"
+    }
+   ],
+   "area": "coast",
+   "distanceMiles": 24.08,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Manhattan Village plaza lot",
+    "suggestedAddress": "2616 N Sepulveda Blvd, Manhattan Beach, CA 90266",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Reviewers call plaza parking not the best; one suggests the right side near the bank"
+    ],
+    "summary": "Free plaza lot, unlike beach meters, but fiddly at peak",
+    "evidence": "partial",
+    "evidenceNote": "Listings show a free parking lot; reviews describe tricky plaza parking and suggest parking further or by the bank. No time limit found.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://promallu.com/toprated/united-states/the-coffee-bean-tea-leaf-w3w8l/"
+     }
+    ],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Manhattan+Village+plaza+lot%2C+2616+N+Sepulveda+Blvd%2C+Manhattan+Beach%2C+CA+90266"
+   }
+  },
+  {
+   "name": "AiCha Boba",
+   "type": "boba",
+   "city": "Mission Viejo",
+   "address": "28171 Marguerite Pkwy, Ste 24, Mission Viejo, CA 92692",
+   "lat": 33.554158913394,
+   "lon": -117.67090738466,
+   "area": "irvine",
+   "rating": {
+    "value": 4.2,
+    "count": 353,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "11:00am–10:00pm",
+    "weekend": "11:00am–11:00pm Sat, 11:00am–10:00pm Sun",
+    "closeMinutes": 1320,
+    "closeLabel": "10:00pm",
+    "note": "Friday also runs to 11:00pm",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1320,
+      "openLabel": "11:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1380,
+      "openLabel": "11:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1320,
+      "openLabel": "11:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 11.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "The shop's own FAQ says plentiful outlets and comfortable seating for studying"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi, and reviews treat it as a regular study spot"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Yelp lists gender-neutral restrooms, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "A lot of indoor seating that a February 2026 reviewer called a perfect study spot",
+    "Student discounts and board games, with groups studying every weekend",
+    "Strong, mostly plant-based teas with a wide menu"
+   ],
+   "warnings": [
+    "Opens at 11:00am, so it is an afternoon and evening option only",
+    "Busy with teens even on weekdays",
+    "No outdoor seating"
+   ],
+   "parking": "Ample plaza parking; the closest rows get busy",
+   "noise": "Moderate, social",
+   "food": "Fresh-brewed boba, matcha flights and fruit teas",
+   "why": "The late boba alternative in the Mission Viejo cluster: plentiful outlets by the shop's own account, real tea quality and an 11:00pm close on Friday and Saturday when Pengo is full or too playful.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/lOBmUvS6xu_HcIz9bX-nZQ"
+    },
+    {
+     "label": "Shop site",
+     "url": "https://aichaboba.com/"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://www.atly.com/location/AiChaBoba"
+    }
+   ],
+   "distanceMiles": 24.3,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Plaza lot at 28171 Marguerite Parkway",
+    "suggestedAddress": "28171 Marguerite Pkwy, Mission Viejo, CA 92692",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=28171%20Marguerite%20Pkwy%2C%20Mission%20Viejo%2C%20CA%2092692",
+    "cost": "unconfirmed",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "The closest rows get busy; the wider plaza has room",
+     "No posted time limit found in public sources"
+    ],
+    "summary": "Ample plaza parking near the Shops at Mission Viejo; closest rows get busy",
+    "evidence": "partial",
+    "evidenceNote": "Review summaries say ample and plenty of parking with a busy closest area; no source publishes cost or limits",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.atly.com/location/AiChaBoba"
+     },
+     {
+      "label": "Shop site",
+      "url": "https://aichaboba.com/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Pengo Drink Station",
+   "type": "boba",
+   "city": "Mission Viejo",
+   "address": "26281 Avery Pkwy, Unit C, Mission Viejo, CA 92692",
+   "lat": 33.54760999,
+   "lon": -117.67141483,
+   "area": "irvine",
+   "rating": {
+    "value": 4.3,
+    "count": 171,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "8:00am–10:00pm",
+    "weekend": "8:00am–10:00pm",
+    "closeMinutes": 1320,
+    "closeLabel": "10:00pm",
+    "note": "Current Places, Yelp and a December 2026 listing update say 8:00am–10:00pm daily, but Apple Maps and older listings still show 10:00am opening, so check before an early trip",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews consistently mention lots of outlets alongside the printer setup"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp and reviews confirm free wifi aimed at students"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Reviews say restrooms are available and accessible, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "Free wifi, outlets and a printer with paper for students, a combination almost no cafe offers",
+    "Lots of seating in the front and back, right off the freeway",
+    "Reviewers call it perfect for studying and very student friendly"
+   ],
+   "warnings": [
+    "Claw machines and snacks make it fun rather than quiet",
+    "Opening time conflicts across listings, 8:00am versus 10:00am",
+    "One source says cards only"
+   ],
+   "parking": "Easy parking in front of the shopping center, plus street parking",
+   "noise": "Cheerful and social",
+   "food": "Boba, smoothies, popcorn chicken and cheesy coin waffles",
+   "why": "The boba pick worth driving for: outlets, free wifi, a student printer and room front and back until 10:00pm, so it works as a genuine study base and not just a drink stop.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/MIV_xS8QrJ_wyIcG5h7-SA"
+    },
+    {
+     "label": "Listing",
+     "url": "https://www.restaurantji.com/ca/mission-viejo/pengo-drink-station-/"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://joe.coffee/locations/ca/mission-viejo/pengo-drink-station-mission-viejo-9e0699e4-7a28-434e-8c71-c1da064faabf/"
+    }
+   ],
+   "distanceMiles": 24.57,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Shopping center parking at 26281 Avery Parkway",
+    "suggestedAddress": "26281 Avery Pkwy, Mission Viejo, CA 92692",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=26281%20Avery%20Pkwy%2C%20Mission%20Viejo%2C%20CA%2092692",
+    "cost": "unconfirmed",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Listings emphasize street parking, so read plaza signs before a long session"
+    ],
+    "summary": "Easy parking in front of the center, plus street parking; cost unconfirmed",
+    "evidence": "partial",
+    "evidenceNote": "Reviews call parking easy and available in front of the shopping center; Apple Maps and Yelp list street parking, and no source publishes cost or limits",
+    "sources": [
+     {
+      "label": "Reviews",
+      "url": "https://www.atly.com/location/PengoDrinkStation2"
+     },
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com/biz/MIV_xS8QrJ_wyIcG5h7-SA"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Vivot Craft Cafe (Mission Viejo)",
+   "type": "both",
+   "city": "Mission Viejo",
+   "address": "28662 Marguerite Pkwy, Ste 202, Mission Viejo, CA 92692",
+   "lat": 33.54672071,
+   "lon": -117.67057175,
+   "area": "irvine",
+   "rating": {
+    "value": 4.5,
+    "count": 326,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–11:00pm",
+    "weekend": "8:00am–11:00pm Sat, 8:00am–10:00pm Sun",
+    "closeMinutes": 1380,
+    "closeLabel": "11:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1380,
+      "openLabel": "7:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 16.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1380,
+      "openLabel": "8:00am",
+      "closeLabel": "11:00pm",
+      "hoursOpen": 15.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1320,
+      "openLabel": "8:00am",
+      "closeLabel": "10:00pm",
+      "hoursOpen": 14.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "A South OC cafe video of this branch shows bar seating and outlets for laptop work"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Yelp lists free wifi, and an October 2026 Google review of this branch confirms free wifi"
+   },
+   "restroom": {
+    "status": "clean-confirmed",
+    "evidence": "An October 2026 review of this branch specifically mentions a clean restroom; Yelp lists gender-neutral restrooms"
+   },
+   "studySignals": [
+    "Second-floor cafe near Saddleback College, full of students on laptops",
+    "Open 7:00am–11:00pm on weekdays, a rare full-day span this far south",
+    "Bar seating plus tables, with a decent amount of seating overall"
+   ],
+   "warnings": [
+    "You may wait for a seat on a Saturday afternoon",
+    "Hard to spot from the road; park on the second floor of the lot",
+    "Do not confuse reviews with the Fullerton Vivot, which has different wifi and parking"
+   ],
+   "parking": "Center parking lot; a reviewer recommends the second floor by the cafe",
+   "noise": "Moderate student buzz",
+   "food": "Matcha, Thai tea, sandwiches and desserts",
+   "why": "Worth 24 miles because it covers the whole arc: 7:00am start, outlets, a clean restroom and an 11:00pm close near Saddleback College, with drinks well above chain standard.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/DbIOkCpB7P_W0Kjm3QL3Yw"
+    },
+    {
+     "label": "Reviews",
+     "url": "https://www.restaurantji.com/ca/mission-viejo/vivot-craft-cafe-/comments/"
+    },
+    {
+     "label": "Listing",
+     "url": "https://joe.coffee/locations/ca/mission-viejo/vivot-craft-cafe-mission-viejo/"
+    }
+   ],
+   "distanceMiles": 24.64,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Center lot at 28662 Marguerite Parkway",
+    "suggestedAddress": "28662 Marguerite Pkwy, Mission Viejo, CA 92692",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=28662%20Marguerite%20Pkwy%2C%20Mission%20Viejo%2C%20CA%2092692",
+    "cost": "unconfirmed",
+    "costDetail": "Yelp attributes say validated, but no validation terms are published",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": null,
+    "warnings": [
+     "Park on the second floor of the lot, by the cafe",
+     "Ask about validation before a long session; do not rely on Fullerton parking reviews"
+    ],
+    "summary": "Center lot with a second floor by the cafe; validation terms unconfirmed",
+    "evidence": "partial",
+    "evidenceNote": "A branch reviewer recommends the second floor of the parking lot; Yelp says validated with no terms, and free-parking reviews online belong to Fullerton",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://www.yelp.com/biz/DbIOkCpB7P_W0Kjm3QL3Yw"
+     },
+     {
+      "label": "Listing",
+      "url": "https://joe.coffee/locations/ca/mission-viejo/vivot-craft-cafe-mission-viejo/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Hyper Coffee",
+   "type": "coffee",
+   "city": "Arcadia",
+   "address": "203 S 1st Ave, Arcadia, CA 91006",
+   "lat": 34.13766878,
+   "lon": -118.02842917,
+   "area": "la",
+   "rating": {
+    "value": 4.4,
+    "count": 229,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:30am–5:00pm",
+    "weekend": "8:00am–5:00pm Sat, 8:00am–4:00pm Sun",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "Older listings show longer hours; current Google and Places agree on these",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 450,
+      "close": 1020,
+      "openLabel": "7:30am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 9.5
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1020,
+      "openLabel": "8:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 9.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 960,
+      "openLabel": "8:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 8.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "Review summaries for this branch report plenty of outlets, though one study guide could not verify them"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "The shop advertises free wireless internet and reviewers report using it for work"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a wheelchair-accessible restroom; cleanliness not rated"
+   },
+   "studySignals": [
+    "A Yelp regular calls it a favorite place to study and work",
+    "Covered back patio with picnic tables for spreading out",
+    "Quiet downtown Arcadia room with real breakfast and lunch"
+   ],
+   "warnings": [
+    "Closes 5:00pm, 4:00pm Sunday",
+    "Indoor seating is small when the patio weather turns"
+   ],
+   "parking": "Free lot and plenty of free street parking",
+   "noise": "Calm",
+   "food": "Breakfast sandwiches, paninis, Vietnamese iced coffee",
+   "why": "Arcadia's quiet daytime room: free parking, a patio, and enough food to stay through lunch.",
+   "sources": [
+    {
+     "label": "Google reviews",
+     "url": "https://hyper-coffee.menunora.com/"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://hypercoffees.com/"
+    },
+    {
+     "label": "Yelp Arcadia",
+     "url": "https://www.yelp.com/search?find_desc=Coffee&find_loc=Arcadia%2C+CA"
+    }
+   ],
+   "distanceMiles": 25.19,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Lot and street parking at Hyper Coffee",
+    "suggestedAddress": "203 S 1st Ave, Arcadia, CA 91006",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hyper+Coffee%2C+203+S+1st+Ave%2C+Arcadia%2C+CA+91006",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free lot plus plenty of free street parking",
+    "evidence": "partial",
+    "evidenceNote": "Google data lists a free parking lot and free street parking, and a 2024 visitor found plenty of free street parking in the area. No time limit found.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://hyper-coffee.menunora.com/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Alchemist Coffee Project",
+   "type": "coffee",
+   "city": "Los Angeles",
+   "address": "698 S Vermont Ave Ste 103, Los Angeles, CA 90005",
+   "lat": 34.06018722,
+   "lon": -118.29137464,
+   "area": "la",
+   "rating": {
+    "value": 4.5,
+    "count": 1033,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–8:00pm",
+    "weekend": "7:30am–8:00pm",
+    "closeMinutes": 1200,
+    "closeLabel": "8:00pm",
+    "note": "One aggregator lists 6:30am weekday opening; the shop's location page and Places say 7:00am",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1200,
+      "openLabel": "7:00am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 450,
+      "close": 1200,
+      "openLabel": "7:30am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.5
+     },
+     "sunday": {
+      "closed": false,
+      "open": 450,
+      "close": 1200,
+      "openLabel": "7:30am",
+      "closeLabel": "8:00pm",
+      "hoursOpen": 12.5
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Review summaries report plenty of tables and power outlets for studying"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "A recent reviewer reports fast wifi, and study guides grade the wifi fast"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a gender-neutral restroom; cleanliness not clearly rated"
+   },
+   "studySignals": [
+    "Koreatown's serious coffee room, open 7:00am to 8:00pm",
+    "Misugaru and tiramisu lattes with Bread Lounge pastries",
+    "Calmest weekday mornings and evenings"
+   ],
+   "warnings": [
+    "Small shared lot; valet runs busy hours",
+    "Food service ends mid-afternoon",
+    "Can get loud when full"
+   ],
+   "parking": "$2-3 valet in the small lot, or LADOT Lot 692 at 601 S Vermont, $6.40 daily max",
+   "noise": "Moderate",
+   "food": "Toasts till mid-afternoon, pastries, cakes",
+   "why": "Best coffee of the Koreatown three, with fast wifi and outlets, and a city lot nearby that caps parking at $6.40.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "http://alchemistcp.com/"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://businessesmap.com/us/ca/los-angeles/coffee-shops/alchemist-coffee-project"
+    },
+    {
+     "label": "LADOT rate schedule",
+     "url": "https://lacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=16a55198-eb50-4c72-8383-67900109b6ac"
+    }
+   ],
+   "distanceMiles": 25.86,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Valet lot at Alchemist Coffee Project",
+    "suggestedAddress": "698 S Vermont Ave, Los Angeles, CA 90005",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alchemist+Coffee+Project%2C+698+S+Vermont+Ave%2C+Los+Angeles%2C+CA+90005",
+    "cost": "paid",
+    "costDetail": "Valet reported at $2-3 during busy hours, roughly 10:30am-3:30pm and evenings, free self-park otherwise. The retail lot next door validates 90 minutes only. Cheaper certainty: LADOT Lot 692, 601 S Vermont Ave, $0.40 per 30 minutes, $6.40 daily maximum, 7:00am-9:00pm",
+    "timeLimit": "90-minute validation next door",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Do not build a 4-6 hour session on the 90-minute validation",
+     "Vermont meters are 1-hour maximum during the day",
+     "Confirm the valet flat rate before handing over keys"
+    ],
+    "summary": "$2-3 valet or the $6.40-max city lot; never the 90-minute validation",
+    "evidence": "partial",
+    "evidenceNote": "Discover LA and recent reviews put valet at $2-3 in the small shared lot, one reviewer reports 90-minute validation in the retail lot next door, and the LADOT schedule lists Lot 692 at 601 S Vermont at $0.40 per 30 minutes, $6.40 daily maximum.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://businessesmap.com/us/ca/los-angeles/coffee-shops/alchemist-coffee-project"
+     },
+     {
+      "label": "LADOT rate schedule",
+      "url": "https://lacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=16a55198-eb50-4c72-8383-67900109b6ac"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Café Mak",
+   "type": "both",
+   "city": "Los Angeles",
+   "address": "612 Shatto Pl, Los Angeles, CA 90005",
+   "lat": 34.06316677,
+   "lon": -118.28961089,
+   "area": "la",
+   "rating": {
+    "value": 4.2,
+    "count": 732,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "11:00am–12:00am",
+    "weekend": "11:00am–12:00am",
+    "closeMinutes": 1440,
+    "closeLabel": "12:00am",
+    "note": "Yelp recently listed Monday closed while Places shows Monday open; verify before a Monday trip",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 660,
+      "close": 1440,
+      "openLabel": "11:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 13.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 660,
+      "close": 1440,
+      "openLabel": "11:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 13.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 660,
+      "close": 1440,
+      "openLabel": "11:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 13.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviewers consistently report outlets throughout, at nearly every seat"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Free wifi, but multiple reviews say the internet frequently drops"
+   },
+   "restroom": {
+    "status": "clean-confirmed",
+    "evidence": "A Google reviewer lists clean restrooms; another notes the vintage restrooms feel antique"
+   },
+   "studySignals": [
+    "Huge vintage-library cafe with private rooms, a patio, and even a printer",
+    "Full Korean menu till midnight, so dinner happens at the table",
+    "Two free parking lots, almost unheard of in Koreatown"
+   ],
+   "warnings": [
+    "Wifi drops, so offline work or a hotspot suits it best",
+    "Dim lighting and antique chairs are not for everyone",
+    "Back lot spaces are tight and the driveway is narrow"
+   ],
+   "parking": "Free lots in back, tight spaces; street as backup",
+   "noise": "Cozy, livelier at night",
+   "food": "Kimchi fried rice, omurice, brick toast, sweet potato cake",
+   "why": "The drive is for scale: a midnight Korean cafe where you can eat, spread out, and park free, none of which Koreatown usually allows.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://m.yelp.co.nz/biz/cafe-mak-los-angeles"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://cafe-mak.wherevi.com/"
+    },
+    {
+     "label": "Google review summary",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4d1af341899634f21d1/"
+    }
+   ],
+   "distanceMiles": 25.95,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Free lots behind Café Mak",
+    "suggestedAddress": "612 Shatto Pl, Los Angeles, CA 90005",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+Mak%2C+612+Shatto+Pl%2C+Los+Angeles%2C+CA+90005",
+    "cost": "free",
+    "costDetail": "Two free lots reported; no time limit found",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Narrow one-car driveway and tight spaces",
+     "Friday afternoons can still push you to the street",
+     "LADOT Lot 692 at 601 S Vermont caps at $6.40 if the lots are full, but it closes at 9:00pm"
+    ],
+    "summary": "Free on-site lots in Koreatown, tight but real",
+    "evidence": "confirmed",
+    "evidenceNote": "Repeated Yelp and Google reviews call the free parking the cafe's superpower, with two lots, a narrow driveway, tight spaces, and weekday spots usually available.",
+    "sources": [
+     {
+      "label": "Yelp",
+      "url": "https://m.yelp.co.nz/biz/cafe-mak-los-angeles"
+     },
+     {
+      "label": "Google reviews",
+      "url": "https://cafe-mak.wherevi.com/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "About Time",
+   "type": "both",
+   "city": "Los Angeles",
+   "address": "3287 Wilshire Blvd Ste B, Los Angeles, CA 90010",
+   "lat": 34.06200435,
+   "lon": -118.29394915,
+   "area": "la",
+   "rating": {
+    "value": 3.8,
+    "count": 234,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "8:00am–1:00am",
+    "weekend": "8:00am–1:00am Sat, 8:00am–12:00am Sun",
+    "closeMinutes": 1500,
+    "closeLabel": "1:00am",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 480,
+      "close": 1500,
+      "openLabel": "8:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 17.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 480,
+      "close": 1500,
+      "openLabel": "8:00am",
+      "closeLabel": "1:00am",
+      "hoursOpen": 17.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 480,
+      "close": 1440,
+      "openLabel": "8:00am",
+      "closeLabel": "12:00am",
+      "hoursOpen": 16.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "Reviews conflict: one September 2025 studier found outlets for all devices, another that month found not many"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Free wifi is listed, but several reviews call it slow, spotty, or not working"
+   },
+   "restroom": {
+    "status": "clean-confirmed",
+    "evidence": "Reviewers call the bathrooms very clean and the restroom nice"
+   },
+   "studySignals": [
+    "Two floors with a quieter upstairs study area and a courtyard",
+    "Open till 1:00am most nights, a true Koreatown long session",
+    "Korean street toast, gimbap, and bagels alongside the coffee"
+   ],
+   "warnings": [
+    "Bring a hotspot; wifi reliability is the weak point",
+    "One-order minimum per person reported",
+    "Lot fills early and valet takes over some evenings"
+   ],
+   "parking": "Free lot behind the cafe; valet Thursday to Saturday from 4:00pm, $5 reported",
+   "noise": "Quiet upstairs, buzzy downstairs",
+   "food": "Street toast, triangle gimbap, bagels, corn latte",
+   "why": "The Koreatown all-day room: two floors, clean restrooms, food, and a 1:00am close, if your connection can ride on a hotspot.",
+   "sources": [
+    {
+     "label": "Google review summary",
+     "url": "https://studyanywhere.netlify.app/businesses/6829f4edaf341899634fea83/"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://www.themugsusa.com/catalog/california/los-angeles/cafe/about-time"
+    },
+    {
+     "label": "Discover LA Koreatown",
+     "url": "https://www.discoverlosangeles.com/eat-drink/the-best-coffee-and-dessert-places-in-koreatown"
+    }
+   ],
+   "distanceMiles": 26.05,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Lot behind About Time",
+    "suggestedAddress": "3287 Wilshire Blvd, Los Angeles, CA 90010",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=About+Time+cafe%2C+3287+Wilshire+Blvd%2C+Los+Angeles%2C+CA+90010",
+    "cost": "validation",
+    "costDetail": "Free self-parking most hours; valet Thursday to Saturday from 4:00pm, with $5 valet-only reported by one summary. Backup: LADOT Lot 692, 601 S Vermont Ave, $0.40 per 30 minutes, $6.40 daily maximum, 7:00am-9:00pm",
+    "timeLimit": "",
+    "longStay": "caution",
+    "walkMinutes": 0,
+    "warnings": [
+     "Lot fills early on busy days and markings are hard to read",
+     "Nearby street parking is 2 hours or 1-hour meters, not a session solution",
+     "Private garages on Wilshire run to an $18.99 maximum; the city lot is far cheaper"
+    ],
+    "summary": "Free lot behind the cafe, $5 valet some evenings, $6.40 city lot backup",
+    "evidence": "partial",
+    "evidenceNote": "Reviewers confirm a big free lot right behind the shop that fills early, with valet starting at 4:00pm Thursday to Saturday. The LADOT rate schedule lists Lot 692 at 601 S Vermont at $0.40 per 30 minutes with a $6.40 daily maximum.",
+    "sources": [
+     {
+      "label": "Google reviews",
+      "url": "https://www.themugsusa.com/catalog/california/los-angeles/cafe/about-time"
+     },
+     {
+      "label": "LADOT rate schedule",
+      "url": "https://lacity.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=16a55198-eb50-4c72-8383-67900109b6ac"
+     },
+     {
+      "label": "Wilshire garage rates",
+      "url": "https://en.parkopedia.com/parking/garage/3424_wilshire_blvd/90010/los_angeles/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Canvas Coffee",
+   "type": "coffee",
+   "city": "Corona",
+   "address": "2331 Kellogg Ave, Corona, CA 92881",
+   "lat": 33.852014,
+   "lon": -117.5565,
+   "area": "inland",
+   "rating": {
+    "value": 4.4,
+    "count": 236,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–5:00pm",
+    "weekend": "7:00am–2:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "Tuesday through Thursday run later, to 7:00pm; Monday and Friday close at 5:00pm and weekends at 2:00pm.",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 840,
+      "openLabel": "7:00am",
+      "closeLabel": "2:00pm",
+      "hoursOpen": 7.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 840,
+      "openLabel": "7:00am",
+      "closeLabel": "2:00pm",
+      "hoursOpen": 7.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "A recent reviewer describes many wall spaces for solo work with a plug available, plus a big communal table"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Free wifi in listings and reviews; no speed report found"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a wheelchair-accessible restroom, with no cleanliness comment found"
+   },
+   "studySignals": [
+    "Tons of seating under tall ceilings, with quiet corners",
+    "Solo wall seats with plugs and a large table for spreading out",
+    "Patio with a water feature when you need a break"
+   ],
+   "warnings": [
+    "On a large church campus, so Sunday mornings belong to services",
+    "Weekends close at 2:00pm",
+    "Best Tuesday through Thursday, when it stays open to 7:00pm"
+   ],
+   "parking": "Big free church campus lot off Kellogg",
+   "noise": "Calm on weekdays",
+   "food": "Breakfast sandwiches, waffle bites, toast, coffee flights",
+   "why": "Corona's reason to drive east: a huge, calm room built for lingering, with plugged-in solo seats, and Tuesday to Thursday hours long enough for a real session.",
+   "sources": [
+    {
+     "label": "Yelp search listing",
+     "url": "https://www.yelp.com/search?find_desc=Coffee&find_near=escrow-options-group-corona-corona"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://canvas-coffee.wherevi.com/"
+    },
+    {
+     "label": "Hours listing",
+     "url": "https://www.restaurantji.com/ca/corona/canvas-coffee-/"
+    }
+   ],
+   "distanceMiles": 26.09,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Crossroads Church main lot off Kellogg Ave",
+    "suggestedAddress": "2331 Kellogg Ave, Corona, CA 92881",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Canvas+Coffee%2C+2331+Kellogg+Ave%2C+Corona%2C+CA+92881",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [
+     "Sunday services take over the campus and its lot"
+    ],
+    "summary": "Big free church campus lot on site",
+    "evidence": "partial",
+    "evidenceNote": "Listings confirm a free lot; reviews call parking ample and well lit, and the church directs visitors to the main lot off Kellogg. No time limit found, but Sunday mornings are service traffic.",
+    "sources": [
+     {
+      "label": "Yelp search listing",
+      "url": "https://www.yelp.com/search?find_desc=Coffee&find_near=escrow-options-group-corona-corona"
+     },
+     {
+      "label": "Google reviews",
+      "url": "https://canvas-coffee.wherevi.com/"
+     },
+     {
+      "label": "Hours listing",
+      "url": "https://www.restaurantji.com/ca/corona/canvas-coffee-/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "The Boy & The Bear - Coffee Roastery",
+   "type": "coffee",
+   "city": "Pasadena",
+   "address": "951 E Green St, Pasadena, CA 91106",
+   "lat": 34.144669280407,
+   "lon": -118.1307077473,
+   "area": "la",
+   "rating": {
+    "value": 4.1,
+    "count": 137,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–4:00pm",
+    "weekend": "7:00am–4:00pm",
+    "closeMinutes": 960,
+    "closeLabel": "4:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 960,
+      "openLabel": "7:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 9.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 960,
+      "openLabel": "7:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 9.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 960,
+      "openLabel": "7:00am",
+      "closeLabel": "4:00pm",
+      "hoursOpen": 9.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "A regular praises big tables with charging outlets; a work guide calls outlets scarce, so reports conflict"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "That same regular reports stable, decent wifi, and guides list free wifi"
+   },
+   "restroom": {
+    "status": "unconfirmed",
+    "evidence": "No clear restroom review for the Pasadena store found"
+   },
+   "studySignals": [
+    "Spacious Colombian roastery with high ceilings and plants",
+    "Tables big enough for a laptop, notebook, pastry, and mug",
+    "Caltech guides name it the most productive off-campus study room"
+   ],
+   "warnings": [
+    "Closes 4:00pm every day",
+    "Interior can feel cold, bring a layer",
+    "Parking around Green Street is competitive"
+   ],
+   "parking": "Playhouse Village Park lot, $1/hour, $5 maximum",
+   "noise": "Calm to moderate",
+   "food": "Croissants and pastries, pour-overs",
+   "why": "The prettiest serious work room in Pasadena, with real tables and Colombian coffee you cannot get near home.",
+   "sources": [
+    {
+     "label": "Google reviews",
+     "url": "https://www.themugsusa.com/catalog/california/pasadena/coffee-roasters/the-boy-and-the-bear-coffee-roastery-2"
+    },
+    {
+     "label": "Shop site",
+     "url": "http://www.theboyandthebear.com/"
+    },
+    {
+     "label": "Pasadena Playhouse parking",
+     "url": "https://www.pasadenaplayhouse.org/faqs/"
+    }
+   ],
+   "distanceMiles": 26.68,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Playhouse Village Park lot",
+    "suggestedAddress": "701 Union St, Pasadena, CA 91101",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Playhouse+Village+Park+parking+lot%2C+701+Union+St%2C+Pasadena%2C+CA+91101",
+    "cost": "paid",
+    "costDetail": "$1.00/hour, $5.00 maximum, pay at kiosk. City Playhouse Lot at 44 S Madison Ave is $1.50/hour, $7.00 per 24 hours",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Reviewers call parking by the shop challenging",
+     "Meters escalate after 2 hours; the cafe closes at 4:00pm, so the $5 cap is the ceiling, not the norm"
+    ],
+    "summary": "City lot at $1/hour, $5 maximum; a morning session runs $3-4",
+    "evidence": "confirmed",
+    "evidenceNote": "Same city lots as Republik: 701 Union St at $1.00/hour, $5.00 maximum per Pasadena Playhouse, with the 44 S Madison city lot as the closer, slightly pricier option.",
+    "sources": [
+     {
+      "label": "Pasadena Playhouse parking",
+      "url": "https://www.pasadenaplayhouse.org/faqs/"
+     },
+     {
+      "label": "City of Pasadena meters",
+      "url": "https://www.cityofpasadena.net/transportation/parking-info/playhouse-village-onstreet-parking/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Republik Coffee Pasadena",
+   "type": "coffee",
+   "city": "Pasadena",
+   "address": "854 E Green St, Pasadena, CA 91101",
+   "lat": 34.14434507524,
+   "lon": -118.13281596765,
+   "area": "la",
+   "rating": {
+    "value": 4.4,
+    "count": 757,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–6:00pm",
+    "weekend": "7:00am–6:00pm",
+    "closeMinutes": 1080,
+    "closeLabel": "6:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1080,
+      "openLabel": "7:00am",
+      "closeLabel": "6:00pm",
+      "hoursOpen": 11.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Yelp Q&A and Google reviews confirm outlets, including a January 2025 reviewer grateful for outlets and wifi"
+   },
+   "wifi": {
+    "status": "limited",
+    "evidence": "Free wifi on weekdays, but the shop's own description says wifi is not available on weekends and holidays until 3:00pm"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "Listings show a customer restroom; cleanliness not clearly rated, and one recent review found the shop messy"
+   },
+   "studySignals": [
+    "Big Green Street room plus shaded patio, a Caltech off-campus study staple",
+    "Full breakfast and lunch menu with house-made syrups",
+    "Weekday afternoons are the work-friendly window"
+   ],
+   "warnings": [
+    "No wifi on weekends and holidays until 3:00pm, so this is a weekday pick",
+    "Full by 11:00am on some Wednesdays",
+    "Street parking near the door is 1 to 2 hours"
+   ],
+   "parking": "Playhouse Village Park lot, $1/hour, $5 maximum",
+   "noise": "Energetic, live music at times",
+   "food": "Avocado toast, chilaquiles, paninis, pastries",
+   "why": "Worth the Pasadena drive on a weekday: a large, comfortable room with food, and city parking capped at $5 if you skip the curb.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/republik-coffee-pasadena-9?utm_source=ishare"
+    },
+    {
+     "label": "Google review summary",
+     "url": "https://studynearme.com/businesses/6829f4e2af341899634f6e0f/"
+    },
+    {
+     "label": "Pasadena Playhouse parking",
+     "url": "https://www.pasadenaplayhouse.org/faqs/"
+    }
+   ],
+   "distanceMiles": 26.7,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "Playhouse Village Park lot",
+    "suggestedAddress": "701 Union St, Pasadena, CA 91101",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Playhouse+Village+Park+parking+lot%2C+701+Union+St%2C+Pasadena%2C+CA+91101",
+    "cost": "paid",
+    "costDetail": "$1.00/hour, $5.00 maximum, pay at kiosk. City Playhouse Lot at 44 S Madison Ave is $1.50/hour, $7.00 per 24 hours. Diamond lot at 676 E Green St is $8.55 per 2 hours, skip it",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": null,
+    "warnings": [
+     "Curb spots by the cafe are 1 hour, nearby streets 2 hours",
+     "Playhouse Village meters since April 2026 run $1.25-2.00/hour and escalate after 2 hours; a meter ticket is $61"
+    ],
+    "summary": "Skip the curb: $1/hour city lot, $5 maximum for the whole session",
+    "evidence": "confirmed",
+    "evidenceNote": "Pasadena Playhouse lists the 701 Union St lot at $1.00/hour with a $5.00 maximum and the city lot at 44 S Madison at $1.50/hour, $7.00 per 24 hours. The city confirms escalating meters in Playhouse Village from April 6, 2026, and reviewers report 1-hour curb spots by the cafe with 2-hour streets nearby.",
+    "sources": [
+     {
+      "label": "Pasadena Playhouse parking",
+      "url": "https://www.pasadenaplayhouse.org/faqs/"
+     },
+     {
+      "label": "City of Pasadena meters",
+      "url": "https://www.cityofpasadena.net/transportation/parking-info/playhouse-village-onstreet-parking/"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Iron & Kin Coffee Co",
+   "type": "coffee",
+   "city": "Claremont",
+   "address": "536 W 1st St, Claremont, CA 91711",
+   "lat": 34.094081,
+   "lon": -117.721306,
+   "area": "inland",
+   "rating": {
+    "value": 4.5,
+    "count": 591,
+    "source": "Yelp"
+   },
+   "hours": {
+    "weekday": "7:00am–5:00pm",
+    "weekend": "7:00am–5:00pm",
+    "closeMinutes": 1020,
+    "closeLabel": "5:00pm",
+    "note": "",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1020,
+      "openLabel": "7:00am",
+      "closeLabel": "5:00pm",
+      "hoursOpen": 10.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "confirmed",
+    "evidence": "Reviews report ample outlets and spacious tables; a curated guide more cautiously says some outlets along the walls"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Reviews call the free wifi fast and reliable"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "No bathroom inside the shop itself; the Packing House bathroom needs a code from staff, and its cleanliness is unconfirmed"
+   },
+   "studySignals": [
+    "Communal tables inside plus the Packing House hall tables outside the shop",
+    "University of La Verne's student paper ranked it first of five study cafes tried",
+    "Natural light, vinyl records, and a real college-town study crowd"
+   ],
+   "warnings": [
+    "Lines can run long, especially weekends, and seats go with them",
+    "Music and crowds can get loud",
+    "Village parking is time-limited and strictly enforced; use the all-day lot for a long session"
+   ],
+   "parking": "All-day public lot west of Indian Hill, or 3-hour structure",
+   "noise": "Lively",
+   "food": "Pastries and light breakfast",
+   "why": "The destination cafe of this region: award-level coffee in Claremont's Packing House, fast wifi, big tables, and a college-town study scene that simply does not exist closer to home.",
+   "sources": [
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/iron-and-kin-coffee-co-claremont?page_src=related_bizes"
+    },
+    {
+     "label": "Campus Times study guide",
+     "url": "https://lvcampustimes.org/2026/09/bored-with-the-same-old-study-spot-try-one-of-these-third-spaces/"
+    },
+    {
+     "label": "City of Claremont Village parking",
+     "url": "https://www.claremontca.gov/City-Services/Parking/Village-Parking"
+    }
+   ],
+   "distanceMiles": 27.33,
+   "parkingInfo": {
+    "type": "offsite",
+    "suggestedName": "All-day public parking west of Indian Hill Blvd at First St",
+    "suggestedAddress": "W 1st St and Indian Hill Blvd, Claremont, CA 91711",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=All-day+public+parking+west+of+Indian+Hill+Blvd+at+First+St%2C+W+1st+St+and+Indian+Hill+Blvd%2C+Claremont%2C+CA+91711",
+    "cost": "free",
+    "costDetail": "All-day public lot; the College Ave and First St structure is three hours, most curb parking two hours",
+    "timeLimit": "All-day at this lot; 3 hours in Village lots and structure, 2 hours on most storefront streets",
+    "longStay": "caution",
+    "walkMinutes": 5,
+    "warnings": [
+     "City says Village time limits are strictly enforced, with fines rising on repeat violations",
+     "Do not use the 2-hour curb or 3-hour structure for a full session"
+    ],
+    "summary": "Use the all-day lot west of Indian Hill; Village limits are strictly enforced",
+    "evidence": "confirmed",
+    "evidenceNote": "The City of Claremont's Village parking page lists three-hour parking in six lots and the College and First structure, two hours on most storefront streets, all-day lots west of Indian Hill at First and at Metrolink east of College, and strict enforcement. Walk time is approximate.",
+    "sources": [
+     {
+      "label": "City of Claremont Village parking",
+      "url": "https://www.claremontca.gov/City-Services/Parking/Village-Parking"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Lucky's Coffee Roasters",
+   "type": "coffee",
+   "city": "Claremont",
+   "address": "665 E Foothill Blvd Ste B, Claremont, CA 91711",
+   "lat": 34.107501,
+   "lon": -117.704473,
+   "area": "inland",
+   "rating": {
+    "value": 4.7,
+    "count": 217,
+    "source": "Google"
+   },
+   "hours": {
+    "weekday": "7:00am–7:00pm",
+    "weekend": "7:00am–7:00pm",
+    "closeMinutes": 1140,
+    "closeLabel": "7:00pm",
+    "note": "The shop's own site gives 7:00am to 7:00pm daily; one stale listing still shows a 4:00pm close.",
+    "parsed": {
+     "weekday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "saturday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     },
+     "sunday": {
+      "closed": false,
+      "open": 420,
+      "close": 1140,
+      "openLabel": "7:00am",
+      "closeLabel": "7:00pm",
+      "hoursOpen": 12.0
+     }
+    }
+   },
+   "outlets": {
+    "status": "limited",
+    "evidence": "A curated guide reports some outlets along the walls, while review summaries could not verify outlet counts; charge up or take a wall seat"
+   },
+   "wifi": {
+    "status": "confirmed",
+    "evidence": "Wifi in amenity lists, rated fast by a curated guide; people regularly work here"
+   },
+   "restroom": {
+    "status": "has-unrated",
+    "evidence": "A reviewer calls the restrooms spacious and listings confirm gender-neutral restrooms, but nobody rates cleanliness directly"
+   },
+   "studySignals": [
+    "Two rooms, one reviewers describe for studying and one for socializing",
+    "Huge space with computer tables, tall tables, couches, and a patio",
+    "Roastery on site with fresh-baked pastries, open to 7:00pm daily"
+   ],
+   "warnings": [
+    "Pastries often sell out by mid-morning",
+    "Outlet counts are not well documented"
+   ],
+   "parking": "Free medium-large lot on site, easy in reviews",
+   "noise": "Moderate, calmer in the study room",
+   "food": "Fresh-baked pastries, bagels, empanadas",
+   "why": "The practical Claremont pick for a long day: two rooms so the studiers and talkers separate, a 7:00pm close, and free on-site parking with none of the Village time limits.",
+   "sources": [
+    {
+     "label": "Shop site",
+     "url": "https://luckys.coffee/"
+    },
+    {
+     "label": "Google reviews",
+     "url": "https://www.top-rated.online/cities/Claremont/place/p/9525788/Lucky%27s+Coffee+Roasters"
+    },
+    {
+     "label": "Curated guide",
+     "url": "https://www.curatedcoffee.app/cafe/lucky-s-coffee-roasters-claremont"
+    }
+   ],
+   "distanceMiles": 28.65,
+   "parkingInfo": {
+    "type": "onsite",
+    "suggestedName": "Lot at Lucky's Coffee Roasters",
+    "suggestedAddress": "665 E Foothill Blvd Ste B, Claremont, CA 91711",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lucky%27s+Coffee+Roasters%2C+665+E+Foothill+Blvd+Ste+B%2C+Claremont%2C+CA+91711",
+    "cost": "free",
+    "costDetail": "",
+    "timeLimit": "",
+    "longStay": "ok",
+    "walkMinutes": 0,
+    "warnings": [],
+    "summary": "Free on-site lot, none of the Village time limits",
+    "evidence": "confirmed",
+    "evidenceNote": "Reviews describe a medium to large free parking lot where finding a spot is easy, and ample free parking; this Foothill Blvd site sits outside the Village's time-limited district. No posted limit found in sources.",
+    "sources": [
+     {
+      "label": "Shop site",
+      "url": "https://luckys.coffee/"
+     },
+     {
+      "label": "Google reviews",
+      "url": "https://www.top-rated.online/cities/Claremont/place/p/9525788/Lucky%27s+Coffee+Roasters"
+     },
+     {
+      "label": "Curated guide",
+      "url": "https://www.curatedcoffee.app/cafe/lucky-s-coffee-roasters-claremont"
      }
     ]
    }
@@ -6334,6 +11413,360 @@ window.STUDY_DATA = {
    "city": "Huntington Beach",
    "reason": "Mall boba counter with no study, wifi or outlet evidence found.",
    "area": "coast"
+  },
+  {
+   "name": "Two Guns Espresso",
+   "city": "Manhattan Beach",
+   "reason": "25.4 miles; never offers wifi at any location and closes 3:00pm daily",
+   "area": null
+  },
+  {
+   "name": "Caffe Luxxe",
+   "city": "Manhattan Beach",
+   "reason": "No wifi by design, built for conversation rather than laptop work",
+   "area": null
+  },
+  {
+   "name": "Cafe Wild",
+   "city": "Manhattan Beach",
+   "reason": "Breakfast and lunch cafe, 8:00am-2:00pm, not a long study room",
+   "area": null
+  },
+  {
+   "name": "Copa Vida - Torrance",
+   "city": "Torrance",
+   "reason": "20.6 miles; office-lobby cafe open weekdays 7:00am-3:00pm only, with conflicting wifi listings",
+   "area": null
+  },
+  {
+   "name": "Chrome Coffee Studio",
+   "city": "Torrance",
+   "reason": "19.4 miles; one long communal table plus window stools, a reviewer calls it too loud to focus easily",
+   "area": null
+  },
+  {
+   "name": "Steelhead Coffee (Wardlow)",
+   "city": "Long Beach",
+   "reason": "Small space with a handful of tables, despite strong wifi and outlets",
+   "area": null
+  },
+  {
+   "name": "8th Symphony Coffee",
+   "city": "Cerritos",
+   "reason": "7.4 miles and pleasant, but outlet evidence could not be confirmed and closing time conflicts between 5:00pm and 6:00pm",
+   "area": null
+  },
+  {
+   "name": "Strada Coffee",
+   "city": "Cerritos",
+   "reason": "New cafe with compact tables and 8:00am-4:00pm hours",
+   "area": null
+  },
+  {
+   "name": "Homeboy Coffee",
+   "city": "Artesia",
+   "reason": "Study-friendly, but limited parking and Solid Coffee nearby covers Artesia better",
+   "area": null
+  },
+  {
+   "name": "Pruvia Coffee Bar",
+   "city": "Gardena",
+   "reason": "Closes 3:00pm daily, too short for a long session",
+   "area": null
+  },
+  {
+   "name": "Mundial Coffee",
+   "city": "Riverside",
+   "reason": "40.3 miles from 92841, well past the 30.0 mile limit",
+   "area": null
+  },
+  {
+   "name": "Condron Coffee",
+   "city": "Riverside",
+   "reason": "37.0 miles from 92841, past the 30.0 mile limit despite 6:00am hours",
+   "area": null
+  },
+  {
+   "name": "Teaspoon (Brea)",
+   "city": "Brea",
+   "reason": "A study-spot reviewer rated its wifi 1/5 and outlets 1/5 and would not work there, whatever the shop's own study-spot videos claim",
+   "area": null
+  },
+  {
+   "name": "Wish You Were Here Coffee Roasters",
+   "city": "Pomona",
+   "reason": "24.3 miles, but outlets are unverified, street parking is two hours, and hours conflict between 4:00pm and 6:00pm closes",
+   "area": null
+  },
+  {
+   "name": "Mi Cafecito Coffee",
+   "city": "Pomona",
+   "reason": "Excellent coffee, but it closes at 2:00pm on weekdays, too short to justify 24.3 miles",
+   "area": null
+  },
+  {
+   "name": "Cafe Con Libros Press",
+   "city": "Pomona",
+   "reason": "A bookstore with self-serve coffee, open 1:00pm to 6:00pm Tuesday to Friday and closed Monday; not a morning study cafe",
+   "area": null
+  },
+  {
+   "name": "Miss Love's Cafe",
+   "city": "Corona",
+   "reason": "27.9 miles with a back study room, but it closes at 5:00pm, is closed Sunday, and Canvas Coffee nearby does the long session better",
+   "area": null
+  },
+  {
+   "name": "Deep Barrel",
+   "city": "Norco",
+   "reason": "28.4 miles; coffee and ice cream with lots of little tables, but wifi and outlets for a long session are unconfirmed",
+   "area": null
+  },
+  {
+   "name": "Reborn Coffee (Brea)",
+   "city": "Brea",
+   "reason": "Many outlets for its size, but reviews call the room small and tight, better for one or two people than a guaranteed seat",
+   "area": null
+  },
+  {
+   "name": "Bodhi Leaf Coffee Traders (Placentia)",
+   "city": "Placentia",
+   "reason": "Small shop with minimal seating in reviews; the Yorba Linda branch has the seats and clean-bathroom reports",
+   "area": null
+  },
+  {
+   "name": "Better Buzz Coffee Anaheim",
+   "city": "Anaheim",
+   "reason": "5:00am open, but only a moderate amount of indoor seating, loud music, and unconfirmed wifi and outlets at this drive-thru branch",
+   "area": null
+  },
+  {
+   "name": "Tea Spots",
+   "city": "West Covina",
+   "reason": "Big boba menu and plenty of seats, but it opens at noon and outlet and wifi quality for study are unconfirmed; Cafe BT covers this slot better",
+   "area": null
+  },
+  {
+   "name": "Philz Coffee (Beverly Hills, closest Santa Monica direction check)",
+   "city": "Beverly Hills",
+   "reason": "30.4 miles, over the 30.0 limit; Santa Monica itself centers at 32.4 miles, so the whole westside is out",
+   "area": null
+  },
+  {
+   "name": "Coffee Commissary",
+   "city": "Glendale",
+   "reason": "31.9 miles, over the 30.0 limit",
+   "area": null
+  },
+  {
+   "name": "Copa Vida Glendale",
+   "city": "Glendale",
+   "reason": "30.2 miles, over the 30.0 limit, and weekday-only short hours anyway",
+   "area": null
+  },
+  {
+   "name": "Capital One Café Americana",
+   "city": "Glendale",
+   "reason": "29.5 miles, actually inside the radius, but Glendale was not in the assigned cities and mall validation was not verified; flagged for a decision rather than slipped in",
+   "area": null
+  },
+  {
+   "name": "Verve Coffee Melrose",
+   "city": "West Hollywood",
+   "reason": "30.7 miles, over the 30.0 limit",
+   "area": null
+  },
+  {
+   "name": "Verve Coffee Arts District",
+   "city": "Los Angeles",
+   "reason": "22.8 miles and beautiful, but reviewers agree there are no outlets; a long session needs plugs",
+   "area": null
+  },
+  {
+   "name": "Jones Coffee Roasters",
+   "city": "Pasadena",
+   "reason": "Deliberately no wifi, they encourage disconnecting",
+   "area": null
+  },
+  {
+   "name": "Kaldi Coffee & Tea",
+   "city": "South Pasadena",
+   "reason": "25.2 miles and charming by the library, but a reviewer confirms no restroom for patrons",
+   "area": null
+  },
+  {
+   "name": "Factory Tea Bar San Gabriel",
+   "city": "San Gabriel",
+   "reason": "Temporarily closed according to Yelp, with a review citing a suspended health permit; also dim, loud, and hard to park at",
+   "area": null
+  },
+  {
+   "name": "Ten Thousand Coffee",
+   "city": "Monterey Park",
+   "reason": "One-hour free wifi limit and small tables not meant for long seating, per October 2026 Yelp reviews",
+   "area": null
+  },
+  {
+   "name": "Copa Vida Old Pasadena",
+   "city": "Pasadena",
+   "reason": "November 2026 Google reviews say it shut down abruptly and the space is leased, against stale hours listings; too uncertain to send anyone",
+   "area": null
+  },
+  {
+   "name": "Picaresca Barra de Cafe",
+   "city": "Los Angeles",
+   "reason": "Great Boyle Heights coffee and food, but tiny, loud music, two front parking spots, and unverified outlets; a meal stop, not a study base",
+   "area": null
+  },
+  {
+   "name": "rōk Coffee and Tea Wilshire",
+   "city": "Los Angeles",
+   "reason": "Matcha lines out the door, spotty wifi, terrible parking reports, and laptops only outside peak",
+   "area": null
+  },
+  {
+   "name": "Awake Coffee",
+   "city": "Downey",
+   "reason": "Spacious and calm, but sources conflict on whether wifi exists at all and outlets are unverified; 3rd Street covers Downey with proof",
+   "area": null
+  },
+  {
+   "name": "Da Vien Coffee Alhambra",
+   "city": "Alhambra",
+   "reason": "6:00am-10:00pm, but the same chain sits minutes from home in Garden Grove and Cypress; not a reason to drive 22.2 miles",
+   "area": null
+  },
+  {
+   "name": "Lavender & Honey Espresso Bar",
+   "city": "Pasadena",
+   "reason": "28.2 miles, closes 4:00pm, and small; Green Street's two rooms beat it for the same drive",
+   "area": null
+  },
+  {
+   "name": "Sunright Tea Studio San Gabriel",
+   "city": "San Gabriel",
+   "reason": "Pickup-and-go with no inside or outside seating",
+   "area": null
+  },
+  {
+   "name": "Kean Coffee",
+   "city": "Newport Beach",
+   "reason": "Excellent coffee and 6:00am-8:00pm hours, but 2024-2026 reviews consistently say there is no customer wifi and the outlets are covered; it is deliberately not a laptop cafe.",
+   "area": null
+  },
+  {
+   "name": "Milk and Honey",
+   "city": "Aliso Viejo",
+   "reason": "The painful cut: 6:30am-12:00am daily with wifi, many outlets and four-hour study reviews, but review sources say plainly that it has no bathroom, so a long session is not realistic.",
+   "area": null
+  },
+  {
+   "name": "Urth Caffe",
+   "city": "Laguna Beach",
+   "reason": "20.03 miles with real food and a sea view, but Yelp is 3.2 from 3,042 reviews, lines run out the door, the room is loud and chaotic, and outlets could not be confirmed. Parking also fights a long session: off-season downtown city lots are $4/hour with a 3-hour limit, though Lots 10 and 11 are $4 all day and jump to $23-$28 in summer.",
+   "area": null
+  },
+  {
+   "name": "Teasync",
+   "city": "San Juan Capistrano",
+   "reason": "27.32 miles, opens at 11:00am, and outlets could not be confirmed; a bright, quiet boba shop with a clean bathroom, but not worth driving past Mission Viejo's stronger cluster.",
+   "area": null
+  },
+  {
+   "name": "Bear Coast Coffee (La Plaza)",
+   "city": "Dana Point",
+   "reason": "27.36 miles, so Dana Point is inside the radius, but it closes at 4:00pm daily like the rest of town; Philz Dana Point closes 3:00-4:00pm and Coffee Importers mostly 3:00-4:00pm, so no independent there supports a long session.",
+   "area": null
+  },
+  {
+   "name": "Bear Coast Coffee (San Clemente Pier)",
+   "city": "San Clemente",
+   "reason": "32.85 miles, beyond the 30.0-mile limit, and it also closes at 4:00pm with limited indoor seating.",
+   "area": null
+  },
+  {
+   "name": "Seven Seas Roasting Co.",
+   "city": "Aliso Viejo",
+   "reason": "Serious specialty coffee, but it closes at 2:00pm by current listings, 4:00pm at the most generous, with limited outdoor seating.",
+   "area": null
+  },
+  {
+   "name": "High Tide Coffee",
+   "city": "Laguna Niguel",
+   "reason": "7:00am-3:00pm daily; a morning coffee stop, not a study base.",
+   "area": null
+  },
+  {
+   "name": "Golden Lantern Coffee Roasters",
+   "city": "Laguna Hills",
+   "reason": "Roughly 7:00am-2:00pm on weekdays and 8:00am-3:00pm on weekends; a good roastery that ends before a study day does.",
+   "area": null
+  },
+  {
+   "name": "Kit Coffee",
+   "city": "Newport Beach",
+   "reason": "Bright, with free wifi and plenty of outlets, but it closes at 4:00pm every day.",
+   "area": null
+  },
+  {
+   "name": "Alta Coffee",
+   "city": "Newport Beach",
+   "reason": "Has wifi and a restroom, but 7:00am-4:00pm hours make it a brunch cafe rather than a long-session spot.",
+   "area": null
+  },
+  {
+   "name": "Stereoscope Coffee",
+   "city": "Newport Beach",
+   "reason": "7:00am-5:00pm in a small office-campus format with few indoor seats, wifi that does not reach far and two-hour validation mentioned; the Buena Park branch already in the app is better.",
+   "area": null
+  },
+  {
+   "name": "Freelance Coffee Project",
+   "city": "Newport Beach",
+   "reason": "Popular roastery with stable wifi, but it closes at 3:00pm daily and a review summary says there are no laptop outlets.",
+   "area": null
+  },
+  {
+   "name": "Newport Coffee Co.",
+   "city": "Newport Beach",
+   "reason": "Oceanfront by the pier and open 6:30am-7:00pm, but reviews agree there are only a couple of indoor tables and most seating is outside, with long beach lines.",
+   "area": null
+  },
+  {
+   "name": "Blue Bottle at HanaHaus",
+   "city": "Newport Beach",
+   "reason": "The real work seating belongs to paid coworking, so it is not a normal study cafe.",
+   "area": null
+  },
+  {
+   "name": "OMOMO Tea Shoppe",
+   "city": "Irvine",
+   "reason": "The Culver location shows as temporarily closed, and reviews said there was no indoor seating anyway.",
+   "area": null
+  },
+  {
+   "name": "85°C Bakery Cafe (Diamond Jamboree)",
+   "city": "Irvine",
+   "reason": "Early and late hours, but recent reviews repeatedly call parking a nightmare with a crowded room and long lines, and no solid outlet or study-table evidence turned up.",
+   "area": null
+  },
+  {
+   "name": "Dove Cafe",
+   "city": "Rancho Santa Margarita",
+   "reason": "7:00am-5:00pm weekdays and only to 3:00pm on weekends, brunch-leaning and far into Rancho Santa Margarita; booths and wifi do not justify the drive.",
+   "area": null
+  },
+  {
+   "name": "Hidden House Coffee",
+   "city": "San Juan Capistrano",
+   "reason": "7:00am-5:00pm in a small cottage that fills fast and gets loud; a local source says plainly it is not a laptop cafe, and Los Rios parking is limited.",
+   "area": null
+  },
+  {
+   "name": "High Ground Coffee House",
+   "city": "Mission Viejo",
+   "reason": "Charming, but 7:00am-5:30pm and 4:00pm on Sunday; at South OC distance it loses clearly to Vivot and Pengo.",
+   "area": null
   }
  ]
 };
